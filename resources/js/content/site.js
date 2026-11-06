@@ -770,9 +770,27 @@ export const serviceMenu = [
                 { label: 'Local SEO Services', slug: 'local-seo-services' },
                 { label: 'Search Engine Marketing', slug: 'search-engine-marketing-services' },
                 { label: 'Pay-Per-Click Advertising', slug: 'pay-per-click-advertising' },
-                { label: 'Social Media Marketing', slug: 'social-media-marketing' },
                 { label: 'Content Marketing', slug: 'content-marketing' },
                 { label: 'Email Marketing', slug: 'email-marketing' },
+            ],
+        },
+    ],
+    [
+        {
+            title: 'Social Media',
+            items: [
+                { label: 'Social Media Marketing', slug: 'social-media-marketing' },
+                { label: 'Facebook Ads', slug: 'facebook-ads-services' },
+                { label: 'Instagram Marketing', slug: 'instagram-marketing-services' },
+                { label: 'LinkedIn Advertising', slug: 'linkedin-advertising-services' },
+            ],
+        },
+        {
+            title: 'eCommerce & Growth',
+            items: [
+                { label: 'eCommerce Marketing', slug: 'ecommerce-marketing' },
+                { label: 'Shopify SEO', slug: 'shopify-seo' },
+                { label: 'Growth Marketing', slug: 'growth-marketing' },
             ],
         },
     ],
@@ -787,21 +805,16 @@ export const serviceMenu = [
                 { label: 'Web Application Development', slug: 'web-app-development' },
             ],
         },
-        {
-            title: 'Branding',
-            items: [
-                { label: 'Brand Identity & Strategy', slug: 'branding' },
-                { label: 'Graphic Design', slug: 'creative-graphic-design-services' },
-            ],
-        },
     ],
     [
         {
-            title: 'eCommerce & Growth',
+            title: 'Design & Branding',
             items: [
-                { label: 'eCommerce Marketing', slug: 'ecommerce-marketing' },
-                { label: 'Shopify SEO', slug: 'shopify-seo' },
-                { label: 'Growth Marketing', slug: 'growth-marketing' },
+                { label: 'Brand Identity & Strategy', slug: 'branding' },
+                { label: 'Graphic Design', slug: 'creative-graphic-design-services' },
+                { label: 'Logo Design', slug: 'logo-design-services' },
+                { label: 'Print Design', slug: 'print-design-services' },
+                { label: 'Packaging Design', slug: 'packaging-design-services' },
             ],
         },
     ],

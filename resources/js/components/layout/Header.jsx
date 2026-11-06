@@ -177,7 +177,7 @@ export default function Header() {
                             onClose={() => setOpenMenu(null)}
                             active={servicesActive}
                             mega
-                            panelClassName="w-full max-w-[880px]"
+                            panelClassName="w-full max-w-[1120px]"
                         >
                             {serviceColumns.length > 0 ? (
                                 <div

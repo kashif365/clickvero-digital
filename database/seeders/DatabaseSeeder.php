@@ -22,6 +22,8 @@ class DatabaseSeeder extends Seeder
             ServicePageContentSeeder::class,
             WebDevelopmentContentSeeder::class,
             MarketingContentSeeder::class,
+            DesignContentSeeder::class,
+            SocialAdvertisingContentSeeder::class,
         ]);
 
         // Placeholder people (testimonials, team) are for local UI review only.

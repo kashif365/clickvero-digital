@@ -8,9 +8,10 @@ use Illuminate\Database\Seeder;
 /**
  * Core service pages. Full-content pages live in dedicated seeders:
  * ServicePageContentSeeder (SEO, Local SEO, SEM, Social Media),
- * WebDevelopmentContentSeeder (website and web app development), and
- * MarketingContentSeeder (Graphic Design, PPC, eCommerce Marketing, Shopify SEO,
- * Growth Marketing).
+ * WebDevelopmentContentSeeder (website and web app development),
+ * MarketingContentSeeder (PPC, eCommerce Marketing, Shopify SEO, Growth Marketing),
+ * DesignContentSeeder (Graphic, Logo, Print, Packaging Design), and
+ * SocialAdvertisingContentSeeder (Content Marketing, Facebook, Instagram, LinkedIn).
  */
 class ServiceSeeder extends Seeder
 {
@@ -27,58 +28,6 @@ class ServiceSeeder extends Seeder
     private function services(): array
     {
         return [
-            [
-                'slug' => 'content-marketing',
-                'name' => 'Content Marketing',
-                'short_description' => 'Attract, educate, and convert your audience with strategic content that builds authority and drives organic growth.',
-                'seo_title' => 'Content Marketing Services | Content Strategy & Creation',
-                'seo_description' => 'Our content marketing services combine strategy, writing, and distribution to build authority, drive organic traffic, and generate qualified leads.',
-                'keywords' => 'content marketing, content strategy, blog writing, content creation, inbound marketing, digital marketing agency',
-                'description' => <<<'HTML'
-                    <h2>Content That Builds Authority and Drives Growth</h2>
-                    <p>Content marketing is how modern brands earn attention, trust, and organic traffic without relying solely on paid channels. We build content strategies rooted in what your audience is actually searching for and struggling with — not just what's trending.</p>
-
-                    <h2>Benefits of Content Marketing</h2>
-                    <ul>
-                        <li><strong>Compounding organic traffic</strong> — quality content keeps attracting visitors long after it's published.</li>
-                        <li><strong>Established authority</strong> — helpful, expert content builds trust with your audience.</li>
-                        <li><strong>Supports every channel</strong> — content fuels SEO, social media, and email marketing.</li>
-                        <li><strong>Lower cost per lead</strong> — content marketing typically costs less than paid acquisition over time.</li>
-                    </ul>
-
-                    <h2>What's Included</h2>
-                    <h3>Content Strategy</h3>
-                    <p>A content roadmap built around keyword research and your customers' buying journey.</p>
-                    <h3>Blog &amp; Article Writing</h3>
-                    <p>SEO-optimized, well-researched content written for your audience and your brand voice.</p>
-                    <h3>Content Distribution</h3>
-                    <p>Repurposing and promoting content across email, social, and other owned channels.</p>
-                    <h3>Performance Tracking</h3>
-                    <p>Reporting on traffic, engagement, and conversions generated from published content.</p>
-
-                    <h2>Our Process</h2>
-                    <h3>1. Research &amp; Strategy</h3>
-                    <p>We identify the topics and keywords most likely to attract and convert your target audience.</p>
-                    <h3>2. Content Calendar</h3>
-                    <p>A planned publishing schedule aligned with your marketing goals.</p>
-                    <h3>3. Creation &amp; Editing</h3>
-                    <p>Every piece is researched, written, and edited to a professional publishing standard.</p>
-                    <h3>4. Distribution &amp; Analysis</h3>
-                    <p>Content is promoted across relevant channels, with performance tracked and reported monthly.</p>
-
-                    <h2>Why Choose Us</h2>
-                    <p>We write content built to rank and convert, not just fill a calendar. Every piece is tied back to a measurable goal — traffic, leads, or authority.</p>
-
-                    <h2>Industry Use Cases</h2>
-                    <p>Our content marketing services support SaaS companies building thought leadership, eCommerce brands driving organic traffic, and service businesses establishing local authority.</p>
-                    HTML,
-                'faqs' => [
-                    ['question' => 'How often should we publish new content?', 'answer' => 'Consistency matters more than volume — most clients publish 2 to 4 pieces per month, though the right cadence depends on your goals and resources.'],
-                    ['question' => 'Do you write the content or just create a strategy?', 'answer' => 'We handle the full process: strategy, writing, editing, and distribution guidance.'],
-                    ['question' => 'How does content marketing support SEO?', 'answer' => 'Content targeting the right keywords is one of the strongest ways to build organic search visibility over time.'],
-                    ['question' => 'Can you write content for a technical or niche industry?', 'answer' => "Yes, we research each client's industry thoroughly and can work with subject-matter experts to ensure accuracy."],
-                ],
-            ],
             [
                 'slug' => 'branding',
                 'name' => 'Branding Services',

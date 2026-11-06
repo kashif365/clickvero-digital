@@ -410,8 +410,8 @@ class ServicePageContentSeeder extends Seeder
             'name' => 'Social Media Marketing',
             'headline' => 'Social Media Marketing Services That Turn Attention Into Sales',
             'short_description' => 'Strategy, content, community management, and paid social campaigns that turn attention on social media into measurable business growth — not vanity metrics.',
-            'seo_title' => 'Social Media Marketing Services That Turn Attention Into Sales',
-            'seo_description' => 'Social media marketing services that combine strategy, content, management, and paid social advertising to generate qualified leads and measurable growth.',
+            'seo_title' => 'Social Media Marketing Services That Drive Real Growth',
+            'seo_description' => 'Boost your brand with expert Social Media Marketing Services. Get more engagement, reach your ideal audience and turn social followers into paying customers.',
             'keywords' => 'social media marketing services, social media management, social media advertising, social media ad agency, Facebook marketing, social media management packages, white label social media management, SMM agency',
             'description' => <<<'HTML'
                 <p>Social media isn't just a place for brands to post updates. It's where customers discover businesses, compare products, interact with brands, and increasingly make buying decisions. Our <strong>social media marketing services</strong> at Clickvora Digital help you convert that attention into measurable business growth.</p>

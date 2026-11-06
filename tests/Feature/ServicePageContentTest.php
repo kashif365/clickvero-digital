@@ -4,8 +4,10 @@ namespace Tests\Feature;
 
 use App\Models\PageMeta;
 use App\Models\Service;
+use Database\Seeders\DesignContentSeeder;
 use Database\Seeders\MarketingContentSeeder;
 use Database\Seeders\ServicePageContentSeeder;
+use Database\Seeders\SocialAdvertisingContentSeeder;
 use Database\Seeders\WebDevelopmentContentSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
@@ -81,13 +83,52 @@ class ServicePageContentTest extends TestCase
 
         $this->seed(MarketingContentSeeder::class);
 
-        $this->assertSame(5, Service::count());
+        $this->assertSame(4, Service::count());
         $this->assertSame(1, Service::where('slug', 'pay-per-click-advertising')->value('sort_order'));
         $this->assertSame('PPC Advertising Company That Turns Clicks Into Customers', Service::where('slug', 'pay-per-click-advertising')->value('headline'));
         $this->assertSame('Digital Marketing Services to Grow Your Business Fast', PageMeta::where('route', 'home')->value('title'));
+    }
+
+    public function test_design_pages_are_created_and_link_to_each_other(): void
+    {
+        Service::create(['name' => 'Graphic Designing Services', 'slug' => 'creative-graphic-design-services', 'sort_order' => 17]);
+
+        $this->seed(DesignContentSeeder::class);
+
+        $this->assertSame(4, Service::count());
+        $this->assertSame(17, Service::where('slug', 'creative-graphic-design-services')->value('sort_order'));
+        $this->assertSame('Graphic Designing Services: Creative Designs That Convert', Service::where('slug', 'creative-graphic-design-services')->value('seo_title'));
 
         $html = $this->getJson('/api/v1/services/creative-graphic-design-services')->assertOk()->json('data.description');
-        $this->assertStringContainsString('<a href="/services/branding">', $html);
-        $this->assertStringNotContainsString('Digital Marketings', $html);
+        foreach (['logo-design-services', 'print-design-services', 'packaging-design-services', 'branding'] as $slug) {
+            $this->assertStringContainsString('<a href="/services/'.$slug.'">', $html);
+        }
+
+        foreach (['logo-design-services', 'print-design-services', 'packaging-design-services'] as $slug) {
+            $page = $this->getJson('/api/v1/services/'.$slug)->assertOk()->json('data');
+            $this->assertNotEmpty($page['headline']);
+            $this->assertStringNotContainsString('Digital Marketings', $page['description']);
+        }
+    }
+
+    public function test_social_advertising_pages_update_content_marketing_and_social_meta(): void
+    {
+        Service::create(['name' => 'Content Marketing', 'slug' => 'content-marketing', 'sort_order' => 5, 'description' => '<p>Old</p>']);
+        Service::create(['name' => 'Social Media Marketing', 'slug' => 'social-media-marketing', 'sort_order' => 2, 'description' => '<p>Keep me</p>', 'seo_title' => 'Old title']);
+
+        $this->seed(SocialAdvertisingContentSeeder::class);
+
+        $this->assertSame(5, Service::count());
+        $this->assertSame('Content Marketing Agency That Turns Content Into Growth', Service::where('slug', 'content-marketing')->value('headline'));
+
+        $social = Service::where('slug', 'social-media-marketing')->first();
+        $this->assertSame('Social Media Marketing Services That Drive Real Growth', $social->seo_title);
+        $this->assertSame('<p>Keep me</p>', $social->description);
+
+        foreach (['facebook-ads-services', 'instagram-marketing-services', 'linkedin-advertising-services'] as $slug) {
+            $html = $this->getJson('/api/v1/services/'.$slug)->assertOk()->json('data.description');
+            $this->assertStringNotContainsString('Digital Marketings', $html);
+            $this->assertStringNotContainsString('digitalmarketingshub', $html);
+        }
     }
 }

@@ -186,6 +186,30 @@ export const serviceWork = {
         accent: 'Portfolio',
         text: 'Social media creatives, ad designs, and brand identities we have designed for businesses across industries.',
     },
+    'logo-design-services': {
+        categories: ['logos'],
+        title: 'Logo Design',
+        accent: 'Portfolio',
+        text: 'Custom logos and brand marks we have designed for startups, local businesses, and growing brands.',
+    },
+    'facebook-ads-services': {
+        categories: ['graphics'],
+        title: 'Facebook Ad',
+        accent: 'Creatives',
+        text: 'Scroll-stopping ad creatives and campaign visuals we design for Facebook and Instagram advertising.',
+    },
+    'instagram-marketing-services': {
+        categories: ['graphics'],
+        title: 'Instagram',
+        accent: 'Designs',
+        text: 'Instagram posts and campaign creatives designed to stop the scroll and turn attention into action.',
+    },
+    'linkedin-advertising-services': {
+        categories: ['graphics'],
+        title: 'Campaign',
+        accent: 'Creatives',
+        text: 'Professional campaign creatives we design for B2B brands across healthcare, legal, finance, and more.',
+    },
     'content-marketing': {
         categories: ['graphics'],
         title: 'Content &',
