@@ -36,6 +36,7 @@ class PageSchemaController extends Controller
     public const ROUTE_OPTIONS = [
         'home', 'about', 'blog', 'blog-details', 'contact', 'faq', 'pricing',
         'project', 'project-details', 'service', 'service.show', 'team', 'team-details',
+        'privacy-policy', 'terms-and-conditions', 'refund-policy',
     ];
 
     public function index(Request $request)

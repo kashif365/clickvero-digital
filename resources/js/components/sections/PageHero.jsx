@@ -15,7 +15,7 @@ export default function PageHero({ eyebrow, title, accent, text, image, cta, bre
                 <div className="absolute inset-0 bg-linear-to-b from-black/90 to-black/60" />
             </div>
 
-            <div className="container-site relative z-10 pb-12 pt-28 lg:pb-20 lg:pt-32">
+            <div className="container-site relative z-10 pb-12 pt-36 lg:pb-20 lg:pt-40">
                 <div className={`grid items-center gap-12 lg:gap-20 ${children ? 'lg:grid-cols-2' : ''}`}>
                     <div className={`animate-fade-up space-y-6 ${children ? '' : 'max-w-4xl'}`}>
                         {breadcrumbs && (

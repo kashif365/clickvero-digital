@@ -11,6 +11,7 @@ class PageMeta extends Model
     public const STATIC_ROUTES = [
         'home', 'about', 'blog', 'contact', 'faq', 'pricing',
         'project', 'project-details', 'service', 'team', 'team-details',
+        'privacy-policy', 'terms-and-conditions', 'refund-policy',
     ];
 
     protected $fillable = [

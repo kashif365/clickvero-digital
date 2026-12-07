@@ -1,8 +1,13 @@
 import { Link } from 'react-router-dom';
 import { useSite } from '../../lib/site';
 
-/** Text wordmark: the first word of the site name in white, the rest in the accent color. */
-export default function Logo({ className = '' }) {
+/**
+ * Text wordmark: the first word of the site name in white, the rest in the
+ * accent color. `tone="dark"` is for light backgrounds (the white header).
+ */
+export default function Logo({ className = '', tone = 'light' }) {
+    const dark = tone === 'dark';
+
     const { name } = useSite();
     const [first, ...rest] = name.split(' ');
 
@@ -13,9 +18,9 @@ export default function Logo({ className = '' }) {
                 <path d="M43 22.5A14 14 0 1 0 43 41.5" fill="none" stroke="#0a0a0a" strokeWidth="7" strokeLinecap="round" />
                 <circle cx="46" cy="32" r="4.5" fill="#0a0a0a" />
             </svg>
-            <span className="whitespace-nowrap text-xl font-bold tracking-tight text-white">
+            <span className={`whitespace-nowrap text-xl font-bold tracking-tight ${dark ? 'text-neutral-900' : 'text-white'}`}>
                 {first}
-                {rest.length > 0 && <span className="font-medium text-brand"> {rest.join(' ')}</span>}
+                {rest.length > 0 && <span className={`font-medium ${dark ? 'text-amber-600' : 'text-brand'}`}> {rest.join(' ')}</span>}
             </span>
         </Link>
     );

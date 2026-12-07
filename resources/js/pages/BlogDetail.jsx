@@ -23,7 +23,7 @@ export default function BlogDetail() {
 
     return (
         <>
-            <article className="pb-12 pt-28 md:pb-16 md:pt-32">
+            <article className="pb-12 pt-36 md:pb-16 md:pt-40">
                 <div className="container-site">
                     <div className="mx-auto max-w-4xl">
                         <Link to="/blog" className="mb-6 inline-flex items-center gap-2 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-brand">

@@ -1,5 +1,6 @@
 import { Globe, Mail, MapPin, Phone } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { legalLinks } from '../../content/legal';
 import { useSite } from '../../lib/site';
 import Logo from '../ui/Logo';
 
@@ -130,9 +131,18 @@ export default function Footer() {
                 <div className="my-8 h-px w-full bg-white/10" />
 
                 <div className="flex flex-col items-center justify-between gap-5 md:flex-row">
-                    <p className="text-center leading-relaxed text-white/70 md:text-left">
-                        Copyright © {new Date().getFullYear()}, {site.name}. All rights reserved
-                    </p>
+                    <div className="flex flex-col items-center gap-3 md:items-start">
+                        <p className="text-center leading-relaxed text-white/70 md:text-left">
+                            Copyright © {new Date().getFullYear()}, {site.name}. All rights reserved
+                        </p>
+                        <nav aria-label="Legal" className="flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm md:justify-start">
+                            {legalLinks.map((link) => (
+                                <Link key={link.to} to={link.to} className={LINK}>
+                                    {link.label}
+                                </Link>
+                            ))}
+                        </nav>
+                    </div>
                     {socials.length > 0 && (
                         <div className="flex justify-center gap-3">
                             {socials.map((social) => (

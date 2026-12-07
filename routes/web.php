@@ -40,6 +40,9 @@ Route::get('/services/{service}', [ServiceController::class, 'show'])->name('ser
 Route::redirect('/service-details', '/service', 301);
 Route::view('/team', 'spa')->name('team');
 Route::view('/team-details', 'spa')->name('team-details');
+Route::view('/privacy-policy', 'spa')->name('privacy-policy');
+Route::view('/terms-and-conditions', 'spa')->name('terms-and-conditions');
+Route::view('/refund-policy', 'spa')->name('refund-policy');
 
 Route::post('/contact', [QuoteController::class, 'store'])->middleware('throttle:6,1')->name('quote.store');
 

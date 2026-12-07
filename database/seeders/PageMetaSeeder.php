@@ -15,8 +15,8 @@ class PageMetaSeeder extends Seeder
                 'description' => 'Turn clicks into customers with professional Digital Marketing Services. Get smarter SEO, paid advertising and marketing strategies built to grow your business.',
             ],
             'about' => [
-                'title' => 'About Us | Clickvora Digital',
-                'description' => 'Learn about Clickvora Digital — a remote-first digital marketing agency helping businesses grow online, wherever they are.',
+                'title' => 'About Us: Your Vision, Our Digital Strategy',
+                'description' => 'Clickvora Digital is a creative digital marketing agency helping startups, small businesses, and brands grow online with SEO, PPC, social media, content, design, and web development.',
             ],
             'blog' => [
                 'title' => 'Blog | Clickvora Digital',
@@ -53,6 +53,18 @@ class PageMetaSeeder extends Seeder
             'team-details' => [
                 'title' => 'Team Member | Clickvora Digital',
                 'description' => 'Learn more about a member of the Clickvora Digital team.',
+            ],
+            'privacy-policy' => [
+                'title' => 'Privacy Policy | Clickvora Digital',
+                'description' => 'Read the Clickvora Digital Privacy Policy to learn how we collect, use, and protect your personal information when you use our website and services.',
+            ],
+            'terms-and-conditions' => [
+                'title' => 'Terms & Conditions | Clickvora Digital',
+                'description' => 'The Terms & Conditions for using the Clickvora Digital website and digital marketing services, including intellectual property, payments, and liability.',
+            ],
+            'refund-policy' => [
+                'title' => 'Refund & Return Policy | Clickvora Digital',
+                'description' => 'Clickvora Digital\'s Refund & Return Policy: refund eligibility, non-refundable services, cancellations, service issues, and refund processing times.',
             ],
         ];
 
