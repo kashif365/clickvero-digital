@@ -20,6 +20,38 @@
 </div>
 
 <div class="row">
+    <div class="col-md-4">
+        <div class="admin-form-group">
+            <label for="rating">Star rating</label>
+            <select id="rating" name="rating" class="admin-form-control">
+                @foreach ([5, 4, 3, 2, 1] as $stars)
+                    <option value="{{ $stars }}" @selected(old('rating', $testimonial->rating ?? 5) == $stars)>{{ $stars }} {{ $stars === 1 ? 'star' : 'stars' }}</option>
+                @endforeach
+            </select>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="admin-form-group">
+            <label for="source">Review source (optional)</label>
+            <select id="source" name="source" class="admin-form-control">
+                <option value="">Direct / not from a review site</option>
+                @foreach (\App\Models\Testimonial::SOURCES as $value => $label)
+                    <option value="{{ $value }}" @selected(old('source', $testimonial->source ?? '') === $value)>{{ $label }}</option>
+                @endforeach
+            </select>
+            <small class="text-muted">Choose Google only for reviews actually posted on your Google Business Profile.</small>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="admin-form-group">
+            <label for="reviewed_at">Review date (optional)</label>
+            <input type="date" id="reviewed_at" name="reviewed_at" class="admin-form-control" value="{{ old('reviewed_at', optional($testimonial->reviewed_at ?? null)->format('Y-m-d')) }}">
+            <small class="text-muted">Shown as "3 weeks ago" on the card.</small>
+        </div>
+    </div>
+</div>
+
+<div class="row">
     <div class="col-md-6">
         <div class="admin-form-group">
             <label for="sort_order">Display order</label>

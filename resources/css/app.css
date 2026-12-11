@@ -276,6 +276,7 @@
  */
 .service-content h2 {
     position: relative;
+    scroll-margin-top: 7rem;
     margin-top: 3.5rem;
     padding-top: 2.5rem;
     border-top: 1px solid var(--color-border);

@@ -20,8 +20,8 @@
       "_Reveal-CUJEEjKy.js"
     ]
   },
-  "_Reasons-Dln_mK2r.js": {
-    "file": "assets/Reasons-Dln_mK2r.js",
+  "_Reasons-CTPEYbBH.js": {
+    "file": "assets/Reasons-CTPEYbBH.js",
     "name": "Reasons",
     "imports": [
       "_Button-C2_JiPzU.js",
@@ -45,7 +45,7 @@
     ]
   },
   "resources/css/app.css": {
-    "file": "assets/app-La05RIif.css",
+    "file": "assets/app-DgyTcFva.css",
     "name": "app",
     "names": [
       "app.css"
@@ -54,7 +54,7 @@
     "isEntry": true
   },
   "resources/js/main.jsx": {
-    "file": "assets/main-b_CC9hlm.js",
+    "file": "assets/main-7dOrKIo_.js",
     "name": "main",
     "src": "resources/js/main.jsx",
     "isEntry": true,
@@ -81,7 +81,7 @@
     ]
   },
   "resources/js/pages/About.jsx": {
-    "file": "assets/About-ph9219W2.js",
+    "file": "assets/About-CVC8tgp6.js",
     "name": "About",
     "src": "resources/js/pages/About.jsx",
     "isDynamicEntry": true,
@@ -91,11 +91,11 @@
       "_site-BD4nCcTj.js",
       "_Reveal-CUJEEjKy.js",
       "resources/js/main.jsx",
-      "_Reasons-Dln_mK2r.js"
+      "_Reasons-CTPEYbBH.js"
     ]
   },
   "resources/js/pages/Blog.jsx": {
-    "file": "assets/Blog-BWC4-Acs.js",
+    "file": "assets/Blog-CcS0jMj8.js",
     "name": "Blog",
     "src": "resources/js/pages/Blog.jsx",
     "isDynamicEntry": true,
@@ -107,7 +107,7 @@
     ]
   },
   "resources/js/pages/BlogDetail.jsx": {
-    "file": "assets/BlogDetail-dnvlGFSj.js",
+    "file": "assets/BlogDetail-wvZccTSQ.js",
     "name": "BlogDetail",
     "src": "resources/js/pages/BlogDetail.jsx",
     "isDynamicEntry": true,
@@ -120,7 +120,7 @@
     ]
   },
   "resources/js/pages/Contact.jsx": {
-    "file": "assets/Contact-C-OY-_7X.js",
+    "file": "assets/Contact-eRFTLfLp.js",
     "name": "Contact",
     "src": "resources/js/pages/Contact.jsx",
     "isDynamicEntry": true,
@@ -132,7 +132,7 @@
     ]
   },
   "resources/js/pages/Faq.jsx": {
-    "file": "assets/Faq-BticfMOU.js",
+    "file": "assets/Faq-BQh_KHJN.js",
     "name": "Faq",
     "src": "resources/js/pages/Faq.jsx",
     "isDynamicEntry": true,
@@ -145,7 +145,7 @@
     ]
   },
   "resources/js/pages/Legal.jsx": {
-    "file": "assets/Legal-C83zshck.js",
+    "file": "assets/Legal-BrUzj1K8.js",
     "name": "Legal",
     "src": "resources/js/pages/Legal.jsx",
     "isDynamicEntry": true,
@@ -166,7 +166,7 @@
     ]
   },
   "resources/js/pages/Portfolio.jsx": {
-    "file": "assets/Portfolio-CCyOmGUv.js",
+    "file": "assets/Portfolio-C7L7Xwc5.js",
     "name": "Portfolio",
     "src": "resources/js/pages/Portfolio.jsx",
     "isDynamicEntry": true,
@@ -179,7 +179,7 @@
     ]
   },
   "resources/js/pages/Pricing.jsx": {
-    "file": "assets/Pricing-BmFB5NBg.js",
+    "file": "assets/Pricing-BeiH8u-U.js",
     "name": "Pricing",
     "src": "resources/js/pages/Pricing.jsx",
     "isDynamicEntry": true,
@@ -192,7 +192,7 @@
     ]
   },
   "resources/js/pages/ProjectDetail.jsx": {
-    "file": "assets/ProjectDetail-z2qZSS-b.js",
+    "file": "assets/ProjectDetail-BpBChOTe.js",
     "name": "ProjectDetail",
     "src": "resources/js/pages/ProjectDetail.jsx",
     "isDynamicEntry": true,
@@ -205,7 +205,7 @@
     ]
   },
   "resources/js/pages/ServiceDetail.jsx": {
-    "file": "assets/ServiceDetail-CaXb8r3x.js",
+    "file": "assets/ServiceDetail-VSlHXTK5.js",
     "name": "ServiceDetail",
     "src": "resources/js/pages/ServiceDetail.jsx",
     "isDynamicEntry": true,
@@ -218,7 +218,7 @@
     ]
   },
   "resources/js/pages/Services.jsx": {
-    "file": "assets/Services-CXXvydOI.js",
+    "file": "assets/Services-DeNJCuLy.js",
     "name": "Services",
     "src": "resources/js/pages/Services.jsx",
     "isDynamicEntry": true,
@@ -230,7 +230,7 @@
     ]
   },
   "resources/js/pages/Team.jsx": {
-    "file": "assets/Team-CL2x-fGi.js",
+    "file": "assets/Team-DF0JWLcU.js",
     "name": "Team",
     "src": "resources/js/pages/Team.jsx",
     "isDynamicEntry": true,
@@ -240,7 +240,7 @@
       "_site-BD4nCcTj.js",
       "_Reveal-CUJEEjKy.js",
       "resources/js/main.jsx",
-      "_Reasons-Dln_mK2r.js"
+      "_Reasons-CTPEYbBH.js"
     ]
   }
 }

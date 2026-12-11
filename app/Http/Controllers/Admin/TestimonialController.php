@@ -5,6 +5,7 @@ namespace App\Http\Controllers\Admin;
 use App\Http\Controllers\Controller;
 use App\Models\Testimonial;
 use Illuminate\Http\Request;
+use Illuminate\Validation\Rule;
 
 class TestimonialController extends Controller
 {
@@ -52,11 +53,15 @@ class TestimonialController extends Controller
             'name' => ['required', 'string', 'max:255'],
             'role' => ['nullable', 'string', 'max:255'],
             'quote' => ['required', 'string', 'max:1000'],
+            'rating' => ['nullable', 'integer', 'between:1,5'],
+            'source' => ['nullable', Rule::in(array_keys(Testimonial::SOURCES))],
+            'reviewed_at' => ['nullable', 'date', 'before_or_equal:today'],
             'sort_order' => ['nullable', 'integer', 'min:0'],
         ]);
 
         $data['is_active'] = $request->boolean('is_active', true);
         $data['sort_order'] = $data['sort_order'] ?? 0;
+        $data['rating'] = $data['rating'] ?? 5;
 
         return $data;
     }

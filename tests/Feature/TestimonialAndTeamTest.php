@@ -62,6 +62,37 @@ class TestimonialAndTeamTest extends TestCase
         $this->assertDatabaseCount('testimonials', 0);
     }
 
+    public function test_testimonial_rating_source_and_date_are_saved_and_exposed(): void
+    {
+        $admin = User::factory()->create();
+
+        $this->actingAs($admin)->post(route('admin.testimonials.store'), [
+            'name' => 'Omar S.',
+            'quote' => 'Great work.',
+            'rating' => 4,
+            'source' => 'google',
+            'reviewed_at' => now()->subWeeks(3)->toDateString(),
+        ])->assertRedirect(route('admin.testimonials.index'));
+
+        $this->getJson('/api/v1/testimonials')
+            ->assertOk()
+            ->assertJsonPath('data.0.rating', 4)
+            ->assertJsonPath('data.0.source', 'google')
+            ->assertJsonPath('data.0.reviewed_at', now()->subWeeks(3)->toDateString());
+
+        // A testimonial saved without a rating defaults to 5 stars.
+        $this->actingAs($admin)->post(route('admin.testimonials.store'), ['name' => 'No Rating', 'quote' => 'Nice.']);
+        $this->assertSame(5, Testimonial::where('name', 'No Rating')->value('rating'));
+
+        $this->actingAs($admin)->post(route('admin.testimonials.store'), [
+            'name' => 'Bad',
+            'quote' => 'x',
+            'rating' => 9,
+            'source' => 'yelp',
+            'reviewed_at' => now()->addDay()->toDateString(),
+        ])->assertSessionHasErrors(['rating', 'source', 'reviewed_at']);
+    }
+
     public function test_testimonial_requires_a_name_and_quote(): void
     {
         $admin = User::factory()->create();
