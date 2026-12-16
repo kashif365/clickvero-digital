@@ -1,6 +1,7 @@
-import { ArrowRight, ArrowUpRight, Check, Mail, Phone } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Check, Phone } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
+import ContactForm from '../components/sections/ContactForm';
 import ContactSection from '../components/sections/ContactSection';
 import FaqSection from '../components/sections/FaqSection';
 import PageHero from '../components/sections/PageHero';
@@ -16,7 +17,7 @@ import { useAsync } from '../lib/hooks';
 import { serviceIcon, useSite } from '../lib/site';
 import NotFound from './NotFound';
 
-const PROMISES = ['Free, no-obligation consultation', 'A reply within one business day', 'A clear plan before any work starts'];
+const PROMISES = ['Free, no-obligation quote', 'Reply within one business day', 'No commitment'];
 
 const anchor = (text) =>
     text
@@ -109,38 +110,25 @@ function relatedServices(slug, services) {
     return { groupTitle: group?.title, items: [...inGroup, ...rest].slice(0, 6), inGroupCount: inGroup.length };
 }
 
-function ConsultationCard({ site, serviceName }) {
+/**
+ * Quote form in the page header, with the current service already chosen in the
+ * "Service" dropdown. Submissions land in Admin → Quotes like every other form.
+ */
+function QuoteCard({ serviceName }) {
     return (
-        <div className="animate-fade-up rounded-2xl border border-white/15 bg-black/60 p-6 backdrop-blur-md md:p-8">
-            <p className="text-sm font-semibold uppercase tracking-widest text-brand">Free consultation</p>
-            <h2 className="mt-2 text-2xl font-bold text-white">Let&rsquo;s talk about {serviceName || 'your project'}</h2>
-            <ul className="mt-5 space-y-3">
+        <div id="quote" className="animate-fade-up scroll-mt-28 rounded-2xl border border-white/15 bg-black/70 p-6 backdrop-blur-md md:p-8">
+            <p className="text-sm font-semibold uppercase tracking-widest text-brand">Get a free quote</p>
+            <h2 className="mt-2 text-2xl font-bold text-white">Tell us about your project</h2>
+            <ul className="mb-6 mt-3 flex flex-wrap gap-x-5 gap-y-1.5 text-sm text-white/75">
                 {PROMISES.map((promise) => (
-                    <li key={promise} className="flex items-start gap-3 text-white/85">
-                        <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-brand text-black">
-                            <Check className="size-3" strokeWidth={3} aria-hidden="true" />
-                        </span>
+                    <li key={promise} className="flex items-center gap-1.5">
+                        <Check className="size-3.5 text-brand" strokeWidth={3} aria-hidden="true" />
                         {promise}
                     </li>
                 ))}
             </ul>
-            <div className="mt-6">
-                <Button to="/contact">Get a Free Quote</Button>
-            </div>
-            {(site.phone || site.email) && (
-                <div className="mt-5 space-y-2 border-t border-white/10 pt-5 text-sm">
-                    {site.phone && (
-                        <a href={`tel:${site.phone.replace(/[^+\d]/g, '')}`} className="flex items-center gap-2 text-white/80 hover:text-brand">
-                            <Phone className="size-4 text-brand" aria-hidden="true" /> {site.phone}
-                        </a>
-                    )}
-                    {site.email && (
-                        <a href={`mailto:${site.email}`} className="flex items-center gap-2 break-all text-white/80 hover:text-brand">
-                            <Mail className="size-4 shrink-0 text-brand" aria-hidden="true" /> {site.email}
-                        </a>
-                    )}
-                </div>
-            )}
+            {/* Keyed by service so navigating between service pages resets the preselected service. */}
+            <ContactForm key={serviceName ?? 'pending'} defaultSubject={serviceName ?? ''} submitLabel="Send My Request" />
         </div>
     );
 }
@@ -171,11 +159,9 @@ export default function ServiceDetail() {
                 title={service?.headline || name || 'Service'}
                 text={service?.short_description}
                 breadcrumbs={[{ label: 'Services', to: '/service' }, { label: name ?? '…' }]}
-                cta={{ to: '/contact', label: 'Get a free consultation' }}
+                cta={{ to: '/contact', label: 'Talk to our team' }}
             >
-                <div className="hidden lg:block">
-                    <ConsultationCard site={site} serviceName={name} />
-                </div>
+                <QuoteCard serviceName={name} />
             </PageHero>
 
             <ServiceMarquee />
@@ -280,10 +266,6 @@ export default function ServiceDetail() {
                     </aside>
                 </div>
             </section>
-
-            <div className="container-site lg:hidden">
-                <ConsultationCard site={site} serviceName={name} />
-            </div>
 
             <FaqSection
                 items={service?.faqs}

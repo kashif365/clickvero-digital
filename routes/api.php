@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\Api\BlogController;
+use App\Http\Controllers\Api\ChatController;
 use App\Http\Controllers\Api\PageController;
 use App\Http\Controllers\Api\QuoteController;
 use App\Http\Controllers\Api\ServiceController;
@@ -26,5 +27,6 @@ Route::prefix('v1')->name('api.')->group(function () {
     Route::get('testimonials', [TestimonialController::class, 'index'])->name('testimonials.index');
     Route::get('team', [TeamController::class, 'index'])->name('team.index');
 
+    Route::post('chat', [ChatController::class, 'store'])->middleware('throttle:chat')->name('chat');
     Route::post('quotes', [QuoteController::class, 'store'])->middleware('throttle:6,1')->name('quotes.store');
 });

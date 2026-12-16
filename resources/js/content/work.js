@@ -21,6 +21,8 @@ const item = (category, slug, title, width, height, link = null) => ({
     title,
     image: `/assets/img/work/${category}/${slug}.webp`,
     thumb: `/assets/img/work/${category}/${slug}-thumb.webp`,
+    // Full-page screenshots also get a light 480px-wide copy that the card scrolls through.
+    scroll: category === 'websites' || category === 'ecommerce' ? `/assets/img/work/${category}/${slug}-scroll.webp` : null,
     width,
     height,
     link,

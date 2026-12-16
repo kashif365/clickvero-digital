@@ -6,6 +6,7 @@ import { serviceMenu } from '../../content/site';
 import { useSite } from '../../lib/site';
 import Button from '../ui/Button';
 import Logo from '../ui/Logo';
+import SocialIcon, { socialEntries } from '../ui/SocialIcon';
 
 /** Primary links shown around the Services mega menu, in header order. */
 const LINKS_BEFORE = [
@@ -97,9 +98,10 @@ export default function Header() {
     const [mobileSection, setMobileSection] = useState(null);
 
     const contacts = [
-        site.email && { href: `mailto:${site.email}`, label: site.email, icon: Mail },
         site.phone && { href: `tel:${site.phone.replace(/[^+\d]/g, '')}`, label: site.phone, icon: Phone },
+        site.email && { href: `mailto:${site.email}`, label: site.email, icon: Mail },
     ].filter(Boolean);
+    const socials = socialEntries(site.social_links);
 
     useEffect(() => {
         setOpenMenu(null);
@@ -135,26 +137,53 @@ export default function Header() {
     return (
         <header className={`fixed inset-x-0 top-0 z-50 bg-white transition-shadow duration-300 ${scrolled ? 'shadow-[0_6px_24px_rgba(0,0,0,0.18)]' : ''}`}>
             <div
-                className={`overflow-hidden bg-[#161616] text-white/75 transition-[height] duration-300 ${showTopBar ? 'h-9' : 'h-0'}`}
+                className={`overflow-hidden bg-[#161616] text-white/75 transition-[height] duration-300 ${showTopBar ? 'h-10' : 'h-0'}`}
                 aria-hidden={!showTopBar}
             >
-                <div className="container-site flex h-9 items-center justify-between gap-4 text-[13px]">
-                    <p className="hidden truncate sm:block">
-                        {site.name} <span className="text-brand">— Your Vision, Our Digital Strategy</span>
-                    </p>
-                    <div className="ml-auto flex items-center gap-5">
-                        {contacts.map((contact) => (
+                {/* Phone | business name | email on the left, social icons on the right. */}
+                <div className="container-site flex h-10 items-center justify-between gap-4 text-[14px]">
+                    <div className="flex min-w-0 items-center gap-3 sm:gap-4">
+                        {site.phone && (
                             <a
-                                key={contact.href}
-                                href={contact.href}
+                                href={`tel:${site.phone.replace(/[^+\d]/g, '')}`}
                                 tabIndex={showTopBar ? undefined : -1}
-                                className="flex items-center gap-1.5 transition-colors hover:text-brand"
+                                className="flex shrink-0 items-center gap-1.5 font-medium text-white transition-colors hover:text-brand"
                             >
-                                <contact.icon className="size-3.5 text-brand" aria-hidden="true" />
-                                {contact.label}
+                                <Phone className="size-4 text-brand" aria-hidden="true" />
+                                {site.phone}
                             </a>
-                        ))}
+                        )}
+                        {site.phone && <span className="hidden text-white/30 md:inline" aria-hidden="true">|</span>}
+                        <span className="hidden font-medium text-white md:inline">{site.name}</span>
+                        {site.email && (
+                            <a
+                                href={`mailto:${site.email}`}
+                                tabIndex={showTopBar ? undefined : -1}
+                                className={`min-w-0 items-center gap-1.5 truncate transition-colors hover:text-brand ${site.phone ? 'hidden sm:flex' : 'flex'}`}
+                            >
+                                <Mail className="size-4 shrink-0 text-brand" aria-hidden="true" />
+                                <span className="truncate">{site.email}</span>
+                            </a>
+                        )}
                     </div>
+                    {socials.length > 0 && (
+                        <div className="flex shrink-0 items-center gap-1">
+                            {socials.map((social) => (
+                                <a
+                                    key={social.url}
+                                    href={social.url}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label={`${site.name} on ${social.label}`}
+                                    title={social.label}
+                                    tabIndex={showTopBar ? undefined : -1}
+                                    className="flex size-8 items-center justify-center rounded-full text-white/80 transition-colors hover:bg-white/10 hover:text-brand"
+                                >
+                                    <SocialIcon platform={social.platform} className="size-4" />
+                                </a>
+                            ))}
+                        </div>
+                    )}
                 </div>
             </div>
 

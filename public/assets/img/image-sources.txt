@@ -74,3 +74,8 @@ NOT yet replaced (existing theme images retained, see "remaining issues"
 in the final summary): team member headshots (8x on /team, 1x on
 /team-details), testimonial avatar, project.blade.php's 9 static grid
 photos (project-inner-1-*.jpg), project-details.blade.php's demo photos.
+
+hero/hero-agency-team-analytics.(jpg|webp)  — home page hero background
+  Source: Pexels, photo ID 3184338 (by fauxels)
+  URL: https://www.pexels.com/photo/photo-of-people-near-wooden-table-3184338/
+  License: Pexels License (free for commercial use, no attribution required)

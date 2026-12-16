@@ -22,6 +22,9 @@ const CARD_MEDIA = {
     apps: { frame: 'bg-[#111111]', image: 'object-cover' },
 };
 
+/** How long one top-to-bottom pass takes: longer pages scroll for longer, at a readable pace. */
+const scrollDuration = (item) => `${Math.min(24, Math.max(6, (item.height / item.width) * 3)).toFixed(1)}s`;
+
 function WorkCard({ item, onOpen, wide = false }) {
     const media = CARD_MEDIA[item.category] ?? CARD_MEDIA.apps;
 
@@ -31,15 +34,31 @@ function WorkCard({ item, onOpen, wide = false }) {
             onClick={onOpen}
             className="group flex h-full w-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-card text-left transition-[border-color,box-shadow] duration-300 hover:border-brand hover:shadow-lg"
         >
-            <span className={`relative block w-full overflow-hidden ${wide ? 'aspect-[3/1]' : 'aspect-[4/3]'} ${media.frame}`}>
-                <img
-                    src={item.thumb}
-                    alt={`${item.title} — ${LABELS[item.category]}`}
-                    loading="lazy"
-                    decoding="async"
-                    className={`size-full transition-transform duration-500 group-hover:scale-105 ${media.image}`}
-                />
-                <span className="absolute inset-0 flex items-center justify-center bg-black/0 opacity-0 transition-all duration-300 group-hover:bg-black/45 group-hover:opacity-100">
+            <span
+                className={`relative block w-full overflow-hidden ${wide ? 'aspect-[3/1]' : 'aspect-[4/3]'} ${media.frame} ${item.scroll ? '[container-type:size]' : ''}`}
+            >
+                {item.scroll ? (
+                    // Full-page screenshot: scrolls on its own on phones and tablets, and on hover with a mouse.
+                    <img
+                        src={item.scroll}
+                        alt={`${item.title} — ${LABELS[item.category]}`}
+                        loading="lazy"
+                        decoding="async"
+                        style={{ '--scroll-duration': scrollDuration(item) }}
+                        className="absolute inset-x-0 top-0 block h-auto w-full animate-page-scroll will-change-transform motion-reduce:animate-none [@media(hover:hover)_and_(pointer:fine)]:[animation-play-state:paused] [@media(hover:hover)_and_(pointer:fine)]:group-hover:[animation-play-state:running]"
+                    />
+                ) : (
+                    <img
+                        src={item.thumb}
+                        alt={`${item.title} — ${LABELS[item.category]}`}
+                        loading="lazy"
+                        decoding="async"
+                        className={`size-full transition-transform duration-500 group-hover:scale-105 ${media.image}`}
+                    />
+                )}
+                <span
+                    className={`absolute inset-0 flex items-center justify-center bg-black/0 opacity-0 transition-all duration-300 group-hover:opacity-100 ${item.scroll ? 'items-end pb-4' : 'group-hover:bg-black/45'}`}
+                >
                     <span className="flex items-center gap-2 rounded-full bg-brand px-4 py-2 text-sm font-semibold text-black">
                         <Maximize2 className="size-4" aria-hidden="true" />
                         View project

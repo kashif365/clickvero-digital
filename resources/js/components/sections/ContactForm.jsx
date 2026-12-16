@@ -1,8 +1,9 @@
 import { ChevronDown, CircleCheck } from 'lucide-react';
-import { useId, useState } from 'react';
+import { useId, useRef, useState } from 'react';
 import { api } from '../../lib/api';
 import { useSite } from '../../lib/site';
 import Button from '../ui/Button';
+import Turnstile from '../ui/Turnstile';
 
 const EMPTY = { name: '', email: '', phone: '', subject: '', message: '' };
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -83,12 +84,33 @@ function Field({ id, label, error, required = false, children }) {
  * Quote / contact form posting to POST /api/v1/quotes. `defaultSubject`
  * preselects a service (used on service pages).
  */
-export default function ContactForm({ defaultSubject = '', submitLabel = 'Send Message' }) {
-    const { services } = useSite();
+const MESSAGE_LIMIT = 5000;
+
+function withContext(message, context) {
+    if (!context) {
+        return message;
+    }
+
+    const combined = `${message}\n\n--- From the website chat ---\n${context}`;
+
+    return combined.length > MESSAGE_LIMIT ? `${combined.slice(0, MESSAGE_LIMIT - 1)}…` : combined;
+}
+
+/**
+ * `compact` keeps every field in one column (for narrow spots like the chat
+ * window). `context` is extra text appended to the message, such as the
+ * visitor's chat questions, so the team sees what they asked.
+ */
+export default function ContactForm({ defaultSubject = '', submitLabel = 'Send Message', compact = false, context = '' }) {
+    const { services, captcha_site_key: captchaSiteKey } = useSite();
     const uid = useId();
     const [values, setValues] = useState({ ...EMPTY, subject: defaultSubject });
     const [errors, setErrors] = useState({});
     const [status, setStatus] = useState({ state: 'idle', message: '' });
+    const [captchaToken, setCaptchaToken] = useState('');
+    const captcha = useRef(null);
+    // Honeypot: hidden from people; bots that fill every field reveal themselves.
+    const [honeypot, setHoneypot] = useState('');
 
     const id = (name) => `${uid}-${name}`;
 
@@ -99,7 +121,10 @@ export default function ContactForm({ defaultSubject = '', submitLabel = 'Send M
         'aria-invalid': Boolean(errors[name]),
         'aria-describedby': errors[name] ? `${id(name)}-error` : undefined,
         onChange: (event) => {
-            setValues((current) => ({ ...current, [name]: format(event.target.value) }));
+            setValues((current) => ({
+                ...current,
+                [name]: format(event.target.value),
+            }));
             setErrors((current) => ({ ...current, [name]: undefined }));
         },
     });
@@ -108,6 +133,10 @@ export default function ContactForm({ defaultSubject = '', submitLabel = 'Send M
         event.preventDefault();
 
         const clientErrors = validate(values);
+
+        if (captchaSiteKey && !captchaToken) {
+            clientErrors.captcha_token = 'Please complete the security check.';
+        }
 
         if (Object.keys(clientErrors).length > 0) {
             setErrors(clientErrors);
@@ -125,7 +154,9 @@ export default function ContactForm({ defaultSubject = '', submitLabel = 'Send M
                 email: values.email.trim(),
                 phone: phoneDigits(values.phone),
                 subject: values.subject || null,
-                message: values.message.trim(),
+                message: withContext(values.message.trim(), context),
+                captcha_token: captchaToken || null,
+                company_website: honeypot,
             });
 
             setValues({ ...EMPTY, subject: defaultSubject });
@@ -134,13 +165,19 @@ export default function ContactForm({ defaultSubject = '', submitLabel = 'Send M
         } catch (error) {
             // Laravel returns { errors: { field: [messages] } } on HTTP 422.
             setErrors(Object.fromEntries(Object.entries(error.errors ?? {}).map(([field, messages]) => [field, messages[0]])));
-            setStatus({ state: 'error', message: error.status === 422 ? 'Please fix the highlighted fields and try again.' : error.message });
+            setStatus({
+                state: 'error',
+                message: error.status === 422 ? 'Please fix the highlighted fields and try again.' : error.message,
+            });
+        } finally {
+            // Each captcha token can be used once, so get a fresh one for the next attempt.
+            captcha.current?.reset();
         }
     };
 
     return (
-        <form onSubmit={onSubmit} noValidate className="space-y-5">
-            <div className="grid gap-5 sm:grid-cols-2">
+        <form onSubmit={onSubmit} noValidate className="relative space-y-5">
+            <div className={compact ? 'grid gap-4' : 'grid gap-5 sm:grid-cols-2'}>
                 <Field id={id('name')} label="Your Name" error={errors.name} required>
                     <input type="text" autoComplete="name" maxLength={255} placeholder="Jane Doe" className={FIELD} {...bind('name')} />
                 </Field>
@@ -149,7 +186,7 @@ export default function ContactForm({ defaultSubject = '', submitLabel = 'Send M
                 </Field>
             </div>
 
-            <div className="grid gap-5 sm:grid-cols-2">
+            <div className={compact ? 'grid gap-4' : 'grid gap-5 sm:grid-cols-2'}>
                 <Field id={id('phone')} label="Phone Number (US)" error={errors.phone} required>
                     <input
                         type="tel"
@@ -181,6 +218,41 @@ export default function ContactForm({ defaultSubject = '', submitLabel = 'Send M
             <Field id={id('message')} label="Project Details" error={errors.message} required>
                 <textarea rows={5} maxLength={5000} placeholder="Tell us about your goals, timeline, and budget." className={FIELD} {...bind('message')} />
             </Field>
+
+            {/* Off-screen honeypot field: real visitors never see or reach it. */}
+            <div aria-hidden="true" className="absolute -left-[9999px] h-px w-px overflow-hidden">
+                <label htmlFor={id('company_website')}>Company website</label>
+                <input
+                    type="text"
+                    id={id('company_website')}
+                    name="company_website"
+                    tabIndex={-1}
+                    autoComplete="off"
+                    value={honeypot}
+                    onChange={(event) => setHoneypot(event.target.value)}
+                />
+            </div>
+
+            {captchaSiteKey && (
+                <div>
+                    <Turnstile
+                        ref={captcha}
+                        siteKey={captchaSiteKey}
+                        onToken={(token) => {
+                            setCaptchaToken(token);
+                            setErrors((current) => ({
+                                ...current,
+                                captcha_token: undefined,
+                            }));
+                        }}
+                    />
+                    {errors.captcha_token && (
+                        <p id={`${id('captcha_token')}-error`} className="mt-1.5 text-sm text-red-400">
+                            {errors.captcha_token}
+                        </p>
+                    )}
+                </div>
+            )}
 
             <div aria-live="polite">
                 {status.state === 'success' && (

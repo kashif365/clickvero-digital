@@ -65,4 +65,5 @@ export const api = {
     testimonials: (signal) => request('/testimonials', { signal }),
     team: (signal) => request('/team', { signal }),
     createQuote: (data) => request('/quotes', { method: 'POST', body: data }),
+    chat: (messages) => request('/chat', { method: 'POST', body: { messages } }),
 };

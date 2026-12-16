@@ -1,8 +1,9 @@
-import { ArrowRight, ChevronRight, Globe, Mail, MapPin, Phone } from 'lucide-react';
+import { ArrowRight, ChevronRight, Mail, MapPin, Phone } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { legalLinks } from '../../content/legal';
 import { useSite } from '../../lib/site';
 import Logo from '../ui/Logo';
+import SocialIcon, { socialEntries } from '../ui/SocialIcon';
 
 const USEFUL_LINKS = [
     { to: '/', label: 'Home' },
@@ -14,23 +15,11 @@ const USEFUL_LINKS = [
     ...legalLinks.map((link) => (link.to === '/refund-policy' ? { ...link, label: 'Refund & Return Policy' } : link)),
 ];
 
-/** How many services the footer lists before linking to the full list. */
-const SERVICE_LIMIT = 11;
-
-/** Social links are stored by the admin as either a plain list of URLs or a platform → URL map. */
-function socialEntries(links) {
-    return Object.entries(links ?? {})
-        .map(([key, value]) => ({ label: Number.isNaN(Number(key)) ? key : hostLabel(value), url: value }))
-        .filter((entry) => typeof entry.url === 'string' && /^https?:\/\//.test(entry.url));
-}
-
-function hostLabel(url) {
-    try {
-        return new URL(url).hostname.replace(/^www\./, '').split('.')[0];
-    } catch {
-        return 'link';
-    }
-}
+/**
+ * How many services the footer lists before "View all services". Kept one short
+ * of the Useful Links count so the two columns end level.
+ */
+const SERVICE_LIMIT = USEFUL_LINKS.length - 1;
 
 function Heading({ children }) {
     return <h3 className="mb-5 text-xl font-bold tracking-tight text-white">{children}</h3>;
@@ -153,11 +142,11 @@ export default function Footer() {
                                         href={social.url}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        aria-label={social.label}
+                                        aria-label={`${site.name} on ${social.label}`}
                                         title={social.label}
                                         className="flex size-10 items-center justify-center rounded-full border border-white/20 text-white/80 transition hover:border-brand hover:bg-brand hover:text-black"
                                     >
-                                        <Globe className="size-4" aria-hidden="true" />
+                                        <SocialIcon platform={social.platform} className="size-4" />
                                     </a>
                                 ))}
                             </div>

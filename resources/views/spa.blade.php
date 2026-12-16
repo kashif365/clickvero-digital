@@ -4,7 +4,7 @@
 <head>
 @include('partials.seo-meta')
 
-   <link rel="icon" type="image/svg+xml" href="{{ asset('favicon.svg') }}">
+   @include('partials.favicons')
    <meta name="theme-color" content="#0a0a0a">
 
    <link rel="preconnect" href="https://fonts.bunny.net">

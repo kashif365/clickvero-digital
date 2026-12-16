@@ -11,8 +11,11 @@ export default function PageHero({ eyebrow, title, accent, text, image, cta, bre
     return (
         <section className={`relative flex items-center justify-center overflow-hidden ${tall ? 'min-h-[min(80vh,960px)] md:min-h-[min(90vh,960px)]' : 'min-h-[min(52vh,560px)]'}`}>
             <div className="absolute inset-0 z-0 bg-black">
-                {image && <img src={image} alt="" className="absolute inset-0 size-full object-cover" fetchPriority="high" />}
-                <div className="absolute inset-0 bg-linear-to-b from-black/90 to-black/60" />
+                {image && <img src={image} alt="" className={`absolute inset-0 size-full object-cover ${tall ? "object-[50%_20%]" : ""}`} fetchPriority="high" />}
+                {/* The tall home hero keeps the photo visible on the right and darkens only behind the text. */}
+                <div
+                    className={`absolute inset-0 ${tall ? 'bg-linear-to-r from-black/90 via-black/65 to-black/35' : 'bg-linear-to-b from-black/90 to-black/60'}`}
+                />
             </div>
 
             <div className="container-site relative z-10 pb-12 pt-36 lg:pb-20 lg:pt-40">

@@ -9,7 +9,7 @@ const img = (path) => `/assets/img/${path}`;
 const BRAND = 'Clickvora Digital';
 
 export const images = {
-    hero: img('hero/hero-team-strategy-meeting.webp'),
+    hero: img('hero/hero-agency-team-analytics.webp'),
     discussion: img('hero/hero-marketing-discussion.webp'),
     campaign: img('hero/hero-campaign-success.webp'),
     analytics: img('hero/hero-seo-analytics-dashboard.webp'),
@@ -453,21 +453,19 @@ export const pricing = {
 export const home = {
     hero: {
         eyebrow: 'Digital Marketing Agency in USA',
-        title: 'Digital Marketing Agency That Turns Traffic Into',
+        title: 'Affordable Digital Marketing Agency That Turns Traffic Into',
         accent: 'Revenue',
-        text: `Your business doesn't need just any clicks — it needs the kind that bring in money. ${BRAND} is a USA digital marketing agency that helps brands increase their visibility, reach the right target audience, drive leads, and convert digital traffic into measurable business growth.`,
+        text: `Your business doesn't need just any clicks — it needs the kind that bring in money. ${BRAND} is an affordable USA digital marketing agency that helps brands increase their visibility, reach the right target audience, drive leads, and convert digital traffic into measurable business growth.`,
         cta: 'Get Your Free Strategy Consultation',
         formTitle: 'Ready to Scale Your Business?',
         formText: 'Get your free strategy consultation today.',
         formSubmit: 'Get Free Consultation',
     },
     intro: {
-        title: 'A USA digital marketing agency that turns',
+        title: 'An affordable USA digital marketing agency that turns',
         accent: 'marketing into growth',
         paragraphs: [
-            'With so many businesses having websites these days, companies need more than just a website. They need a results-oriented digital marketing agency that can provide visibility, qualified leads, and sales.',
-            'From startups and local businesses to eCommerce stores and established companies, our team designs and executes a marketing plan specific to your business — across SEO, PPC advertising, social media, content marketing, website building, and conversion-focused campaigns — to boost your online visibility and maximize your return on investment (ROI).',
-            "We don't rely on intuition. We believe in measurable growth, data-driven decisions, and marketing tactics that deliver real business outcomes. Partner with a digital marketing agency known for driving more traffic, leads, and revenue.",
+            'With so many businesses having websites these days, companies need more than just a website. They need a results-oriented digital marketing agency that can provide visibility, qualified leads, and sales.'
         ],
     },
     goals: {

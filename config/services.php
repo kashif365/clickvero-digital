@@ -14,6 +14,21 @@ return [
     |
     */
 
+    // Cloudflare Turnstile captcha on public forms and the admin login (see App\Rules\Turnstile).
+    // Website chat assistant (Claude). Off until ANTHROPIC_API_KEY is set.
+    'anthropic' => [
+        'key' => env('ANTHROPIC_API_KEY'),
+        'chat_model' => env('CHAT_ASSISTANT_MODEL', 'claude-opus-5-5'),
+        // Most chat messages accepted per visitor (IP) per day, and across the whole site per day.
+        'chat_daily_per_visitor' => (int) env('CHAT_ASSISTANT_DAILY_PER_VISITOR', 60),
+        'chat_daily_total' => (int) env('CHAT_ASSISTANT_DAILY_TOTAL', 2000),
+    ],
+
+    'turnstile' => [
+        'site_key' => env('TURNSTILE_SITE_KEY'),
+        'secret_key' => env('TURNSTILE_SECRET_KEY'),
+    ],
+
     'postmark' => [
         'key' => env('POSTMARK_API_KEY'),
     ],

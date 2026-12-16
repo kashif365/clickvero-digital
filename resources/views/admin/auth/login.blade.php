@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Admin Login | Clickvora Digital</title>
-    <link rel="shortcut icon" type="image/x-icon" href="{{ asset('assets/img/icon/favicon.svg') }}">
+    @include('partials.favicons')
     <link rel="stylesheet" href="{{ asset('assets/css/bootstrap.min.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/css/font-awesome-pro.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/css/admin.css') }}">
@@ -44,6 +44,9 @@
             margin: 0 0 26px;
         }
     </style>
+    @if (\App\Rules\Turnstile::enabled())
+        <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+    @endif
 </head>
 
 <body class="admin-login-body">
@@ -67,6 +70,12 @@
                 <label for="password">Password</label>
                 <input type="password" id="password" name="password" class="admin-form-control" required>
             </div>
+            @if (\App\Rules\Turnstile::enabled())
+                {{-- Cloudflare Turnstile captcha; posts its token as cf-turnstile-response. --}}
+                <div class="admin-form-group">
+                    <div class="cf-turnstile" data-sitekey="{{ config('services.turnstile.site_key') }}"></div>
+                </div>
+            @endif
             <button type="submit" class="admin-btn admin-btn-primary" style="width:100%; justify-content:center; padding:11px;">
                 Sign In
             </button>

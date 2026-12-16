@@ -18,6 +18,7 @@
     --animate-marquee: marquee 60s linear infinite;
     --animate-fade-up: fade-up 0.5s ease-out both;
     --animate-fade-in: fade-in 0.35s ease-out both;
+    --animate-page-scroll: page-scroll var(--scroll-duration, 12s) ease-in-out infinite alternate;
 
     @keyframes marquee {
         from {
@@ -25,6 +26,18 @@
         }
         to {
             transform: translateX(-50%);
+        }
+    }
+
+    /* Scrolls a tall screenshot from its top to its bottom inside a frame that is a size container. */
+    @keyframes page-scroll {
+        0%,
+        8% {
+            transform: translateY(0);
+        }
+        92%,
+        100% {
+            transform: translateY(calc(-100% + 100cqh));
         }
     }
 

@@ -17,10 +17,13 @@ class DemoContentSeeder extends Seeder
     public function run(): void
     {
         $testimonials = [
-            ['name' => 'Areeba Khan', 'role' => 'Founder, Northline Retail', 'quote' => 'They translated our product vision into a clean, fast storefront that immediately improved customer engagement.'],
-            ['name' => 'Usman Raza', 'role' => 'CEO, RouteSync Labs', 'quote' => 'They handled strategy, design, and development with the kind of clarity that makes launches feel controlled.'],
-            ['name' => 'Hina Malik', 'role' => 'Marketing Director, Studio Nine', 'quote' => 'The team brought structure to our campaigns and gave us reporting we could actually use in weekly decisions.'],
+            ['name' => 'Emily Carter', 'role' => 'Founder, Northline Retail', 'quote' => 'They translated our product vision into a clean, fast storefront that immediately improved customer engagement.'],
+            ['name' => 'Michael Bennett', 'role' => 'CEO, RouteSync Labs', 'quote' => 'They handled strategy, design, and development with the kind of clarity that makes launches feel controlled.'],
+            ['name' => 'Sarah Mitchell', 'role' => 'Marketing Director, Studio Nine', 'quote' => 'The team brought structure to our campaigns and gave us reporting we could actually use in weekly decisions.'],
         ];
+
+        // Earlier placeholder names, replaced by the ones above.
+        Testimonial::whereIn('name', ['Areeba Khan', 'Usman Raza', 'Hina Malik'])->delete();
 
         foreach ($testimonials as $index => $testimonial) {
             Testimonial::updateOrCreate(['name' => $testimonial['name']], $testimonial + ['sort_order' => $index + 1]);

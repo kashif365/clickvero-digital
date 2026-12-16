@@ -3,6 +3,8 @@ import { useEffect } from 'react';
 import { Link, Outlet, useLocation } from 'react-router-dom';
 import { api } from '../../lib/api';
 import { useAsync, useScrolled } from '../../lib/hooks';
+import { useSite } from '../../lib/site';
+import ChatWidget from './ChatWidget';
 import Footer from './Footer';
 import Header from './Header';
 
@@ -53,16 +55,21 @@ function AdditionalContent({ block }) {
 
 function FloatingActions() {
     const visible = useScrolled(600);
+    const { chat_enabled: chatEnabled } = useSite();
 
     return (
         <>
-            <Link
-                to="/contact"
-                aria-label="Contact us"
-                className="fixed bottom-6 left-4 z-40 flex size-12 items-center justify-center rounded-full bg-brand text-black shadow-lg transition-transform hover:scale-110"
-            >
-                <MessageCircle className="size-5" aria-hidden="true" />
-            </Link>
+            {chatEnabled ? (
+                <ChatWidget />
+            ) : (
+                <Link
+                    to="/contact"
+                    aria-label="Contact us"
+                    className="fixed bottom-6 left-4 z-40 flex size-12 items-center justify-center rounded-full bg-brand text-black shadow-lg transition-transform hover:scale-110"
+                >
+                    <MessageCircle className="size-5" aria-hidden="true" />
+                </Link>
+            )}
             <button
                 type="button"
                 aria-label="Back to top"
