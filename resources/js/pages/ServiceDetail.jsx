@@ -1,5 +1,5 @@
 import { ArrowRight, ArrowUpRight, Check, Phone } from 'lucide-react';
-import { useEffect, useMemo, useState } from 'react';
+import { useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import ContactForm from '../components/sections/ContactForm';
 import ContactSection from '../components/sections/ContactSection';
@@ -13,91 +13,12 @@ import { ErrorState, Skeleton } from '../components/ui/States';
 import { images, serviceMenu } from '../content/site';
 import { serviceWork } from '../content/work';
 import { api } from '../lib/api';
+import { prepareContent, useActiveSection } from '../lib/article';
 import { useAsync } from '../lib/hooks';
 import { serviceIcon, useSite } from '../lib/site';
 import NotFound from './NotFound';
 
 const PROMISES = ['Free, no-obligation quote', 'Reply within one business day', 'No commitment'];
-
-const anchor = (text) =>
-    text
-        .toLowerCase()
-        .replace(/[^a-z0-9]+/g, '-')
-        .replace(/(^-|-$)/g, '');
-
-/**
- * Prepares the admin-authored description for display:
- * - paragraphs that contain nothing but a single link are flagged so CSS can
- *   render them as call-to-action buttons (CSS alone can't tell a lone link from
- *   one inside a sentence, and the sanitizer strips any class authors add);
- * - every <h2> gets an id, and the list of them becomes the "On this page" menu.
- */
-function prepareContent(html) {
-    if (!html || typeof DOMParser === 'undefined') {
-        return { html, toc: [] };
-    }
-
-    const doc = new DOMParser().parseFromString(`<div>${html}</div>`, 'text/html');
-
-    doc.querySelectorAll('p').forEach((paragraph) => {
-        const links = paragraph.querySelectorAll('a');
-
-        if (links.length === 1 && paragraph.textContent.trim() === links[0].textContent.trim()) {
-            paragraph.classList.add('cta');
-        }
-    });
-
-    const used = new Set();
-    const toc = [...doc.querySelectorAll('h2')].map((heading) => {
-        const label = heading.textContent.trim();
-        let id = anchor(label) || 'section';
-
-        while (used.has(id)) {
-            id = `${id}-2`;
-        }
-
-        used.add(id);
-        heading.id = id;
-
-        return { id, label };
-    });
-
-    return { html: doc.body.firstElementChild.innerHTML, toc };
-}
-
-/** Highlights the "On this page" entry for the section currently being read. */
-function useActiveSection(ids) {
-    const [active, setActive] = useState(null);
-
-    useEffect(() => {
-        if (ids.length === 0 || !('IntersectionObserver' in window)) {
-            return undefined;
-        }
-
-        const observer = new IntersectionObserver(
-            (entries) => {
-                const visible = entries.filter((entry) => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
-
-                if (visible[0]) {
-                    setActive(visible[0].target.id);
-                }
-            },
-            { rootMargin: '-110px 0px -65% 0px' },
-        );
-
-        ids.forEach((id) => {
-            const element = document.getElementById(id);
-
-            if (element) {
-                observer.observe(element);
-            }
-        });
-
-        return () => observer.disconnect();
-    }, [ids]);
-
-    return active;
-}
 
 /** Services from the same mega-menu group first, then the rest, excluding the current page. */
 function relatedServices(slug, services) {

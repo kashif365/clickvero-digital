@@ -20,6 +20,7 @@ class BlogResource extends JsonResource
             'published_at' => $this->published_at?->toDateString(),
             // The sanitized article body is only sent on the detail endpoint.
             'content' => $this->when($request->routeIs('api.blogs.show'),$this->content),
+            'updated_at' => $this->when($request->routeIs('api.blogs.show'), fn () => $this->updated_at?->toDateString()),
         ];
     }
 }

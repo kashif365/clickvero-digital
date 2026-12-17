@@ -1,16 +1,23 @@
-import { ArrowLeft, Bot, MessageCircle, RotateCcw, Send, X } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Bot, MessageCircle, RotateCcw, Send, X } from 'lucide-react';
 import { Fragment, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../../lib/api';
+import { buildIndex, findAnswer } from '../../lib/chatMatcher';
 import { useSite } from '../../lib/site';
 import ContactForm from '../sections/ContactForm';
 
-const STORAGE_KEY = 'clickvora-chat';
-// Only the most recent turns go to the server (it accepts at most 20).
-const HISTORY_LIMIT = 19;
-const MAX_LENGTH = 1500;
+const STORAGE_KEY = 'clickvora-chat-v2';
+const MAX_LENGTH = 500;
 
-const SUGGESTIONS = ['What services do you offer?', 'How does your process work?', 'How much does SEO cost?', 'Can you help my Shopify store?'];
+/** Topics offered before the visitor types anything, by knowledge entry id. */
+const STARTERS = ['services', 'pricing', 'process', 'portfolio', 'get-started'];
+const STARTER_LABELS = [
+    { id: 'services', label: 'What services do you offer?' },
+    { id: 'pricing', label: 'How much does it cost?' },
+    { id: 'process', label: 'How does your process work?' },
+    { id: 'portfolio', label: 'Can I see your work?' },
+    { id: 'get-started', label: 'Talk to the team' },
+];
 
 function loadMessages() {
     try {
@@ -97,26 +104,104 @@ export default function ChatWidget() {
         return () => window.removeEventListener('keydown', onKey);
     }, [open]);
 
-    const send = async (text) => {
+    // The answers are fetched once, the first time the chat opens.
+    const knowledge = useRef(null);
+
+    const loadKnowledge = () => {
+        knowledge.current ??= api
+            .chatKnowledge()
+            .then((response) => {
+                const entries = response.data.entries;
+
+                return { entries, byId: new Map(entries.map((entry) => [entry.id, entry])), index: buildIndex(entries) };
+            })
+            .catch((requestError) => {
+                knowledge.current = null;
+                throw requestError;
+            });
+
+        return knowledge.current;
+    };
+
+    useEffect(() => {
+        if (open) {
+            loadKnowledge().catch(() => {});
+        }
+    }, [open]);
+
+    const replyFor = ({ byId, index }, text, entryId) => {
+        const suggestions = (list) => list.filter(Boolean).map((entry) => ({ id: entry.id, label: entry.title ?? entry.question }));
+        const starters = () => suggestions(STARTERS.map((id) => byId.get(id)));
+
+        if (entryId) {
+            const entry = byId.get(entryId);
+            const related = entry.related ? entry.related.map((id) => byId.get(id)) : findAnswer(index, entry.question).related;
+
+            return {
+                role: 'assistant',
+                content: entry.answer,
+                link: entry.link,
+                action: entry.action,
+                suggestions: suggestions(related.filter((item) => item?.id !== entry.id)),
+            };
+        }
+
+        const result = findAnswer(index, text);
+
+        if (result.kind === 'greeting') {
+            return { role: 'assistant', content: `Hello! 👋 What can I help you with today? Pick a topic or type your question.`, suggestions: starters() };
+        }
+
+        if (result.kind === 'thanks') {
+            return { role: 'assistant', content: "You're welcome! Is there anything else you'd like to know?", suggestions: starters().slice(0, 3) };
+        }
+
+        if (result.kind === 'bye') {
+            return {
+                role: 'assistant',
+                content: "Thanks for stopping by! If you need anything later, I'm right here — or request a free quote and our team will be in touch.",
+                action: 'quote',
+            };
+        }
+
+        if (result.kind === 'answer') {
+            const { entry } = result;
+            const related = entry.related ? entry.related.map((id) => byId.get(id)) : result.related;
+
+            return {
+                role: 'assistant',
+                content: entry.answer,
+                link: entry.link,
+                action: entry.action,
+                suggestions: suggestions(related.filter((item) => item?.id !== entry.id)),
+            };
+        }
+
+        return {
+            role: 'assistant',
+            content:
+                "I'm not sure I have an answer for that one. Try one of these topics, or request a free quote and a real person from our team will answer you personally.",
+            action: 'quote',
+            suggestions: suggestions(result.related).length ? suggestions(result.related) : starters(),
+        };
+    };
+
+    const send = async (text, entryId = null) => {
         const content = text.trim().slice(0, MAX_LENGTH);
 
         if (!content || pending) {
             return;
         }
 
-        const next = [...messages, { role: 'user', content }];
-        setMessages(next);
+        setMessages((current) => [...current, { role: 'user', content }]);
         setInput('');
         setError('');
         setPending(true);
 
         try {
-            // Send an odd number of turns so the history starts and ends with the visitor.
-            const history = next.slice(-HISTORY_LIMIT);
-            const response = await api.chat(history[0].role === 'user' ? history : history.slice(1));
-            setMessages((current) => [...current, { role: 'assistant', content: response.data.reply }]);
+            const [data] = await Promise.all([loadKnowledge(), new Promise((resolve) => setTimeout(resolve, 450))]);
+            setMessages((current) => [...current, replyFor(data, content, entryId)]);
         } catch (requestError) {
-            // Take the unanswered question back out so the conversation stays in order.
             setMessages((current) => current.slice(0, -1));
             setInput(content);
             setError(requestError.message);
@@ -182,7 +267,7 @@ export default function ChatWidget() {
                             <p className="truncate text-sm font-semibold text-white">{view === 'quote' ? 'Get a free quote' : `${name} Assistant`}</p>
                             <p className="flex items-center gap-1.5 text-xs text-white/55">
                                 <span className="size-1.5 rounded-full bg-green-400" aria-hidden="true" />
-                                {view === 'quote' ? 'We reply within one business day' : 'AI assistant · online 24/7'}
+                                {view === 'quote' ? 'We reply within one business day' : 'Instant answers · 24/7'}
                             </p>
                         </div>
                         {view === 'chat' && messages.length > 0 && (
@@ -215,30 +300,81 @@ export default function ChatWidget() {
                         <>
                             <div ref={listRef} className="flex-1 space-y-3 overflow-y-auto p-4" aria-live="polite">
                                 <Bubble role="assistant">
-                                    Hi! I'm the {name} assistant. Ask me anything about our SEO, PPC, social media, web development or design services, and I'll
-                                    point you in the right direction.
+                                    Hi! I'm the {name} assistant. Pick a topic below or type a question about our SEO, PPC, social media, web or design
+                                    services.
                                 </Bubble>
 
                                 {messages.length === 0 && (
                                     <div className="flex flex-wrap gap-2 pt-1">
-                                        {SUGGESTIONS.map((suggestion) => (
+                                        {STARTER_LABELS.map((starter) => (
                                             <button
-                                                key={suggestion}
+                                                key={starter.id}
                                                 type="button"
-                                                onClick={() => send(suggestion)}
-                                                className="rounded-full border border-brand/40 px-3 py-1.5 text-xs text-brand transition-colors hover:bg-brand hover:text-black"
+                                                onClick={() => send(starter.label, starter.id)}
+                                                className="rounded-full border border-brand/40 px-3 py-1.5 text-left text-xs text-brand transition-colors hover:bg-brand hover:text-black"
                                             >
-                                                {suggestion}
+                                                {starter.label}
                                             </button>
                                         ))}
                                     </div>
                                 )}
 
-                                {messages.map((message, index) => (
-                                    <Bubble key={index} role={message.role}>
-                                        {message.role === 'assistant' ? <RichText text={message.content} onNavigate={() => setOpen(false)} /> : message.content}
-                                    </Bubble>
-                                ))}
+                                {messages.map((message, index) => {
+                                    const latest = index === messages.length - 1;
+
+                                    return (
+                                        <div key={index} className="space-y-2">
+                                            <Bubble role={message.role}>
+                                                {message.role === 'assistant' ? (
+                                                    <RichText text={message.content} onNavigate={() => setOpen(false)} />
+                                                ) : (
+                                                    message.content
+                                                )}
+                                            </Bubble>
+                                            {message.role === 'assistant' && (message.link || message.action === 'quote') && (
+                                                <div className="flex flex-wrap gap-2">
+                                                    {message.link && (
+                                                        <Link
+                                                            to={message.link.to}
+                                                            onClick={() => setOpen(false)}
+                                                            className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3.5 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-brand hover:text-black"
+                                                        >
+                                                            {message.link.label}
+                                                            <ArrowRight className="size-3.5" aria-hidden="true" />
+                                                        </Link>
+                                                    )}
+                                                    {message.action === 'quote' && (
+                                                        <button
+                                                            type="button"
+                                                            onClick={() => setView('quote')}
+                                                            className="inline-flex items-center gap-1.5 rounded-full bg-brand px-3.5 py-1.5 text-xs font-semibold text-black hover:bg-brand-soft"
+                                                        >
+                                                            Get a free quote
+                                                            <ArrowRight className="size-3.5" aria-hidden="true" />
+                                                        </button>
+                                                    )}
+                                                </div>
+                                            )}
+                                            {latest && message.suggestions?.length > 0 && (
+                                                <div className="pt-1">
+                                                    <p className="mb-1.5 text-[11px] uppercase tracking-wider text-white/40">You might also ask</p>
+                                                    <div className="flex flex-wrap gap-2">
+                                                        {message.suggestions.map((suggestion) => (
+                                                            <button
+                                                                key={suggestion.id}
+                                                                type="button"
+                                                                onClick={() => send(suggestion.label, suggestion.id)}
+                                                                className="rounded-full border border-brand/40 px-3 py-1.5 text-left text-xs text-brand transition-colors hover:bg-brand hover:text-black"
+                                                            >
+                                                                {suggestion.label}
+                                                            </button>
+                                                        ))}
+                                                    </div>
+                                                </div>
+                                            )}
+                                        </div>
+                                    );
+                                })}
 
                                 {pending && (
                                     <div className="flex justify-start" aria-label="Assistant is typing">
@@ -307,7 +443,7 @@ export default function ChatWidget() {
                                     </button>
                                 </form>
                                 <p className="mt-2 text-center text-[11px] text-white/40">
-                                    AI answers can be wrong. Please don't share passwords or payment details.
+                                    Automated answers from our site. For anything specific, request a free quote.
                                 </p>
                             </div>
                         </>

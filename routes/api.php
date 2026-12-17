@@ -27,6 +27,6 @@ Route::prefix('v1')->name('api.')->group(function () {
     Route::get('testimonials', [TestimonialController::class, 'index'])->name('testimonials.index');
     Route::get('team', [TeamController::class, 'index'])->name('team.index');
 
-    Route::post('chat', [ChatController::class, 'store'])->middleware('throttle:chat')->name('chat');
+    Route::get('chat-knowledge', [ChatController::class, 'knowledge'])->name('chat.knowledge');
     Route::post('quotes', [QuoteController::class, 'store'])->middleware('throttle:6,1')->name('quotes.store');
 });

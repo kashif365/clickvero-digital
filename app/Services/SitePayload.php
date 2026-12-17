@@ -24,8 +24,6 @@ class SitePayload
             'address' => $settings->contact_address,
             'social_links' => $settings->social_links ?? [],
             // Public Turnstile site key; null when the captcha is switched off.
-            // Whether the AI chat assistant is switched on (an API key is configured).
-            'chat_enabled' => ChatAssistant::enabled(),
             'captcha_site_key' => Turnstile::enabled() ? config('services.turnstile.site_key') : null,
             'services' => Service::active()->ordered()
                 ->get(['id', 'name', 'slug', 'short_description', 'banner_image'])
