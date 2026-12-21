@@ -32,7 +32,7 @@ class DesignContentSeeder extends ServicePageContentSeeder
             'seo_description' => 'Get professional Graphic Designing Services to make your brand stand out. Explore creative designs, stunning visuals and custom graphics that attract customers.',
             'keywords' => 'graphic designing services, graphic design agency, logo design, brand identity, social media graphic design, advertising design, print design, packaging design, infographic design, local graphic designers',
             'description' => <<<'HTML'
-                <p>You only have a few seconds to make an impression. In today's competitive digital world, ordinary visuals get ignored, while standout design builds trust and inspires action. Clickvora Digital provides professional <strong>graphic designing services</strong> that help your business create a memorable brand identity, boost engagement, and increase sales.</p>
+                <p>You only have a few seconds to make an impression. In today's competitive digital world, ordinary visuals get ignored, while standout design builds trust and inspires action. Affordable Digital Marketing Services provides professional <strong>graphic designing services</strong> that help your business create a memorable brand identity, boost engagement, and increase sales.</p>
                 <p>Whether you're creating a brand-new identity for a startup, optimizing an eCommerce store for conversions, or strengthening the visual identity of an established brand, our graphic design team can provide the <a href="/service">right solution</a> for your needs. Instead of pre-made templates or rushed graphics, we make your visuals strategic — bringing together creativity, brand psychology, and marketing principles to help your business stand out from the crowd.</p>
                 <p><a href="/contact">Start Your Design Project →</a></p>
 
@@ -59,7 +59,7 @@ class DesignContentSeeder extends ServicePageContentSeeder
                     <li>Increased customer loyalty</li>
                     <li>Better advertising results</li>
                 </ul>
-                <p>At Clickvora Digital, we combine creativity with marketing strategy so every design is both useful and adds measurable value.</p>
+                <p>At Affordable Digital Marketing Services, we combine creativity with marketing strategy so every design is both useful and adds measurable value.</p>
 
                 <h2>Our Graphic Designing Services</h2>
                 <p>We offer complete design solutions for businesses of all sizes.</p>
@@ -150,7 +150,7 @@ class DesignContentSeeder extends ServicePageContentSeeder
                 </ul>
                 <p>We transform complex information into visually appealing, easy-to-understand graphics.</p>
 
-                <h2>What Makes Clickvora Digital Different</h2>
+                <h2>What Makes Affordable Digital Marketing Services Different</h2>
                 <p>Many graphic design companies focus only on appearance. We focus on results. Our approach combines:</p>
                 <ul>
                     <li><strong>Strategic thinking:</strong> Every design decision considers branding, marketing, and customer psychology.</li>
@@ -199,10 +199,10 @@ class DesignContentSeeder extends ServicePageContentSeeder
                 </ul>
 
                 <h2>Looking for Local Graphic Designers?</h2>
-                <p>Many businesses look for local graphic designers who offer personal attention and dependable communication. Clickvora Digital combines that personal service with the skills and experience of a modern digital agency. Whether your business is local, national, or international, we're here to help with your design.</p>
+                <p>Many businesses look for local graphic designers who offer personal attention and dependable communication. Affordable Digital Marketing Services combines that personal service with the skills and experience of a modern digital agency. Whether your business is local, national, or international, we're here to help with your design.</p>
 
                 <h2>Freelance Graphic Design vs Professional Agency Support</h2>
-                <p>A freelance graphic designer can be a good fit for smaller projects, but businesses that need a broader plan often need more. With Clickvora Digital, you gain access to:</p>
+                <p>A freelance graphic designer can be a good fit for smaller projects, but businesses that need a broader plan often need more. With Affordable Digital Marketing Services, you gain access to:</p>
                 <ul>
                     <li>Multiple design specialists</li>
                     <li>Consistent quality standards</li>
@@ -224,7 +224,7 @@ class DesignContentSeeder extends ServicePageContentSeeder
                 </ul>
                 <p>We don't force your company into a mold — we create designs that reflect your brand and help you measure success.</p>
 
-                <h2>Why Businesses Choose Clickvora Digital</h2>
+                <h2>Why Businesses Choose Affordable Digital Marketing Services</h2>
                 <p>Clients trust us because we deliver more than attractive visuals. They choose us for:</p>
                 <ul>
                     <li>Unique creative solutions</li>
@@ -239,7 +239,7 @@ class DesignContentSeeder extends ServicePageContentSeeder
 
                 <h2>Ready to Transform Your Brand?</h2>
                 <p>Your competitors are investing more in their branding, imagery, and marketing materials every day. Don't let outdated or mediocre design hold your business back.</p>
-                <p>Partner with Clickvora Digital for professional graphic designing services that elevate your brand, strengthen your marketing, and contribute to real growth. From branding and packaging to social media graphics and website visuals, we're ready to support your marketing, social media, or complete creative needs.</p>
+                <p>Partner with Affordable Digital Marketing Services for professional graphic designing services that elevate your brand, strengthen your marketing, and contribute to real growth. From branding and packaging to social media graphics and website visuals, we're ready to support your marketing, social media, or complete creative needs.</p>
                 <p><a href="/contact">Talk to Our Design Team →</a></p>
                 HTML,
             'faqs' => [
@@ -250,7 +250,7 @@ class DesignContentSeeder extends ServicePageContentSeeder
                 ['question' => 'Can you design social media graphics?', 'answer' => 'Absolutely. We create professional social media graphics for Instagram, Facebook, LinkedIn, X, Pinterest, and other platforms to improve engagement and brand visibility.'],
                 ['question' => 'Do you provide logo design services?', 'answer' => 'Yes. We create custom logos and complete brand identity systems designed to strengthen brand recognition and establish a professional market presence.'],
                 ['question' => 'Are your graphic design services suitable for small businesses?', 'answer' => 'Yes. Our services are designed for startups, small businesses, growing brands, and established organizations seeking professional visual communication.'],
-                ['question' => 'How do I get started with Clickvora Digital?', 'answer' => 'Simply contact our team with your project requirements. We will discuss your goals, recommend suitable solutions, and create a design strategy tailored to your business.'],
+                ['question' => 'How do I get started with Affordable Digital Marketing Services?', 'answer' => 'Simply contact our team with your project requirements. We will discuss your goals, recommend suitable solutions, and create a design strategy tailored to your business.'],
             ],
         ];
     }
@@ -272,7 +272,7 @@ class DesignContentSeeder extends ServicePageContentSeeder
 
                 <h2>Custom Logo Design That Gives Your Brand a Competitive Edge</h2>
                 <p>First impressions last, and your visual identity shapes them. A well-considered logo conveys professionalism and identity, and sends a clear message to everyone who sees your business. Our custom logo design isn't only about attractive graphics: before creating any concept, we consider your target audience, industry, brand personality, and long-term business goals.</p>
-                <p>At Clickvora Digital, we believe every business has its own story, and your logo should embody it — not look like hundreds of others competing for attention. From simple brand marks to complete corporate identities, we help businesses build a consistent, memorable image.</p>
+                <p>At Affordable Digital Marketing Services, we believe every business has its own story, and your logo should embody it — not look like hundreds of others competing for attention. From simple brand marks to complete corporate identities, we help businesses build a consistent, memorable image.</p>
                 <p><strong>What makes our approach different</strong></p>
                 <ul>
                     <li>Original concepts developed around your brand identity</li>
@@ -307,7 +307,7 @@ class DesignContentSeeder extends ServicePageContentSeeder
                 <h3>6. Corporate &amp; Brand Identity Logo Design</h3>
                 <p>A professional business needs a visual identity that signals reliability and consistency. Our corporate logo design creates sleek, effective, versatile logos, shaped by your industry, positioning, audience expectations, and communication style to support your professional image.</p>
 
-                <h2>Why Choose Clickvora Digital for Logo Design</h2>
+                <h2>Why Choose Affordable Digital Marketing Services for Logo Design</h2>
                 <p>Hiring a logo designer isn't just about getting a beautiful logo. You need a creative partner who understands how visual identity shapes brand perception. Our goal is a logo that reflects your business and helps it grow.</p>
                 <ul>
                     <li><strong>Brand-focused creativity:</strong> We start by understanding your business, audience, and objectives before exploring design concepts.</li>
@@ -365,21 +365,21 @@ class DesignContentSeeder extends ServicePageContentSeeder
                 <p>Our goal is a logo that looks elegant and serves your business every day.</p>
 
                 <h2>Ready to Give Your Business a Memorable Identity?</h2>
-                <p>Your competitors are already competing for attention. Don't let an outdated, generic, or forgettable visual identity hold your business back. Clickvora Digital's creative, professional logo designing services help you build a unique brand identity.</p>
+                <p>Your competitors are already competing for attention. Don't let an outdated, generic, or forgettable visual identity hold your business back. Affordable Digital Marketing Services's creative, professional logo designing services help you build a unique brand identity.</p>
                 <p>Whether you need a fresh take on your existing branding or a brand-new logo, we're ready to understand your vision and turn it into a meaningful visual concept. Let's create something your customers will recognize and remember.</p>
                 <p><a href="/contact">Start Your Logo Design Project →</a></p>
                 HTML,
             'faqs' => [
                 ['question' => 'What are logo designing services?', 'answer' => 'Logo designing services involve creating a unique visual identity for a business, organization, or personal brand. They typically include concept development, typography selection, color planning, symbol creation, and final logo artwork to help a brand establish recognition and communicate its identity.'],
                 ['question' => 'Why does my business need a professional logo?', 'answer' => 'A professional logo helps establish a consistent brand image, improve recognition, communicate credibility, and distinguish your business from competitors. It also provides a visual foundation for your website, social media, marketing campaigns, and printed materials.'],
-                ['question' => 'How much do custom logo designing services cost?', 'answer' => 'The cost of custom logo designing services depends on design complexity, project requirements, number of concepts, revisions, and final deliverables. Contact Clickvora Digital to discuss your requirements and receive a suitable project quotation.'],
+                ['question' => 'How much do custom logo designing services cost?', 'answer' => 'The cost of custom logo designing services depends on design complexity, project requirements, number of concepts, revisions, and final deliverables. Contact Affordable Digital Marketing Services to discuss your requirements and receive a suitable project quotation.'],
                 ['question' => 'How long does it take to design a custom logo?', 'answer' => 'Logo design timelines depend on project scope, creative complexity, feedback, and revision requirements. A clear project brief and timely feedback can help make the design process more efficient.'],
                 ['question' => 'What types of logos can you create?', 'answer' => 'Professional logo design can include minimalist logos, wordmarks, lettermarks, symbol-based logos, combination marks, modern business logos, and corporate identities. The best option depends on your business personality and branding objectives.'],
                 ['question' => 'Will my logo be unique and custom-designed?', 'answer' => 'Custom logo design focuses on developing original concepts around your business requirements, rather than simply selecting a generic template. Your design direction and project scope should be agreed upon before work begins.'],
                 ['question' => 'Which file formats should I receive with my logo?', 'answer' => 'Common logo formats include PNG, JPG, SVG, PDF, and AI or EPS where included in the agreed package. Vector formats are particularly useful for resizing artwork without losing quality.'],
                 ['question' => 'Can you redesign my existing business logo?', 'answer' => 'Yes. Logo redesign projects can refresh an outdated visual identity while retaining recognizable brand elements where appropriate. The process may involve updating typography, colors, symbols, proportions, or the overall design direction.'],
                 ['question' => 'Are your logo designing services suitable for startups?', 'answer' => 'Yes. Startups can benefit from custom logo design because a consistent visual identity helps establish their presence, communicate professionalism, and create a recognizable foundation for future marketing.'],
-                ['question' => 'How can I order logo designing services from Clickvora Digital?', 'answer' => 'You can contact Clickvora Digital with your business name, industry, design preferences, and project requirements. Our team can discuss your goals, recommend a suitable design direction, and explain the next steps for starting your project.'],
+                ['question' => 'How can I order logo designing services from Affordable Digital Marketing Services?', 'answer' => 'You can contact Affordable Digital Marketing Services with your business name, industry, design preferences, and project requirements. Our team can discuss your goals, recommend a suitable design direction, and explain the next steps for starting your project.'],
             ],
         ];
     }
@@ -395,7 +395,7 @@ class DesignContentSeeder extends ServicePageContentSeeder
             'seo_description' => 'Transform your ideas into powerful visuals with Print Design Services. Get creative business cards, posters and brochures designed to capture attention.',
             'keywords' => 'print design services, brochure design, flyer design, business card design, poster and banner design, catalog design, label design, print-ready artwork',
             'description' => <<<'HTML'
-                <p>Your brand deserves more than ordinary visuals. It deserves designs that catch the eye, communicate value, and motivate customers to act. Clickvora Digital provides professional <strong>print design services</strong> that turn your marketing ideas into printed materials — from eye-catching brochures and promotional flyers to business cards, product catalogs, posters, and custom marketing collateral — all shaped by strategic thinking and strong design.</p>
+                <p>Your brand deserves more than ordinary visuals. It deserves designs that catch the eye, communicate value, and motivate customers to act. Affordable Digital Marketing Services provides professional <strong>print design services</strong> that turn your marketing ideas into printed materials — from eye-catching brochures and promotional flyers to business cards, product catalogs, posters, and custom marketing collateral — all shaped by strategic thinking and strong design.</p>
                 <p>Print marketing isn't just about arranging <a href="/services/creative-graphic-design-services">graphics</a> and text. It's about creating a brand experience customers can see, touch, and remember. That's why we focus on meaningful layouts, engaging visuals, consistent branding, and polished presentation.</p>
                 <p><a href="/contact">Get Your Custom Print Design Today →</a></p>
 
@@ -420,7 +420,7 @@ class DesignContentSeeder extends ServicePageContentSeeder
                 <h3>6. Packaging and Label Design</h3>
                 <p>Your product packaging is part of the customer experience. Custom packaging and label designs convey quality, personality, and brand recognition, with attention to visual consistency, practical layouts, and presentation. For complete packaging projects, explore our dedicated <a href="/services/packaging-design-services">packaging design services</a>.</p>
 
-                <h2>Why Choose Clickvora Digital for Print Design Services</h2>
+                <h2>Why Choose Affordable Digital Marketing Services for Print Design Services</h2>
                 <p>The right creative partner makes a big difference to how customers see your business. We believe design should be creative and serve a clear marketing goal.</p>
                 <ul>
                     <li><strong>Brand-focused creativity:</strong> Every design is consistent with your brand image, fonts, style, and messaging.</li>
@@ -465,22 +465,22 @@ class DesignContentSeeder extends ServicePageContentSeeder
                 <p>From a single business card to a full suite of branded marketing pieces, we help businesses communicate with confidence.</p>
 
                 <h2>Get Print Design Services That Make Every Impression Count</h2>
-                <p>Your marketing materials need a <a href="/services/logo-design-services">creative, brand-led solution</a> that goes beyond ordinary design. Whether you need a compelling brochure, an attractive flyer, professional business cards, or custom product packaging, Clickvora Digital is here to bring your vision to life.</p>
+                <p>Your marketing materials need a <a href="/services/logo-design-services">creative, brand-led solution</a> that goes beyond ordinary design. Whether you need a compelling brochure, an attractive flyer, professional business cards, or custom product packaging, Affordable Digital Marketing Services is here to bring your vision to life.</p>
                 <p>Let's design print materials that align with your brand, your audience, and your business objectives.</p>
                 <p><a href="/contact">Request a Free Consultation →</a></p>
 
                 <h2>Final Thoughts: Make Your Brand Stand Out Beyond the Screen</h2>
-                <p>In a competitive marketplace, every brand touchpoint matters. Each brochure, flyer, and business card is another chance to make your brand more recognizable, convey your message, and leave a lasting impression. Clickvora Digital is a creative partner dedicated to turning your ideas into professional, purposeful, brand-aligned designs.</p>
+                <p>In a competitive marketplace, every brand touchpoint matters. Each brochure, flyer, and business card is another chance to make your brand more recognizable, convey your message, and leave a lasting impression. Affordable Digital Marketing Services is a creative partner dedicated to turning your ideas into professional, purposeful, brand-aligned designs.</p>
                 HTML,
             'faqs' => [
                 ['question' => 'What are print design services?', 'answer' => "Print design services involve creating visual materials intended for physical printing. These include brochures, flyers, business cards, posters, banners, catalogs, magazines, packaging, and promotional materials designed to communicate a brand's message effectively."],
-                ['question' => 'What types of print materials can Clickvora Digital design?', 'answer' => 'Clickvora Digital offers creative design solutions for brochures, flyers, leaflets, business cards, posters, banners, product catalogs, magazines, packaging, labels, and other custom marketing materials based on your project requirements.'],
+                ['question' => 'What types of print materials can Affordable Digital Marketing Services design?', 'answer' => 'Affordable Digital Marketing Services offers creative design solutions for brochures, flyers, leaflets, business cards, posters, banners, product catalogs, magazines, packaging, labels, and other custom marketing materials based on your project requirements.'],
                 ['question' => 'Why is professional print design important for businesses?', 'answer' => 'Professional print design helps businesses establish brand consistency, create positive first impressions, communicate information clearly, and improve the presentation of their products and services. Well-designed marketing materials can also support promotional campaigns and customer engagement.'],
                 ['question' => 'Can you create custom print designs according to my brand identity?', 'answer' => 'Yes. Custom designs can be developed around your brand guidelines, preferred colors, typography, logo, messaging, and target audience. This helps maintain a consistent and recognizable brand appearance across different printed materials.'],
                 ['question' => 'Do you provide print-ready design files?', 'answer' => "Yes. Final artwork can be prepared in agreed print-ready formats according to your printer's requirements. These may include PDF, AI, EPS, or other suitable formats, with appropriate dimensions, bleed, and color settings where required."],
                 ['question' => 'What information do you need to start a print design project?', 'answer' => 'Typically, we need your business details, project type, design dimensions, brand assets, content, preferred visual style, and printing specifications. Any reference designs or examples you like can also help establish the creative direction.'],
-                ['question' => 'How much do professional print design services cost?', 'answer' => 'Pricing depends on the design type, project complexity, number of deliverables, customization requirements, and revisions included in the scope. Contact Clickvora Digital with your project details to discuss a suitable quotation.'],
-                ['question' => 'How can I get started with Clickvora Digital?', 'answer' => 'Getting started is simple. Contact Clickvora Digital, share your design requirements, and discuss your project goals. Our team can help determine the right creative direction for your print marketing needs.'],
+                ['question' => 'How much do professional print design services cost?', 'answer' => 'Pricing depends on the design type, project complexity, number of deliverables, customization requirements, and revisions included in the scope. Contact Affordable Digital Marketing Services with your project details to discuss a suitable quotation.'],
+                ['question' => 'How can I get started with Affordable Digital Marketing Services?', 'answer' => 'Getting started is simple. Contact Affordable Digital Marketing Services, share your design requirements, and discuss your project goals. Our team can help determine the right creative direction for your print marketing needs.'],
             ],
         ];
     }
@@ -496,7 +496,7 @@ class DesignContentSeeder extends ServicePageContentSeeder
             'seo_description' => 'Custom Packaging Design Services for boxes, labels, food, beverage, and beauty products. Get print-ready packaging that attracts buyers and builds your brand.',
             'keywords' => 'packaging design services, custom packaging design, product packaging design, box packaging design, food and beverage packaging, cosmetic packaging design, label and sticker design, packaging redesign',
             'description' => <<<'HTML'
-                <p>Packaging is more than protection — it's part of the product. It's the first impression, the silent salesperson, and one of the most powerful influences on buying decisions. Clickvora Digital offers creative <strong>packaging design services</strong> that help businesses turn ordinary products into memorable brands.</p>
+                <p>Packaging is more than protection — it's part of the product. It's the first impression, the silent salesperson, and one of the most powerful influences on buying decisions. Affordable Digital Marketing Services offers creative <strong>packaging design services</strong> that help businesses turn ordinary products into memorable brands.</p>
                 <p>Whether you're launching a new product line or revitalizing an existing brand, we design bespoke packaging that blends great looks, strong branding, and customer needs. From concept development to print-ready artwork, our aim is packaging that gets your product noticed, conveys its value, and encourages shoppers to choose your brand.</p>
                 <p><a href="/contact">Get Your Custom Packaging Design Today →</a></p>
 
@@ -534,8 +534,8 @@ class DesignContentSeeder extends ServicePageContentSeeder
                 <h3>6. Packaging Redesign and Rebranding</h3>
                 <p>If your packaging no longer reflects your brand or stands out on the shelf, a redesign can refresh it. We update layouts, typography, colors, and graphics while keeping the recognizable elements your customers already trust.</p>
 
-                <h2>Why Choose Clickvora Digital for Packaging Design</h2>
-                <p>The right design partner can make all the difference in how your product is presented to the market. At Clickvora Digital, packaging is a business investment, not just a creative project — we combine strategic thinking with eye-catching visual execution.</p>
+                <h2>Why Choose Affordable Digital Marketing Services for Packaging Design</h2>
+                <p>The right design partner can make all the difference in how your product is presented to the market. At Affordable Digital Marketing Services, packaging is a business investment, not just a creative project — we combine strategic thinking with eye-catching visual execution.</p>
                 <ul>
                     <li><strong>Brand-focused creativity:</strong> Designs aligned with your business identity and positioning.</li>
                     <li><strong>Tailored solutions:</strong> Packaging concepts developed around your specific product requirements.</li>
@@ -583,18 +583,18 @@ class DesignContentSeeder extends ServicePageContentSeeder
                 <p>Whether you're a startup introducing your first product or an established business expanding its range, the right packaging strategy helps build your presence in the market.</p>
 
                 <h2>Ready to Transform Your Product Packaging?</h2>
-                <p>Your product deserves more than ordinary packaging. It deserves a visual identity that grabs attention, conveys quality, and makes your brand memorable. Partner with Clickvora Digital for creative, tailor-made, strategic packaging design, and let's turn your product vision into packaging that resonates with customers and supports your business goals.</p>
+                <p>Your product deserves more than ordinary packaging. It deserves a visual identity that grabs attention, conveys quality, and makes your brand memorable. Partner with Affordable Digital Marketing Services for creative, tailor-made, strategic packaging design, and let's turn your product vision into packaging that resonates with customers and supports your business goals.</p>
                 <p><a href="/contact">Request Your Packaging Design Quote →</a></p>
                 HTML,
             'faqs' => [
                 ['question' => 'What are packaging design services?', 'answer' => 'Packaging design services involve creating the visual appearance and layout of product packaging. They include branding, typography, colors, graphics, labels, structural considerations, and print-ready artwork to help products look professional and communicate their value.'],
                 ['question' => 'Why is professional packaging design important?', 'answer' => 'Professional packaging design helps products attract attention, build brand recognition, communicate important information, and create a positive customer experience. It can also help businesses differentiate their products in competitive markets.'],
-                ['question' => 'What types of packaging can Clickvora Digital design?', 'answer' => 'Clickvora Digital offers customized packaging design solutions for product boxes, food packaging, beverage labels, cosmetic packaging, retail packaging, stickers, product labels, and other business-specific packaging requirements.'],
-                ['question' => 'How much do custom packaging design services cost?', 'answer' => 'The cost depends on the packaging type, design complexity, number of variations, and project requirements. Contact Clickvora Digital with your specifications to request a customized quote.'],
+                ['question' => 'What types of packaging can Affordable Digital Marketing Services design?', 'answer' => 'Affordable Digital Marketing Services offers customized packaging design solutions for product boxes, food packaging, beverage labels, cosmetic packaging, retail packaging, stickers, product labels, and other business-specific packaging requirements.'],
+                ['question' => 'How much do custom packaging design services cost?', 'answer' => 'The cost depends on the packaging type, design complexity, number of variations, and project requirements. Contact Affordable Digital Marketing Services with your specifications to request a customized quote.'],
                 ['question' => 'Do you provide print-ready packaging design files?', 'answer' => "Yes. Print-ready artwork can be prepared according to your printer's technical requirements, including dimensions, dielines, bleed, color settings, and file format."],
                 ['question' => 'Can you redesign my existing product packaging?', 'answer' => 'Yes. Existing packaging can be refreshed through improved layouts, typography, colors, graphics, and brand presentation while maintaining important elements of your established identity.'],
                 ['question' => 'How long does a packaging design project take?', 'answer' => 'The timeline depends on project complexity, the number of packaging variations, feedback rounds, and approval requirements. A project timeline can be discussed after reviewing your specific needs.'],
-                ['question' => 'How do I get started with Clickvora Digital?', 'answer' => 'Getting started is simple. Share your product details, packaging requirements, brand guidelines, and design preferences with Clickvora Digital. Our team can review your project and discuss the next steps.'],
+                ['question' => 'How do I get started with Affordable Digital Marketing Services?', 'answer' => 'Getting started is simple. Share your product details, packaging requirements, brand guidelines, and design preferences with Affordable Digital Marketing Services. Our team can review your project and discuss the next steps.'],
             ],
         ];
     }

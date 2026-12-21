@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>@yield('title', 'Admin') | Clickvora Digital</title>
+    <title>@yield('title', 'Admin') | Affordable Digital Marketing Services</title>
     @include('partials.favicons')
     <link rel="stylesheet" href="{{ asset('assets/css/bootstrap.min.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/css/font-awesome-pro.css') }}">
@@ -20,7 +20,7 @@
 
         <aside class="admin-sidebar" id="adminSidebar">
             <div class="admin-sidebar-brand">
-                <span style="font-size:20px; font-weight:700; color:#fff; letter-spacing:-.02em;">Clickvora <span style="color:#fdc700; font-weight:500;">Digital</span></span>
+                <span style="font-size:20px; font-weight:700; color:#fff; letter-spacing:-.02em;">Affordable <span style="color:#fdc700; font-weight:500;">Digital Marketing Services</span></span>
             </div>
             <ul class="admin-nav">
                 <li><a href="{{ route('admin.dashboard') }}" class="{{ request()->routeIs('admin.dashboard') ? 'active' : '' }}"><i class="fa-solid fa-gauge"></i> Dashboard</a></li>

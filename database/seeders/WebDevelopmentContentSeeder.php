@@ -35,7 +35,7 @@ class WebDevelopmentContentSeeder extends ServicePageContentSeeder
             'seo_description' => 'Explore website development services built for speed, SEO, and conversions. Get a modern website that turns visitors into loyal customers.',
             'keywords' => 'website development services, web design and development services, website development company, custom web development, business website development, ecommerce website development, web app development, web design companies near me',
             'description' => <<<'HTML'
-                <p>Your website is often the first place people interact with your business. With so many websites competing for attention, a slow, outdated, or poorly designed site can cost you leads, sales, and credibility. At Clickvora Digital, our <strong>website development services</strong> help businesses establish a solid online identity, attract the right visitors, and turn them into paying customers.</p>
+                <p>Your website is often the first place people interact with your business. With so many websites competing for attention, a slow, outdated, or poorly designed site can cost you leads, sales, and credibility. At Affordable Digital Marketing Services, our <strong>website development services</strong> help businesses establish a solid online identity, attract the right visitors, and turn them into paying customers.</p>
                 <p>Whether you're launching your first website, revamping an existing one, or scaling up for a growing business, our team designs a solution around your objectives. We blend strategy, creativity, user experience, and modern technology to create websites that look great and deliver measurable business results — helping you grow faster, sell more, and outpace the competition.</p>
                 <p><a href="/contact">Get Your Website Development Quote →</a></p>
 
@@ -54,7 +54,7 @@ class WebDevelopmentContentSeeder extends ServicePageContentSeeder
                 <p>Visitors decide within seconds whether to stay on your website. Our experienced development team builds websites that keep them there, keep them engaged, and move them to act.</p>
 
                 <h2>Our Website Development Services</h2>
-                <p>Whether you're a large corporation or a small business, Clickvora Digital provides complete website solutions for your niche.</p>
+                <p>Whether you're a large corporation or a small business, Affordable Digital Marketing Services provides complete website solutions for your niche.</p>
 
                 <h3>Custom Website Development</h3>
                 <p>Every business is unique, and your website should reflect that. Our <a href="/services/custom-website-development-services">custom web development</a> team builds your website around your business goals, customer journey, and branding — not ready-made templates — so your business stands out from its competitors. Our custom development services include:</p>
@@ -131,8 +131,8 @@ class WebDevelopmentContentSeeder extends ServicePageContentSeeder
                 </ul>
                 <p>By combining creativity with data-driven design, we keep users engaged as they move through your sales funnel.</p>
 
-                <h2>What Makes Clickvora Digital Different</h2>
-                <p>Many companies struggle to find a website development company that also understands marketing. Clickvora Digital fills that gap: we focus on growing your business, not just building a website.</p>
+                <h2>What Makes Affordable Digital Marketing Services Different</h2>
+                <p>Many companies struggle to find a website development company that also understands marketing. Affordable Digital Marketing Services fills that gap: we focus on growing your business, not just building a website.</p>
                 <ul>
                     <li><strong>Strategic planning:</strong> We learn who you are, who your customers are, and what you want to achieve before we write a line of code.</li>
                     <li><strong>Conversion-focused development:</strong> Every page gives visitors a clear path to a specific action.</li>
@@ -186,7 +186,7 @@ class WebDevelopmentContentSeeder extends ServicePageContentSeeder
                 <p>We don't sell packages — we build solutions around your needs, goals, and budget, so you get the most for your money without paying for features you don't need. A professionally built website is a long-term investment that can bring more leads, sales, and customer engagement.</p>
 
                 <h2>Searching for Web Design Companies Near Me?</h2>
-                <p>Many businesses search for “web design companies near me” to find a reliable partner. Being nearby can help, but skills and results matter far more. Clickvora Digital builds websites for businesses locally and internationally, with streamlined communication, clear project management, and transparent reporting. Clients choose us because we focus on outcomes, not just deliverables.</p>
+                <p>Many businesses search for “web design companies near me” to find a reliable partner. Being nearby can help, but skills and results matter far more. Affordable Digital Marketing Services builds websites for businesses locally and internationally, with streamlined communication, clear project management, and transparent reporting. Clients choose us because we focus on outcomes, not just deliverables.</p>
 
                 <h2>Results-Driven Websites Built for Growth</h2>
                 <p>A website should contribute directly to your business success. That's why every project we build focuses on:</p>
@@ -201,7 +201,7 @@ class WebDevelopmentContentSeeder extends ServicePageContentSeeder
                 <p>When strategy, design, and development work together, businesses move beyond simply having an online presence to achieving real business impact.</p>
 
                 <h2>Ready to Build a High-Performing Website?</h2>
-                <p>Your customers are searching for businesses like yours every day. The question is whether they find a website that earns their trust and prompts them to act. Partner with Clickvora Digital for a dedicated team of designers, developers, and digital experts who help your business thrive online — whether you need a corporate website, a custom solution, an eCommerce platform, or an advanced web application.</p>
+                <p>Your customers are searching for businesses like yours every day. The question is whether they find a website that earns their trust and prompts them to act. Partner with Affordable Digital Marketing Services for a dedicated team of designers, developers, and digital experts who help your business thrive online — whether you need a corporate website, a custom solution, an eCommerce platform, or an advanced web application.</p>
                 <p><a href="/contact">Start Your Website Project →</a></p>
                 HTML,
             'faqs' => [
@@ -230,7 +230,7 @@ class WebDevelopmentContentSeeder extends ServicePageContentSeeder
             'seo_description' => 'Want a website that stands out? Our custom website development services deliver tailored designs, powerful features and seamless user experiences built for growth.',
             'keywords' => 'custom website development services, custom web development, bespoke website design, responsive website development, SEO-friendly website development, website redesign',
             'description' => <<<'HTML'
-                <p>Your website shouldn't just look great — it should work. It should convey your value, establish trust, attract the right audience, and turn visitors into paying clients. If your site is outdated, slow, or not generating useful enquiries, you may be missing valuable opportunities. Clickvora Digital's <strong>custom website development services</strong> help businesses bring their ideas to life online. We design websites around your objectives, target market, brand, and growth plans — not generic templates that limit your growth.</p>
+                <p>Your website shouldn't just look great — it should work. It should convey your value, establish trust, attract the right audience, and turn visitors into paying clients. If your site is outdated, slow, or not generating useful enquiries, you may be missing valuable opportunities. Affordable Digital Marketing Services's <strong>custom website development services</strong> help businesses bring their ideas to life online. We design websites around your objectives, target market, brand, and growth plans — not generic templates that limit your growth.</p>
                 <p>Whether you're starting a new business, expanding an existing brand, or replacing an underperforming website, we build a digital foundation that performs, is easy to use, and scales with your business. Looking for a website that works as hard as you do? Let's turn your vision into a successful online experience.</p>
                 <p><a href="/contact">Get Your Custom Website Development Quote →</a></p>
 
@@ -277,8 +277,8 @@ class WebDevelopmentContentSeeder extends ServicePageContentSeeder
                 <p>A stale website can make your brand look less credible, create usability problems, and make it harder for customers to act. Our redesign and improvement services start by finding what's holding your website back — assessing structure, user experience, mobile presentation, content hierarchy, technical performance, and conversion pathways before recommending changes.</p>
                 <p>Changes can range from refreshed layouts and tidier navigation to sharper messaging, technical fixes, or a fully restructured website. When replacing an existing site, we plan URL mapping and redirects to preserve valuable search traffic. The goal isn't only a more modern look — it's a more useful, accessible, and business-focused digital experience.</p>
 
-                <h2>Why Choose Clickvora Digital for Custom Website Development</h2>
-                <p>Choosing a development partner is an investment in your business's digital future. You need a team that understands how technology, customer experience, and commercial performance connect — and at Clickvora Digital, we build websites with your business goals in mind.</p>
+                <h2>Why Choose Affordable Digital Marketing Services for Custom Website Development</h2>
+                <p>Choosing a development partner is an investment in your business's digital future. You need a team that understands how technology, customer experience, and commercial performance connect — and at Affordable Digital Marketing Services, we build websites with your business goals in mind.</p>
                 <ul>
                     <li><strong>Business-first thinking:</strong> We consider your audience, services, competitive positioning, and desired outcomes before deciding how your website should work.</li>
                     <li><strong>Customized solutions:</strong> Your requirements shape the proposed design and functionality. We avoid adding complexity without a clear reason.</li>
@@ -304,7 +304,7 @@ class WebDevelopmentContentSeeder extends ServicePageContentSeeder
                 <p>That's why we focus on what we can control: a strong value proposition, well-structured pages, reliable functionality, mobile optimization, and search optimization. Built properly, your website becomes a valuable part of your wider digital marketing.</p>
 
                 <h2>Ready to Build Your Custom Website?</h2>
-                <p>Your next stage of growth deserves a digital experience built around your business — not a website you have to settle for. Clickvora Digital is ready to help you explore a website solution customized to your needs, audience, and goals.</p>
+                <p>Your next stage of growth deserves a digital experience built around your business — not a website you have to settle for. Affordable Digital Marketing Services is ready to help you explore a website solution customized to your needs, audience, and goals.</p>
                 <p>Tell us what you want to accomplish, the features you need, and what isn't working with your current website. We'll use that to recommend the right direction for your project.</p>
                 <p><a href="/contact">Request a Custom Website Development Quote →</a></p>
                 HTML,
@@ -316,7 +316,7 @@ class WebDevelopmentContentSeeder extends ServicePageContentSeeder
                 ['question' => 'Will my website work on mobile devices?', 'answer' => 'Responsive website development aims to make your website usable across smartphones, tablets, and desktop screens. The implementation should be tested at different viewport sizes to check navigation, readability, forms, layouts, and important interactions.'],
                 ['question' => 'Can you redesign my existing website?', 'answer' => 'Yes, a website redesign project can focus on improving the visual experience, navigation, functionality, mobile usability, and conversion journey. Existing search traffic and valuable URLs should also be considered during migration planning to help minimize avoidable SEO disruption.'],
                 ['question' => 'Can you build an e-commerce website for my business?', 'answer' => 'Yes, e-commerce development can include product pages, category structures, cart and checkout functionality, payment integrations, and order management. The exact features depend on your products, business model, preferred platform, and operational requirements.'],
-                ['question' => 'How do I get started with Clickvora Digital?', 'answer' => 'Start by sharing your business goals, preferred website features, approximate project scope, and any existing website URL. These details help establish your requirements and determine the next steps toward a suitable custom website development solution.'],
+                ['question' => 'How do I get started with Affordable Digital Marketing Services?', 'answer' => 'Start by sharing your business goals, preferred website features, approximate project scope, and any existing website URL. These details help establish your requirements and determine the next steps toward a suitable custom website development solution.'],
             ],
         ];
     }
@@ -332,7 +332,7 @@ class WebDevelopmentContentSeeder extends ServicePageContentSeeder
             'seo_description' => 'Make your brand stand out with Business Website Development Services. Get a professional, responsive website designed to build credibility and win more customers.',
             'keywords' => 'business website development services, corporate website development, company website design, small business website, landing pages, website redesign, lead generation website',
             'description' => <<<'HTML'
-                <p>Your site should be more than professional-looking. It should communicate your value, earn trust, attract the right audience, and turn potential customers into real business opportunities. At Clickvora Digital, our <strong>business website development services</strong> are centered on your objectives, your clients, and your growth plans. Whether you're launching a new business, revamping an old website, or building a stronger online presence, we create websites with compelling design, smooth functionality, and a conversion-friendly user experience.</p>
+                <p>Your site should be more than professional-looking. It should communicate your value, earn trust, attract the right audience, and turn potential customers into real business opportunities. At Affordable Digital Marketing Services, our <strong>business website development services</strong> are centered on your objectives, your clients, and your growth plans. Whether you're launching a new business, revamping an old website, or building a stronger online presence, we create websites with compelling design, smooth functionality, and a conversion-friendly user experience.</p>
                 <p>Every element has a purpose — from strategic planning and responsive design to <a href="/services/seo-services">SEO optimization</a>, development, and lead generation features — helping your business stand out and making it easier for customers to take action.</p>
                 <p><a href="/contact">Discuss Your Business Website →</a></p>
 
@@ -372,7 +372,7 @@ class WebDevelopmentContentSeeder extends ServicePageContentSeeder
                 <p>Your website should work the way your business works. Depending on your needs, we can add contact forms, appointment booking, CRM integrations, email marketing, analytics, live chat, and more. These integrations streamline enquiries, improve workflows, and connect website activity with your wider marketing and sales processes.</p>
                 <p>We help you identify the features that genuinely support your goals, so you invest only in functionality that's useful.</p>
 
-                <h2>Why Choose Clickvora Digital</h2>
+                <h2>Why Choose Affordable Digital Marketing Services</h2>
                 <p>Choosing a website development partner is about more than design and technical features. You need a team that understands how your website fits into your business strategy. Our approach combines UX design, business messaging strategy, search fundamentals, and conversion-centric thinking.</p>
                 <ul>
                     <li><strong>Business-first strategy:</strong> We start with your objectives, audience, services, and desired customer actions.</li>
@@ -409,7 +409,7 @@ class WebDevelopmentContentSeeder extends ServicePageContentSeeder
                 ['question' => 'Can my website generate more leads and sales?', 'answer' => 'A website can support lead generation through clear messaging, relevant service pages, strong calls to action, and easy-to-use contact forms. Actual results depend on your offer, audience, traffic, competition, and sales process.'],
                 ['question' => 'Will I be able to update my website after launch?', 'answer' => 'That depends on the platform and solution selected. A website built with a suitable content management system can allow authorized users to update text, images, blog posts, and other supported content without editing code.'],
                 ['question' => 'Do you provide website maintenance and support?', 'answer' => 'Maintenance options may include software updates, backups, security checks, bug fixes, performance monitoring, and content changes. Available services and response times should be confirmed in your project proposal or maintenance agreement.'],
-                ['question' => 'How do I get started with Clickvora Digital?', 'answer' => 'Start by sharing your business goals, preferred website features, target audience, and approximate timeline. Clickvora Digital can use this information to discuss suitable solutions, define the project scope, and outline the next steps.'],
+                ['question' => 'How do I get started with Affordable Digital Marketing Services?', 'answer' => 'Start by sharing your business goals, preferred website features, target audience, and approximate timeline. Affordable Digital Marketing Services can use this information to discuss suitable solutions, define the project scope, and outline the next steps.'],
             ],
         ];
     }
@@ -425,13 +425,13 @@ class WebDevelopmentContentSeeder extends ServicePageContentSeeder
             'seo_description' => 'Turn visitors into buyers with Ecommerce Website Development Services. Get a responsive, secure and conversion-focused online store built for business growth.',
             'keywords' => 'ecommerce website development services, custom ecommerce website development, Shopify store development, WooCommerce website development, ecommerce SEO, ecommerce redesign and migration, payment gateway integration',
             'description' => <<<'HTML'
-                <p>Your ecommerce site should do more than present products. It should draw the right visitors, make buying easy, give customers confidence, and grow your sales. Clickvora Digital offers <strong>ecommerce website development services</strong> that help businesses start, grow, and scale their online stores — from custom storefront design and mobile-friendly shopping to a secure, conversion-friendly checkout — all built around your business goals.</p>
+                <p>Your ecommerce site should do more than present products. It should draw the right visitors, make buying easy, give customers confidence, and grow your sales. Affordable Digital Marketing Services offers <strong>ecommerce website development services</strong> that help businesses start, grow, and scale their online stores — from custom storefront design and mobile-friendly shopping to a secure, conversion-friendly checkout — all built around your business goals.</p>
                 <p>Whether you're starting an online business for the first time, moving away from an old ecommerce platform, or optimizing an existing store, we help you build a store that works for your customers and your business.</p>
                 <p><a href="/contact">Discuss Your Project →</a></p>
 
                 <h2>Ecommerce Website Development Built Around Your Business</h2>
                 <p>Every ecommerce store has different products, customers, challenges, and growth goals. Shopping for fashion is different from shopping for electronics, beauty products, furniture, or B2B supplies. That's why building an <a href="/service">effective ecommerce website</a> starts with understanding your business — and only then choosing the design, features, and technology.</p>
-                <p>Clickvora Digital builds ecommerce sites that are easy to use, functional, fast, and sales-oriented. We look at how shoppers find products, compare them, judge trust, and decide to buy, then make the journey from first click to order confirmation as effortless as possible. Whether you need a lean, quick-to-launch storefront or a store with a vast product range, we help you plan a solution that fits.</p>
+                <p>Affordable Digital Marketing Services builds ecommerce sites that are easy to use, functional, fast, and sales-oriented. We look at how shoppers find products, compare them, judge trust, and decide to buy, then make the journey from first click to order confirmation as effortless as possible. Whether you need a lean, quick-to-launch storefront or a store with a vast product range, we help you plan a solution that fits.</p>
 
                 <h2>Our Ecommerce Website Development Services</h2>
 
@@ -486,8 +486,8 @@ class WebDevelopmentContentSeeder extends ServicePageContentSeeder
                 <p>Launching your store is only the first step. Ecommerce maintenance can include software updates, compatibility testing, backups and recovery, security scanning, bug fixes, performance management, and improvements to existing features.</p>
                 <p>We help you choose the right maintenance approach for your platform and operations, so you can spend more time on your products, customers, and business while your store keeps improving.</p>
 
-                <h2>Why Choose Clickvora Digital for Ecommerce Website Development</h2>
-                <p>Choosing an ecommerce development partner means choosing who will shape your customers' digital shopping experience. At Clickvora Digital, it's all about business goals, user experience, technical implementation, and search visibility.</p>
+                <h2>Why Choose Affordable Digital Marketing Services for Ecommerce Website Development</h2>
+                <p>Choosing an ecommerce development partner means choosing who will shape your customers' digital shopping experience. At Affordable Digital Marketing Services, it's all about business goals, user experience, technical implementation, and search visibility.</p>
                 <ul>
                     <li><strong>Business-focused planning:</strong> We consider your products, audience, objectives, and operational requirements before recommending a development direction.</li>
                     <li><strong>User-centered design:</strong> We prioritize intuitive navigation, useful product information, and straightforward shopping interactions.</li>
@@ -522,7 +522,7 @@ class WebDevelopmentContentSeeder extends ServicePageContentSeeder
                 <p>The right features depend on your industry, audience, and business model, so we tailor each project rather than assuming one template fits every store.</p>
 
                 <h2>Ready to Launch or Upgrade Your Ecommerce Website?</h2>
-                <p>Your online store is central to how customers discover, evaluate, and buy from your brand. Whether you need a custom-built store, Shopify development, WooCommerce customization, an ecommerce redesign, or a search-optimized build, Clickvora Digital can help you choose the best solution.</p>
+                <p>Your online store is central to how customers discover, evaluate, and buy from your brand. Whether you need a custom-built store, Shopify development, WooCommerce customization, an ecommerce redesign, or a search-optimized build, Affordable Digital Marketing Services can help you choose the best solution.</p>
                 <p>Tell us what you sell, what your current website needs, and where you want to take your business. We'll discuss your requirements and the next steps that fit your project best.</p>
                 <p><a href="/contact">Get a Custom Project Quote →</a></p>
                 HTML,
@@ -536,7 +536,7 @@ class WebDevelopmentContentSeeder extends ServicePageContentSeeder
                 ['question' => 'Can you redesign or migrate my existing ecommerce store?', 'answer' => 'Yes, depending on your platform and requirements. A redesign or migration can involve updating the storefront, transferring supported data, configuring integrations, mapping URLs, and testing functionality. A migration plan should address redirects and other relevant SEO considerations.'],
                 ['question' => 'Can an ecommerce website help increase sales?', 'answer' => 'A well-designed ecommerce website can support sales by improving product discovery, usability, trust, and checkout convenience. Actual results depend on factors such as product demand, pricing, competition, traffic quality, marketing, and customer experience.'],
                 ['question' => 'Will my ecommerce website include payment gateway integration?', 'answer' => 'Payment gateway integration can be included when agreed in the project scope. Availability depends on your country, platform, chosen provider, and business eligibility. Provider approval, transaction fees, and account verification may apply.'],
-                ['question' => 'Why choose Clickvora Digital for ecommerce website development services?', 'answer' => 'Clickvora Digital focuses on combining business requirements, user-friendly design, ecommerce functionality, and SEO-conscious development. The right project approach depends on your goals, platform, budget, and required features. Contact the team to discuss your needs and confirm the deliverables for your project.'],
+                ['question' => 'Why choose Affordable Digital Marketing Services for ecommerce website development services?', 'answer' => 'Affordable Digital Marketing Services focuses on combining business requirements, user-friendly design, ecommerce functionality, and SEO-conscious development. The right project approach depends on your goals, platform, budget, and required features. Contact the team to discuss your needs and confirm the deliverables for your project.'],
             ],
         ];
     }
@@ -552,7 +552,7 @@ class WebDevelopmentContentSeeder extends ServicePageContentSeeder
             'seo_description' => 'Get expert Web Application Development Services to build secure, scalable and high-performing web apps tailored to your business goals. Request a quote today.',
             'keywords' => 'web application development services, custom web application development, SaaS application development, customer portals, business dashboards, API integration, workflow automation, web app modernization',
             'description' => <<<'HTML'
-                <p>The next big step for your business may begin with the right web application. Whether you want to automate repetitive tasks, launch a digital product, enhance customer experiences, or optimize business processes, a custom web application can help you move forward with confidence. Clickvora Digital provides <strong>web application development services</strong> built around your business objectives, your users, and your growth plans. We turn complex ideas into practical, secure, and scalable web applications that solve real problems and create measurable business value.</p>
+                <p>The next big step for your business may begin with the right web application. Whether you want to automate repetitive tasks, launch a digital product, enhance customer experiences, or optimize business processes, a custom web application can help you move forward with confidence. Affordable Digital Marketing Services provides <strong>web application development services</strong> built around your business objectives, your users, and your growth plans. We turn complex ideas into practical, secure, and scalable web applications that solve real problems and create measurable business value.</p>
                 <p>From customer portals and interactive dashboards to SaaS products and enterprise applications, we create digital solutions that fit your business — not the other way around.</p>
                 <p><a href="/contact">Get Your Free Project Consultation →</a></p>
 
@@ -601,7 +601,7 @@ class WebDevelopmentContentSeeder extends ServicePageContentSeeder
                 <p>We don't assume you need a full rebuild. We first establish what you need and the most sensible way to achieve it.</p>
                 <blockquote><p><strong>Best for:</strong> Businesses that need to improve existing software, address technical limitations, or prepare for future development.</p></blockquote>
 
-                <h2>Why Choose Clickvora Digital for Web Application Development</h2>
+                <h2>Why Choose Affordable Digital Marketing Services for Web Application Development</h2>
                 <p>Choosing a development partner isn't a purely technical decision. You need a team that understands what you're trying to achieve, communicates clearly, and makes decisions that align with your business needs. Our philosophy is to build meaningful digital experiences with clear intent.</p>
                 <ul>
                     <li><strong>Business-first thinking:</strong> We connect development decisions to your operational needs, customer experience, and growth objectives.</li>
@@ -632,11 +632,11 @@ class WebDevelopmentContentSeeder extends ServicePageContentSeeder
                     <li><strong>Security and compliance:</strong> Are there specific data protection or regulatory requirements?</li>
                     <li><strong>Maintenance:</strong> What level of monitoring, support, and future development will be needed?</li>
                 </ul>
-                <p>Working with Clickvora Digital starts with a conversation about your needs. Based on your goals and scope, we determine a suitable development approach and prepare a proposal.</p>
+                <p>Working with Affordable Digital Marketing Services starts with a conversation about your needs. Based on your goals and scope, we determine a suitable development approach and prepare a proposal.</p>
 
                 <h2>Build a Web Application That Moves Your Business Forward</h2>
                 <p>Your next digital product should do more than look good. It should solve a real problem, make people's work easier, and connect to a clear business goal.</p>
-                <p>Clickvora Digital delivers custom web applications designed around your vision, operational needs, and growth plans. Whether you're launching a new concept or optimizing an existing platform, we'll help you choose the best course of action and turn your requirements into a clear development plan — and your concept into a real digital experience.</p>
+                <p>Affordable Digital Marketing Services delivers custom web applications designed around your vision, operational needs, and growth plans. Whether you're launching a new concept or optimizing an existing platform, we'll help you choose the best course of action and turn your requirements into a clear development plan — and your concept into a real digital experience.</p>
                 <p><a href="/contact">Plan Your Web Application →</a></p>
                 HTML,
             'faqs' => [
@@ -648,8 +648,8 @@ class WebDevelopmentContentSeeder extends ServicePageContentSeeder
                 ['question' => 'Are web applications secure?', 'answer' => "Web applications can be designed with security measures such as encrypted connections, secure authentication, authorization controls, input validation, and appropriate testing. Security also requires ongoing maintenance, updates, and monitoring based on the application's risks."],
                 ['question' => 'Can a web application integrate with existing business software?', 'answer' => 'Yes. A web application can often integrate with CRM platforms, payment gateways, analytics tools, and other business systems through APIs or supported integration methods. Feasibility depends on the platforms, permissions, and available interfaces.'],
                 ['question' => 'Can a web application scale as my business grows?', 'answer' => 'Yes, a web application can be designed to accommodate anticipated growth through suitable architecture, efficient database design, performance testing, and infrastructure planning. Actual scalability depends on implementation, workload, and available resources.'],
-                ['question' => 'Why choose Clickvora Digital for web application development?', 'answer' => 'Clickvora Digital focuses on understanding business requirements and translating them into practical digital solutions. Discuss your project goals, functionality, integrations, and budget with the team to determine whether our development approach suits your needs.'],
-                ['question' => 'How do I get started with web application development?', 'answer' => 'Start by identifying the problem your application should solve, your target users, essential features, and budget. Then contact Clickvora Digital to discuss your requirements, explore suitable options, and plan the next steps.'],
+                ['question' => 'Why choose Affordable Digital Marketing Services for web application development?', 'answer' => 'Affordable Digital Marketing Services focuses on understanding business requirements and translating them into practical digital solutions. Discuss your project goals, functionality, integrations, and budget with the team to determine whether our development approach suits your needs.'],
+                ['question' => 'How do I get started with web application development?', 'answer' => 'Start by identifying the problem your application should solve, your target users, essential features, and budget. Then contact Affordable Digital Marketing Services to discuss your requirements, explore suitable options, and plan the next steps.'],
             ],
         ];
     }

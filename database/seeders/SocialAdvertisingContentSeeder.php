@@ -46,7 +46,7 @@ class SocialAdvertisingContentSeeder extends ServicePageContentSeeder
             'seo_description' => 'Turn your content into a growth engine with Content Marketing Services & Agency. Attract targeted visitors, improve brand visibility and convert readers into leads.',
             'keywords' => 'content marketing agency, content marketing services, SEO content writing, content creation services, website content, blog content, content marketing and lead generation, content creation agency',
             'description' => <<<'HTML'
-                <p>Great content should do more than fill your website. It should reach the right audience, answer their questions, build trust, rank in search, and guide potential buyers toward a purchase. Clickvora Digital is a results-oriented <strong>content marketing agency</strong> that creates strategic, search-optimized content designed to boost visibility, authority, engagement, and conversions.</p>
+                <p>Great content should do more than fill your website. It should reach the right audience, answer their questions, build trust, rank in search, and guide potential buyers toward a purchase. Affordable Digital Marketing Services is a results-oriented <strong>content marketing agency</strong> that creates strategic, search-optimized content designed to boost visibility, authority, engagement, and conversions.</p>
                 <p>Whether you need a content strategy, website copy, blog posts, landing pages, lead generation content, or evergreen resources, we create content your audience genuinely wants to read — and that moves them toward what your business needs them to do next.</p>
                 <p><a href="/contact">Get Your Content Strategy →</a></p>
 
@@ -128,7 +128,7 @@ class SocialAdvertisingContentSeeder extends ServicePageContentSeeder
                 </ul>
                 <p>Content shouldn't just attract visitors — it should help them understand why your solution is right for them.</p>
 
-                <h2>Why Choose Clickvora Digital</h2>
+                <h2>Why Choose Affordable Digital Marketing Services</h2>
                 <ul>
                     <li><strong>Strategy before content:</strong> Hundreds of purposeless pages don't help anyone. Strategy comes first, so your content investment aligns with measurable business goals.</li>
                     <li><strong>SEO and conversion working together:</strong> Search visibility and conversion shouldn't be separate efforts. Our content attracts relevant visitors and gives them compelling reasons to keep reading and act.</li>
@@ -175,11 +175,11 @@ class SocialAdvertisingContentSeeder extends ServicePageContentSeeder
                     <li>Your case studies build trust</li>
                     <li>Your internal links connect the entire experience</li>
                 </ul>
-                <p>When these elements work together, content becomes more than pages — it becomes a digital asset that keeps attracting, educating, and converting prospects. That's the content ecosystem we build at Clickvora Digital.</p>
+                <p>When these elements work together, content becomes more than pages — it becomes a digital asset that keeps attracting, educating, and converting prospects. That's the content ecosystem we build at Affordable Digital Marketing Services.</p>
 
                 <h2>Ready to Build Content That Drives Growth?</h2>
                 <p>Your competitors are already publishing. The question is whether your content is just another page on the internet, or a genuine reason for customers to find, trust, and choose your business. With the right strategy, content marketing can be one of your most valuable long-term marketing assets.</p>
-                <p>Clickvora Digital creates strategic, SEO-focused, conversion-oriented content built for the modern customer journey and modern search. Whether you need content creation, SEO content, website copy, lead generation assets, or a complete content strategy, we'll help you get more from your content investment.</p>
+                <p>Affordable Digital Marketing Services creates strategic, SEO-focused, conversion-oriented content built for the modern customer journey and modern search. Whether you need content creation, SEO content, website copy, lead generation assets, or a complete content strategy, we'll help you get more from your content investment.</p>
                 <p><a href="/contact">Start Your Content Project →</a></p>
                 HTML,
             'faqs' => [
@@ -190,7 +190,7 @@ class SocialAdvertisingContentSeeder extends ServicePageContentSeeder
                 ['question' => 'Why should I hire a content creation agency?', 'answer' => 'A content creation agency can provide strategic planning, consistent production, SEO expertise, audience-focused messaging, and scalable content support. This allows businesses to maintain a professional content strategy without managing every stage internally.'],
                 ['question' => 'Can content marketing improve my Google rankings?', 'answer' => 'Yes. High-quality, relevant, search-intent-focused content can support organic visibility when combined with strong technical SEO, website authority, internal linking, and other ranking factors. Content alone does not guarantee rankings, but it can be an important part of a comprehensive SEO strategy.'],
                 ['question' => 'How often should a business publish content?', 'answer' => 'There is no universal publishing frequency. The right schedule depends on your industry, competition, available resources, audience, and goals. A consistent strategy focused on quality and relevance is generally more valuable than publishing large volumes of low-value content.'],
-                ['question' => 'Does Clickvora Digital provide ongoing content marketing?', 'answer' => 'Yes. Businesses can use ongoing content support to maintain publishing consistency, expand topical coverage, create new opportunities, and continuously improve their content strategy as their goals and market evolve.'],
+                ['question' => 'Does Affordable Digital Marketing Services provide ongoing content marketing?', 'answer' => 'Yes. Businesses can use ongoing content support to maintain publishing consistency, expand topical coverage, create new opportunities, and continuously improve their content strategy as their goals and market evolve.'],
             ],
         ];
     }
@@ -206,7 +206,7 @@ class SocialAdvertisingContentSeeder extends ServicePageContentSeeder
             'seo_description' => 'Choose expert Facebook Ad Services to reach potential customers, boost engagement and drive conversions with targeted campaigns built to grow your business.',
             'keywords' => 'Facebook ad management, Facebook ads services, Facebook ad agency, Facebook advertising management, Facebook retargeting, Facebook ads for agencies, Facebook marketing services',
             'description' => <<<'HTML'
-                <p>At Clickvora Digital, we offer strategic <strong>Facebook ad management</strong> for businesses that want more than impressions, likes, and random clicks. We create, run, optimize, and refine Facebook ads around what really counts: qualified leads, sales, conversions, and profitable ROI.</p>
+                <p>At Affordable Digital Marketing Services, we offer strategic <strong>Facebook ad management</strong> for businesses that want more than impressions, likes, and random clicks. We create, run, optimize, and refine Facebook ads around what really counts: qualified leads, sales, conversions, and profitable ROI.</p>
                 <p>Whether you're launching new campaigns, struggling with expensive leads, or looking for an expert team to manage your current advertising, we help make Facebook a steady, predictable source of customer acquisition.</p>
                 <p><a href="/contact">Get Your Facebook Ads Strategy →</a></p>
 
@@ -224,7 +224,7 @@ class SocialAdvertisingContentSeeder extends ServicePageContentSeeder
                 </ul>
                 <p>That makes your Facebook marketing more strategic — and makes every advertising dollar count.</p>
 
-                <h2>Why Choose Clickvora Digital for Facebook Ads</h2>
+                <h2>Why Choose Affordable Digital Marketing Services for Facebook Ads</h2>
                 <p>Choosing a Facebook ad agency isn't just about finding someone who can build an ad. You need a marketing partner who understands your customers, your offer, your market, and the journey from first discovering you to becoming a customer.</p>
                 <ul>
                     <li><strong>Strategy before spending:</strong> We never launch a campaign without a plan. First we understand your objectives, audience, offer, competition, funnel, and conversion process.</li>
@@ -293,11 +293,11 @@ class SocialAdvertisingContentSeeder extends ServicePageContentSeeder
                 </ol>
 
                 <h2>Facebook Business Support Beyond Ads</h2>
-                <p>Creating ads is only one part of running Facebook campaigns. Businesses often need help with campaign performance, ad account setup, audience strategy, tracking and analytics, creative testing, and ongoing campaign decisions. Our Facebook business support gives you a strategic resource throughout your advertising journey — whether you want us to run everything or advise on your existing campaigns, Clickvora Digital helps you build a more organized strategy.</p>
+                <p>Creating ads is only one part of running Facebook campaigns. Businesses often need help with campaign performance, ad account setup, audience strategy, tracking and analytics, creative testing, and ongoing campaign decisions. Our Facebook business support gives you a strategic resource throughout your advertising journey — whether you want us to run everything or advise on your existing campaigns, Affordable Digital Marketing Services helps you build a more organized strategy.</p>
 
                 <h2>Why Businesses Invest in Professional Facebook Ad Management</h2>
                 <p>As campaigns grow, running Facebook ads yourself gets complex: multiple audiences, creatives, offers, retargeting campaigns, conversion events, and constantly changing performance data. Without a structured optimization process, it's hard to see where you're losing money or where your biggest opportunities are.</p>
-                <p>A specialist Facebook advertising partner gives you a dedicated system for running campaigns. At Clickvora Digital, our mission is to make your advertising more strategic, measurable, and growth-driven. You don't need more random ads — you need a system.</p>
+                <p>A specialist Facebook advertising partner gives you a dedicated system for running campaigns. At Affordable Digital Marketing Services, our mission is to make your advertising more strategic, measurable, and growth-driven. You don't need more random ads — you need a system.</p>
 
                 <h2>A Facebook Ads Company Focused on Measurable Growth</h2>
                 <p>Many providers offer Facebook marketing. What sets us apart is strategy, performance, and continuous improvement. We aren't satisfied with vanity metrics: thousands of impressions don't make a campaign successful, and a campaign with strong engagement isn't necessarily profitable.</p>
@@ -306,7 +306,7 @@ class SocialAdvertisingContentSeeder extends ServicePageContentSeeder
                 <p>Every part of the customer journey matters. Together, they turn Facebook ads from a traffic source into a crucial part of your customer acquisition system.</p>
 
                 <h2>Ready to Make Your Facebook Ads Work Harder?</h2>
-                <p>Your competitors are competing for your customers' attention. The question is whether your Facebook ads give people enough reason to choose you. Clickvora Digital gives you a strategic approach to Facebook advertising built around your audience, your offer, and your growth goals — from Facebook page setup and social media marketing to campaign optimization and ongoing Facebook business support.</p>
+                <p>Your competitors are competing for your customers' attention. The question is whether your Facebook ads give people enough reason to choose you. Affordable Digital Marketing Services gives you a strategic approach to Facebook advertising built around your audience, your offer, and your growth goals — from Facebook page setup and social media marketing to campaign optimization and ongoing Facebook business support.</p>
                 <p><a href="/contact">Start Your Facebook Ad Campaign →</a></p>
                 HTML,
             'faqs' => [
@@ -315,11 +315,11 @@ class SocialAdvertisingContentSeeder extends ServicePageContentSeeder
                 ['question' => 'How does Facebook advertising management work?', 'answer' => 'Facebook advertising management typically starts with understanding the business and its target audience. A strategy is then developed, campaigns are built and launched, performance is monitored, and campaigns are continuously optimized using advertising data.'],
                 ['question' => 'What types of Facebook ads can you manage?', 'answer' => 'Facebook campaigns can support several objectives, including lead generation, website conversions, e-commerce sales, retargeting, traffic, awareness, engagement, and product promotion. The right campaign type depends on your business model and marketing goals.'],
                 ['question' => 'Can you manage Facebook ads for an e-commerce business?', 'answer' => 'Yes. E-commerce businesses can use Facebook advertising to promote products, reach relevant audiences, reconnect with previous visitors, and encourage purchases. Campaign strategy should be aligned with the product, customer journey, website experience, and conversion goals.'],
-                ['question' => 'Can you provide Facebook ads for agencies?', 'answer' => 'Yes. Clickvora Digital can support agencies that need additional Facebook advertising expertise or campaign management capacity. This can allow agencies to offer Facebook advertising services while having specialized support behind their campaigns.'],
+                ['question' => 'Can you provide Facebook ads for agencies?', 'answer' => 'Yes. Affordable Digital Marketing Services can support agencies that need additional Facebook advertising expertise or campaign management capacity. This can allow agencies to offer Facebook advertising services while having specialized support behind their campaigns.'],
                 ['question' => 'How do you improve Facebook ad performance?', 'answer' => 'Performance can be improved through audience analysis, creative testing, stronger messaging, campaign structure optimization, conversion tracking, budget adjustments, retargeting, and continuous analysis of campaign data.'],
                 ['question' => 'How much does Facebook ad management cost?', 'answer' => 'The cost of Facebook ad management depends on factors such as campaign complexity, advertising budget, number of campaigns, creative requirements, target market, and business objectives. A customized strategy can determine the appropriate management approach for your business.'],
                 ['question' => 'How long does Facebook advertising take to produce results?', 'answer' => 'Results vary depending on the industry, offer, audience, budget, campaign structure, website, and conversion process. Initial campaign data can provide useful insights, while ongoing testing and optimization help identify stronger-performing strategies over time.'],
-                ['question' => 'Why choose Clickvora Digital for Facebook advertising?', 'answer' => 'Clickvora Digital focuses on strategic, data-driven Facebook advertising designed around business objectives. Instead of focusing only on clicks or engagement, our approach considers the complete path from audience targeting and advertising to conversion and optimization.'],
+                ['question' => 'Why choose Affordable Digital Marketing Services for Facebook advertising?', 'answer' => 'Affordable Digital Marketing Services focuses on strategic, data-driven Facebook advertising designed around business objectives. Instead of focusing only on clicks or engagement, our approach considers the complete path from audience targeting and advertising to conversion and optimization.'],
             ],
         ];
     }
@@ -335,13 +335,13 @@ class SocialAdvertisingContentSeeder extends ServicePageContentSeeder
             'seo_description' => 'Boost your brand with Instagram Marketing Services built to grow reach, engage followers, increase leads, and turn social attention into real sales.',
             'keywords' => 'Instagram marketing services, Instagram marketing agency, Instagram influencer marketing services, Instagram account management, Instagram advertising, Reels strategy, Instagram growth, best Instagram marketing services USA',
             'description' => <<<'HTML'
-                <p>Your brand deserves more than likes, views, and random followers. At Clickvora Digital, we provide strategic <strong>Instagram marketing services</strong> designed to increase visibility, build meaningful engagement, generate qualified leads, and turn Instagram activity into <a href="/service">measurable business growth</a>.</p>
+                <p>Your brand deserves more than likes, views, and random followers. At Affordable Digital Marketing Services, we provide strategic <strong>Instagram marketing services</strong> designed to increase visibility, build meaningful engagement, generate qualified leads, and turn Instagram activity into <a href="/service">measurable business growth</a>.</p>
                 <p>Whether you're a startup establishing your presence, an eCommerce brand trying to increase sales, a local business targeting customers across the USA, or an established company ready to strengthen its social presence, our Instagram marketing strategies are built around your goals.</p>
                 <p>We combine audience research, creative content, Instagram growth strategies, influencer collaborations, community management, performance analysis, and conversion-focused campaigns to make Instagram a real marketing channel for your business.</p>
                 <p><a href="/contact">Get Your Instagram Strategy →</a></p>
 
                 <h2>Results-Driven Instagram Marketing Services for US Businesses</h2>
-                <p>Instagram is far more than a photo- and video-sharing app. For modern businesses it's a powerful tool for discovery, brand building, engagement, and sales. But being active isn't enough — it has to produce results. Your content needs to reach the right people, your profile needs to communicate value, your creative needs to stop the scroll, and your audience needs a good reason to act. That's where Clickvora Digital comes in.</p>
+                <p>Instagram is far more than a photo- and video-sharing app. For modern businesses it's a powerful tool for discovery, brand building, engagement, and sales. But being active isn't enough — it has to produce results. Your content needs to reach the right people, your profile needs to communicate value, your creative needs to stop the scroll, and your audience needs a good reason to act. That's where Affordable Digital Marketing Services comes in.</p>
                 <p>Our Instagram marketing combines strategy and creative execution. We ignore vanity metrics and focus on the numbers that matter to your business: quality engagement, audience growth, website traffic, inquiries, leads, conversions, and revenue opportunities.</p>
 
                 <h3>Our Instagram Marketing Services Include:</h3>
@@ -364,8 +364,8 @@ class SocialAdvertisingContentSeeder extends ServicePageContentSeeder
                 </ul>
                 <p>Every strategy is tailored to your industry, audience, competition, goals, and budget.</p>
 
-                <h2>Why Choose Clickvora Digital for Instagram Marketing?</h2>
-                <p>Choosing an Instagram agency isn't about who can bring you the most followers. It's about finding a team that understands how Instagram fits into your overall marketing. At Clickvora Digital, we build strategies around your business, not a generic <a href="/services/social-media-marketing">social media</a> package.</p>
+                <h2>Why Choose Affordable Digital Marketing Services for Instagram Marketing?</h2>
+                <p>Choosing an Instagram agency isn't about who can bring you the most followers. It's about finding a team that understands how Instagram fits into your overall marketing. At Affordable Digital Marketing Services, we build strategies around your business, not a generic <a href="/services/social-media-marketing">social media</a> package.</p>
                 <ul>
                     <li><strong>Strategy before execution:</strong> We start by understanding your business, audience, positioning, competitors, current Instagram activity, and goals, so every campaign and content decision has a clear purpose.</li>
                     <li><strong>Content built for attention:</strong> Your audience sees hundreds of posts every day. We focus on concepts, hooks, messaging, formats, and creative direction that grab attention and drive interaction.</li>
@@ -396,7 +396,7 @@ class SocialAdvertisingContentSeeder extends ServicePageContentSeeder
                 </ol>
 
                 <h2>Built for Businesses Targeting the USA</h2>
-                <p>The US market is competitive, and your Instagram strategy should reflect the expectations, interests, buying habits, and competition of the audience you want to reach. Clickvora Digital creates Instagram campaigns for companies with customers across the United States, helping brands build a stronger digital identity and communicate their value to the right people.</p>
+                <p>The US market is competitive, and your Instagram strategy should reflect the expectations, interests, buying habits, and competition of the audience you want to reach. Affordable Digital Marketing Services creates Instagram campaigns for companies with customers across the United States, helping brands build a stronger digital identity and communicate their value to the right people.</p>
                 <p>Your strategy can be national, or focused on a state, city, niche, or customer segment. Whether you're a local service company, an eCommerce store, a startup, a personal brand, a professional services firm, or a growing company, our approach adapts to your business.</p>
 
                 <h2>Instagram Content That Supports Your Sales Funnel</h2>
@@ -420,24 +420,24 @@ class SocialAdvertisingContentSeeder extends ServicePageContentSeeder
 
                 <h2>Ready to Grow Your Instagram Presence?</h2>
                 <p>Brands like yours are already finding customers, comparing products, watching Reels, following creators, reading recommendations, and engaging with businesses on Instagram. The opportunity is there. The question is whether your brand has a strategy to turn that attention into business growth.</p>
-                <p>If you want more than a casual Instagram presence, Clickvora Digital can help. Our team combines strategy, creativity, audience insight, influencer marketing, content, and performance optimization to build a stronger presence and deliver real marketing results — whether your goal is brand awareness, an engaged following, leads, product promotion, or sales.</p>
-                <p><a href="/contact">Talk to Clickvora Digital Today →</a></p>
+                <p>If you want more than a casual Instagram presence, Affordable Digital Marketing Services can help. Our team combines strategy, creativity, audience insight, influencer marketing, content, and performance optimization to build a stronger presence and deliver real marketing results — whether your goal is brand awareness, an engaged following, leads, product promotion, or sales.</p>
+                <p><a href="/contact">Talk to Affordable Digital Marketing Services Today →</a></p>
 
                 <h2>Final Thought</h2>
                 <p>Instagram success isn't about the number of posts — it's about the purpose behind them. The right approach connects your brand with the right people, delivers the right message, builds trust, and gives them a reason to act.</p>
-                <p>Clickvora Digital makes Instagram marketing more than a task on your checklist; it becomes part of a bigger growth strategy. Finding the best Instagram marketing services in the USA starts with a strategy built around your audience, your market, and your business goals.</p>
+                <p>Affordable Digital Marketing Services makes Instagram marketing more than a task on your checklist; it becomes part of a bigger growth strategy. Finding the best Instagram marketing services in the USA starts with a strategy built around your audience, your market, and your business goals.</p>
                 HTML,
             'faqs' => [
                 ['question' => 'What are Instagram marketing services?', 'answer' => 'Instagram marketing services are professional marketing solutions designed to help businesses grow their presence on Instagram through strategy, content creation, audience growth, advertising, engagement, influencer campaigns, optimization, and performance analysis.'],
                 ['question' => 'Why should my business use Instagram marketing services?', 'answer' => 'Professional Instagram marketing can help your business build brand awareness, reach relevant audiences, increase engagement, generate leads, drive website traffic, and create more opportunities for sales. A professional strategy also saves time and provides a structured approach to Instagram growth.'],
                 ['question' => 'How much do Instagram marketing services cost in the USA?', 'answer' => 'The cost of Instagram marketing services varies depending on factors such as your business goals, audience size, content requirements, advertising budget, posting frequency, influencer campaigns, and level of account management. A customized strategy provides a more accurate investment estimate.'],
                 ['question' => 'What are the best Instagram marketing services for a business?', 'answer' => 'The best Instagram marketing services depend on your specific goals. A strong strategy may include Instagram management, content marketing, Reels, paid advertising, influencer marketing, community management, profile optimization, and performance reporting.'],
-                ['question' => 'Do you provide Instagram influencer marketing services?', 'answer' => 'Yes. Clickvora Digital offers Instagram influencer marketing services focused on identifying relevant creators, developing campaign strategies, coordinating content opportunities, and evaluating campaign performance.'],
+                ['question' => 'Do you provide Instagram influencer marketing services?', 'answer' => 'Yes. Affordable Digital Marketing Services offers Instagram influencer marketing services focused on identifying relevant creators, developing campaign strategies, coordinating content opportunities, and evaluating campaign performance.'],
                 ['question' => 'Can Instagram marketing help generate sales?', 'answer' => 'Yes. Instagram can support sales by helping businesses reach potential customers, build trust, demonstrate products or services, provide social proof, and direct interested users toward a conversion action. Results depend on the offer, audience, strategy, creative quality, targeting, and overall sales funnel.'],
-                ['question' => 'Do you provide Instagram marketing services for businesses in the USA?', 'answer' => 'Yes. Clickvora Digital provides Instagram marketing strategies for businesses targeting audiences in the United States, including businesses that want nationwide or more specific market targeting.'],
+                ['question' => 'Do you provide Instagram marketing services for businesses in the USA?', 'answer' => 'Yes. Affordable Digital Marketing Services provides Instagram marketing strategies for businesses targeting audiences in the United States, including businesses that want nationwide or more specific market targeting.'],
                 ['question' => 'How long does Instagram marketing take to produce results?', 'answer' => 'Results vary depending on your industry, starting position, audience, competition, content quality, campaign budget, and objectives. Some campaigns can generate engagement or traffic quickly, while sustainable audience growth and brand development generally require consistent execution and optimization.'],
                 ['question' => 'Can you manage my complete Instagram account?', 'answer' => 'Yes. Depending on your requirements, Instagram management can include strategy, content planning, creative direction, publishing, community engagement, growth activities, campaign management, optimization, and reporting.'],
-                ['question' => 'How can I get started with Clickvora Digital?', 'answer' => 'Contact Clickvora Digital with your business details, Instagram profile, target audience, and marketing goals. Our team can then determine the appropriate Instagram marketing strategy for your business and recommend the next steps.'],
+                ['question' => 'How can I get started with Affordable Digital Marketing Services?', 'answer' => 'Contact Affordable Digital Marketing Services with your business details, Instagram profile, target audience, and marketing goals. Our team can then determine the appropriate Instagram marketing strategy for your business and recommend the next steps.'],
             ],
         ];
     }
@@ -453,7 +453,7 @@ class SocialAdvertisingContentSeeder extends ServicePageContentSeeder
             'seo_description' => 'Boost B2B growth with LinkedIn Advertising Services built for targeted reach, quality leads, and stronger ROI. Turn LinkedIn campaigns into real results.',
             'keywords' => 'LinkedIn advertising services, LinkedIn ads management, LinkedIn lead generation advertising, LinkedIn advertising for B2B, LinkedIn ad agency, LinkedIn advertising cost, LinkedIn advertising pricing',
             'description' => <<<'HTML'
-                <p>Your future B2B customers are already on LinkedIn. The hard part is getting your message to the right person, at the right time, at the right stage of the buying process. Clickvora Digital's <strong>LinkedIn advertising services</strong> help companies reach high-value audiences, generate quality leads, build brand authority, and turn paid traffic into measurable business growth.</p>
+                <p>Your future B2B customers are already on LinkedIn. The hard part is getting your message to the right person, at the right time, at the right stage of the buying process. Affordable Digital Marketing Services's <strong>LinkedIn advertising services</strong> help companies reach high-value audiences, generate quality leads, build brand authority, and turn paid traffic into measurable business growth.</p>
                 <p>Whether you're launching your first campaign or improving the performance of existing LinkedIn ads, we research your audience, create engaging ad content, recommend conversion-focused landing pages, optimize campaigns, and track results — so your advertising aligns with your business goals.</p>
                 <p><a href="/contact">Get Your LinkedIn Ads Strategy →</a></p>
 
@@ -527,7 +527,7 @@ class SocialAdvertisingContentSeeder extends ServicePageContentSeeder
                     <li><strong>Advertising budget:</strong> The amount paid to LinkedIn to deliver your ads.</li>
                     <li><strong>Campaign management:</strong> The strategy, setup, optimization, testing, reporting, and management needed to make campaigns effective.</li>
                 </ul>
-                <p>Instead of guessing, Clickvora Digital helps you choose a sensible advertising approach for your market, objectives, expected customer value, and resources. The goal should never be just to spend less — it's to build campaigns that turn your marketing budget into commercially meaningful opportunities.</p>
+                <p>Instead of guessing, Affordable Digital Marketing Services helps you choose a sensible advertising approach for your market, objectives, expected customer value, and resources. The goal should never be just to spend less — it's to build campaigns that turn your marketing budget into commercially meaningful opportunities.</p>
 
                 <h2>LinkedIn Advertising Pricing: What Should You Expect?</h2>
                 <p>LinkedIn ad costs vary from campaign to campaign. A B2B firm targeting a narrow group of senior decision-makers has very different needs from a business selling to a broad professional audience. That's why we look at the economics of your campaign rather than promising a fixed cost. Before launching, we consider:</p>
@@ -545,8 +545,8 @@ class SocialAdvertisingContentSeeder extends ServicePageContentSeeder
                 </ul>
                 <p>This connects your advertising budget directly to real business goals.</p>
 
-                <h2>Why Choose Clickvora Digital</h2>
-                <p>The right LinkedIn ad agency can be the difference between effective and wasted campaigns. Clickvora Digital treats paid advertising not as a standalone traffic source, but as part of your wider digital marketing system.</p>
+                <h2>Why Choose Affordable Digital Marketing Services</h2>
+                <p>The right LinkedIn ad agency can be the difference between effective and wasted campaigns. Affordable Digital Marketing Services treats paid advertising not as a standalone traffic source, but as part of your wider digital marketing system.</p>
                 <ul>
                     <li><strong>Strategy before spend:</strong> A bigger budget isn't a magic fix. Strategy, targeting, messaging, creative, and the conversion experience all matter — and they don't require huge spend to get right.</li>
                     <li><strong>Conversion-focused campaigns:</strong> Clicks are good; qualified leads and customers are better. Our campaigns are built around actions that make a difference to your business.</li>
@@ -581,8 +581,8 @@ class SocialAdvertisingContentSeeder extends ServicePageContentSeeder
 
                 <h2>Turn LinkedIn Attention Into Business Opportunities</h2>
                 <p>Your audience is already on LinkedIn. The question is whether your competitors reach them first. With the right LinkedIn advertising services, you can put strategically designed offers in front of the right professionals, raise awareness, create demand, and generate opportunities for your sales team.</p>
-                <p>Clickvora Digital moves you from random ads to a structured advertising approach with measurable objectives. Whether you need campaign strategy, audience targeting, creative testing, LinkedIn ads management, lead generation, or continuous optimization, we'll help make LinkedIn a more successful B2B acquisition channel.</p>
-                <blockquote><p><strong>Want better results from LinkedIn advertising?</strong> Talk to Clickvora Digital today and we'll design a LinkedIn advertising strategy around your business objectives.</p></blockquote>
+                <p>Affordable Digital Marketing Services moves you from random ads to a structured advertising approach with measurable objectives. Whether you need campaign strategy, audience targeting, creative testing, LinkedIn ads management, lead generation, or continuous optimization, we'll help make LinkedIn a more successful B2B acquisition channel.</p>
+                <blockquote><p><strong>Want better results from LinkedIn advertising?</strong> Talk to Affordable Digital Marketing Services today and we'll design a LinkedIn advertising strategy around your business objectives.</p></blockquote>
                 <p><a href="/contact">Plan Your LinkedIn Campaign →</a></p>
                 HTML,
             'faqs' => [
@@ -594,8 +594,8 @@ class SocialAdvertisingContentSeeder extends ServicePageContentSeeder
                 ['question' => 'What is LinkedIn lead generation advertising?', 'answer' => 'LinkedIn lead generation advertising focuses on attracting potential customers and encouraging them to take a measurable action, such as submitting their contact information, requesting a consultation, downloading a resource, or contacting a business.'],
                 ['question' => 'What affects LinkedIn advertising pricing?', 'answer' => 'LinkedIn advertising pricing can be affected by audience competition, campaign objective, target market, bidding strategy, ad format, audience size, campaign performance, and the quality of the offer and creative.'],
                 ['question' => 'Why hire a LinkedIn advertising agency?', 'answer' => 'A professional LinkedIn advertising agency can help with campaign strategy, audience targeting, creative testing, optimization, tracking, and performance analysis, allowing businesses to avoid common campaign mistakes and make better use of their advertising budget.'],
-                ['question' => 'Can Clickvora Digital manage my LinkedIn advertising campaigns?', 'answer' => 'Yes. Clickvora Digital provides LinkedIn advertising management designed around your business objectives, target audience, campaign requirements, lead-generation goals, and performance expectations.'],
-                ['question' => 'How can I get started with LinkedIn advertising?', 'answer' => 'Start by defining your target audience, business objective, offer, conversion goal, and advertising budget. Clickvora Digital can then help develop a customized LinkedIn advertising strategy based on your specific requirements.'],
+                ['question' => 'Can Affordable Digital Marketing Services manage my LinkedIn advertising campaigns?', 'answer' => 'Yes. Affordable Digital Marketing Services provides LinkedIn advertising management designed around your business objectives, target audience, campaign requirements, lead-generation goals, and performance expectations.'],
+                ['question' => 'How can I get started with LinkedIn advertising?', 'answer' => 'Start by defining your target audience, business objective, offer, conversion goal, and advertising budget. Affordable Digital Marketing Services can then help develop a customized LinkedIn advertising strategy based on your specific requirements.'],
             ],
         ];
     }

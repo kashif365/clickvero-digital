@@ -40,6 +40,8 @@ class SiteSetting extends Model
                 'site_name' => config('app.name', 'Website'),
                 'default_robots_index' => true,
                 'default_robots_follow' => true,
+                'contact_phone' => '(737) 307-6005',
+                'contact_address' => '5900 Balcones Drive, Ste 18203, Austin, TX',
             ])->getAttributes();
         });
 

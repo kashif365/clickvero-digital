@@ -49,12 +49,12 @@ class ServicePageContentSeeder extends Seeder
             'slug' => 'seo-services',
             'name' => 'SEO Services',
             'headline' => 'SEO Services Company That Turns Search Traffic Into Sales',
-            'short_description' => 'More visibility. Better rankings. Qualified leads. Real business growth. Clickvora Digital is an SEO services company that turns search visibility into tangible business results.',
+            'short_description' => 'More visibility. Better rankings. Qualified leads. Real business growth. Affordable Digital Marketing Services is an SEO services company that turns search visibility into tangible business results.',
             'seo_title' => 'SEO Agency Services: The Smart Way to Rank & Grow Faster',
             'seo_description' => 'Discover how small business SEO services can turn low visibility into steady traffic, stronger rankings, and more customers. Is your site missing out?',
             'keywords' => 'SEO services company, SEO agency, technical SEO, on-page SEO, local SEO, link building services, keyword competitor analysis, SEO for agencies, SEO for small business',
             'description' => <<<'HTML'
-                <p>Clickvora Digital is an <strong>SEO services company</strong> dedicated to converting search visibility into tangible business results. We don't consider SEO to be just a way to position a page for a keyword. Successful SEO should attract the right traffic to your website, build trust, create qualified leads, and ultimately lead to revenue.</p>
+                <p>Affordable Digital Marketing Services is an <strong>SEO services company</strong> dedicated to converting search visibility into tangible business results. We don't consider SEO to be just a way to position a page for a keyword. Successful SEO should attract the right traffic to your website, build trust, create qualified leads, and ultimately lead to revenue.</p>
                 <p>Whether you are a small business, a brand, an ecommerce store, or an agency that needs dependable search support, our strategies are created with one goal in mind: getting your business found by people who are ready to act.</p>
 
                 <h2>SEO That Works Beyond Rankings</h2>
@@ -108,7 +108,7 @@ class ServicePageContentSeeder extends Seeder
                 <p>SEO doesn't work in isolation. The best organic strategies work alongside your wider <a href="/services/search-engine-marketing-services">search engine marketing</a> strategy. Your content, website, social media, paid campaigns, brand messaging, and conversion plan all hold insights that can strengthen organic search.</p>
                 <p>Paid search, for example, can reveal high-converting search terms. Website analytics can show pages that attract traffic but don't convert. Customer questions can become content ideas. Combined, these insights turn SEO from a single traffic channel into part of a bigger customer acquisition system.</p>
 
-                <h2>Why Businesses Choose Clickvora Digital</h2>
+                <h2>Why Businesses Choose Affordable Digital Marketing Services</h2>
                 <ul>
                     <li><strong>Strategy before execution:</strong> We don't publish content and build links blindly. We identify the opportunities and set priorities first.</li>
                     <li><strong>Business-focused SEO:</strong> Traffic isn't the end of the road. We build visibility that's relevant to your products, services, audience, and business goals.</li>
@@ -154,7 +154,7 @@ class ServicePageContentSeeder extends Seeder
                 <blockquote><p><strong>The right SEO strategy should be based on what your business actually needs — not on a random package name.</strong></p></blockquote>
 
                 <h2>Ready to Build Search Visibility That Pays Back?</h2>
-                <p>Waiting for organic growth to happen on its own means missing opportunities your competitors will take. Clickvora Digital builds SEO strategies that make you more visible, strengthen your website, and attract more relevant search traffic — whether you need a full SEO campaign, a local SEO expert, technical optimization, content optimization, or agency SEO support.</p>
+                <p>Waiting for organic growth to happen on its own means missing opportunities your competitors will take. Affordable Digital Marketing Services builds SEO strategies that make you more visible, strengthen your website, and attract more relevant search traffic — whether you need a full SEO campaign, a local SEO expert, technical optimization, content optimization, or agency SEO support.</p>
                 <p>Stop treating SEO as an expense. Start building it as a customer acquisition channel.</p>
 
                 <h3>Get Your SEO Strategy Started</h3>
@@ -175,7 +175,7 @@ class ServicePageContentSeeder extends Seeder
                 ['question' => 'What are link building services?', 'answer' => "Link building services focus on acquiring relevant external links pointing to a website. Quality, relevance, and context are important because backlinks can contribute to a website's authority and overall organic search strength."],
                 ['question' => 'What is keyword competitor analysis?', 'answer' => 'Keyword competitor analysis examines the search terms and content opportunities where competing websites are gaining visibility. It helps identify relevant keywords, content gaps, and areas where a business can develop a stronger organic presence.'],
                 ['question' => 'Can you provide SEO for agencies?', 'answer' => 'Yes. SEO for agencies allows marketing, web design, and creative agencies to outsource or supplement SEO strategy and execution. This can include audits, keyword research, technical SEO, content optimization, link building, and campaign support.'],
-                ['question' => 'Why should I choose Clickvora Digital for SEO?', 'answer' => 'Clickvora Digital approaches SEO as a business growth channel rather than a simple ranking exercise. Our strategy can combine technical SEO, on-page optimization, local SEO, content, competitor research, authority building, and conversion-focused thinking around your business objectives.'],
+                ['question' => 'Why should I choose Affordable Digital Marketing Services for SEO?', 'answer' => 'Affordable Digital Marketing Services approaches SEO as a business growth channel rather than a simple ranking exercise. Our strategy can combine technical SEO, on-page optimization, local SEO, content, competitor research, authority building, and conversion-focused thinking around your business objectives.'],
             ],
         ];
     }
@@ -251,8 +251,8 @@ class ServicePageContentSeeder extends Seeder
                 <p>Where accurate data exists, we use Google Search Console, analytics tools, and business profile performance data to assess progress. We separate visibility metrics from business outcomes and explain which ones deserve a closer look.</p>
                 <blockquote><p><strong>The benefit:</strong> Make informed decisions using performance data connected to your business goals.</p></blockquote>
 
-                <h2>Why Choose Clickvora Digital for Local SEO</h2>
-                <p>Choosing an SEO agency means trusting someone with a crucial part of your online growth. You need an approach built around your business, not a checklist applied to every client. Relevance, transparency, and sustainable optimization are at the heart of how Clickvora Digital works.</p>
+                <h2>Why Choose Affordable Digital Marketing Services for Local SEO</h2>
+                <p>Choosing an SEO agency means trusting someone with a crucial part of your online growth. You need an approach built around your business, not a checklist applied to every client. Relevance, transparency, and sustainable optimization are at the heart of how Affordable Digital Marketing Services works.</p>
                 <ul>
                     <li><strong>Business-focused strategy:</strong> We connect SEO priorities with the customers you want to reach, the services you sell, and the locations you serve.</li>
                     <li><strong>Customized optimization:</strong> Your competitive landscape, website condition, and local market determine your campaign priorities.</li>
@@ -310,7 +310,7 @@ class ServicePageContentSeeder extends Seeder
             'seo_description' => 'Boost your online visibility with Search Engine Marketing Services built to attract qualified leads, increase targeted traffic and grow your business faster.',
             'keywords' => 'search engine marketing services, SEM agency, Google Ads management, PPC campaign management, search ad copywriting, conversion tracking, landing page optimization',
             'description' => <<<'HTML'
-                <p>Your customers are searching for the products and services you provide. The question is: do they find your business, or pick a competitor? At Clickvora Digital, we offer strategic <strong>search engine marketing services</strong> that put your business in front of high-intent buyers, drive qualified traffic to your site, and convert search visitors into meaningful business opportunities. From paid search to conversion optimization, we help you make the most of every marketing decision.</p>
+                <p>Your customers are searching for the products and services you provide. The question is: do they find your business, or pick a competitor? At Affordable Digital Marketing Services, we offer strategic <strong>search engine marketing services</strong> that put your business in front of high-intent buyers, drive qualified traffic to your site, and convert search visitors into meaningful business opportunities. From paid search to conversion optimization, we help you make the most of every marketing decision.</p>
                 <p>We align your advertising budget with your business objectives — whether you want more leads, more online sales, or a stronger position in competitive search results. Let's create a plan that puts your business in front of the right people at the right time.</p>
                 <p><a href="/contact">Get Your SEM Strategy Today →</a></p>
 
@@ -360,7 +360,7 @@ class ServicePageContentSeeder extends Seeder
                 <p>For example, someone searching for a specific service should land on a page that explains it, shows why they should choose you, and makes it easy to get in touch. When there's enough traffic and measurement in place, we can also recommend testing headlines, layouts, and calls to action.</p>
                 <blockquote><p><strong>The benefit:</strong> A more relevant landing page experience designed to help turn paid traffic into qualified inquiries and sales.</p></blockquote>
 
-                <h2>Why Choose Clickvora Digital for Search Engine Marketing</h2>
+                <h2>Why Choose Affordable Digital Marketing Services for Search Engine Marketing</h2>
                 <p>When you choose an SEM agency, you're trusting it with your advertising budget, brand reputation, and growth goals. You need a partner who looks beyond clicks and impressions. Our approach is built on strategy, relevance, measurement, and continuous improvement.</p>
                 <ul>
                     <li><strong>Business-first strategy:</strong> We align campaign planning with your commercial objectives, whether that's lead generation, online sales, or market expansion.</li>
@@ -384,9 +384,9 @@ class ServicePageContentSeeder extends Seeder
                 <p><a href="/contact">Let's Plan Your Search Campaign →</a></p>
 
                 <h2>Invest in Smarter Search Marketing</h2>
-                <p>Your ideal customers are searching for answers to their problems. A carefully crafted search marketing campaign helps you be the relevant choice when they're ready to act. Clickvora Digital gives you a clearer way to target, message, track, and optimize your search advertising.</p>
+                <p>Your ideal customers are searching for answers to their problems. A carefully crafted search marketing campaign helps you be the relevant choice when they're ready to act. Affordable Digital Marketing Services gives you a clearer way to target, message, track, and optimize your search advertising.</p>
                 <p>We focus on what can be measured and improved — we won't promise top rankings, overnight sales, or impossible returns. Whether you're launching your first campaign or refining an existing account, we'll help you recognize your opportunities and build a strategy to reach them.</p>
-                <p><a href="/contact">Contact Clickvora Digital Today →</a></p>
+                <p><a href="/contact">Contact Affordable Digital Marketing Services Today →</a></p>
                 HTML,
             'faqs' => [
                 ['question' => 'What are search engine marketing services?', 'answer' => 'Search engine marketing services help businesses promote their products or services through search engine advertising. These services commonly include keyword research, paid search campaign management, ad copywriting, bidding optimization, conversion tracking, and performance analysis.'],
@@ -398,7 +398,7 @@ class ServicePageContentSeeder extends Seeder
                 ['question' => 'Is SEM suitable for small businesses?', 'answer' => 'Yes. Small businesses can use search advertising to target specific services, locations, or customer needs. Campaigns should be planned around a realistic budget, relevant keywords, appropriate geographic targeting, and measurable business goals.'],
                 ['question' => 'What metrics should I track in a search marketing campaign?', 'answer' => 'Important metrics may include impressions, click-through rate (CTR), cost per click (CPC), conversion rate, cost per lead, qualified lead volume, and return on ad spend (ROAS). The most useful metrics depend on whether your campaign focuses on sales, lead generation, calls, or another business objective.'],
                 ['question' => 'Why should I hire a search engine marketing agency?', 'answer' => "An experienced agency can help with campaign strategy, keyword research, account setup, ad copy, budget management, conversion tracking, and ongoing optimization. The value depends on the agency's expertise, communication, measurement practices, and ability to align its work with your business goals."],
-                ['question' => 'How can I get started with Clickvora Digital?', 'answer' => 'Start by sharing your business goals, target audience, services, and current advertising challenges with Clickvora Digital. We can discuss your requirements, evaluate relevant opportunities, and determine an appropriate next step for your search engine marketing strategy.'],
+                ['question' => 'How can I get started with Affordable Digital Marketing Services?', 'answer' => 'Start by sharing your business goals, target audience, services, and current advertising challenges with Affordable Digital Marketing Services. We can discuss your requirements, evaluate relevant opportunities, and determine an appropriate next step for your search engine marketing strategy.'],
             ],
         ];
     }
@@ -414,7 +414,7 @@ class ServicePageContentSeeder extends Seeder
             'seo_description' => 'Boost your brand with expert Social Media Marketing Services. Get more engagement, reach your ideal audience and turn social followers into paying customers.',
             'keywords' => 'social media marketing services, social media management, social media advertising, social media ad agency, Facebook marketing, social media management packages, white label social media management, SMM agency',
             'description' => <<<'HTML'
-                <p>Social media isn't just a place for brands to post updates. It's where customers discover businesses, compare products, interact with brands, and increasingly make buying decisions. Our <strong>social media marketing services</strong> at Clickvora Digital help you convert that attention into measurable business growth.</p>
+                <p>Social media isn't just a place for brands to post updates. It's where customers discover businesses, compare products, interact with brands, and increasingly make buying decisions. Our <strong>social media marketing services</strong> at Affordable Digital Marketing Services help you convert that attention into measurable business growth.</p>
                 <p>Content strategy, audience insight, social media marketing, paid advertising, community engagement, and ongoing optimization all work together to build visibility and create qualified leads. Whether you need full social media management, targeted social advertising, professional content production, or a performance-focused SMM agency to run your campaigns, we build strategies around your real business objectives — not vanity metrics.</p>
 
                 <h2>Social Media Marketing Services Built Around Your Business</h2>
@@ -517,7 +517,7 @@ class ServicePageContentSeeder extends Seeder
                 <p>Your final package is customized to your business rather than forcing your needs into a fixed template.</p>
                 <p><a href="/contact">Build My Social Media Package →</a></p>
 
-                <h2>Why Choose Clickvora Digital</h2>
+                <h2>Why Choose Affordable Digital Marketing Services</h2>
                 <p>Choosing a social media company isn't just about who will publish your posts. You need a partner who understands the full social media marketing funnel.</p>
                 <ul>
                     <li><strong>Strategy before content:</strong> We first understand your business, audience, competition, positioning, and goals — then set your content direction.</li>
@@ -574,7 +574,7 @@ class ServicePageContentSeeder extends Seeder
 
                 <h2>Final Thought</h2>
                 <p>Being active on social media isn't enough. Success comes from being relevant at the right time, to the right people, with the right message — and giving your audience a clear call to action.</p>
-                <p>Clickvora Digital builds your social media around that principle, creating the content and the performance-driven strategy that put you on a sustainable path to digital growth.</p>
+                <p>Affordable Digital Marketing Services builds your social media around that principle, creating the content and the performance-driven strategy that put you on a sustainable path to digital growth.</p>
                 <p><a href="/contact">Start Your Social Media Strategy →</a></p>
                 HTML,
             'faqs' => [
@@ -587,7 +587,7 @@ class ServicePageContentSeeder extends Seeder
                 ['question' => 'Do you offer white label social media management?', 'answer' => 'Yes. White label social media management can support agencies that want to provide social media services to their clients without developing a complete internal social media team.'],
                 ['question' => 'How long does social media marketing take to produce results?', 'answer' => 'The timeframe varies depending on the business, industry, audience, offer, platform, budget, content quality, and campaign objective. Paid campaigns may generate measurable activity quickly, while organic social media generally requires consistent publishing and optimization over time.'],
                 ['question' => 'What is the difference between social media marketing and social media management?', 'answer' => "Social media management primarily focuses on managing a brand's social presence, including content, publishing, engagement, and community interaction. Social media marketing is broader and can include management plus strategy, paid advertising, lead generation, audience targeting, promotion, and conversion-focused campaigns."],
-                ['question' => 'Why should I choose Clickvora Digital for social media marketing?', 'answer' => 'Clickvora Digital focuses on combining strategy, content, social media management, advertising, audience understanding, and performance optimization to create social media activity aligned with business objectives.'],
+                ['question' => 'Why should I choose Affordable Digital Marketing Services for social media marketing?', 'answer' => 'Affordable Digital Marketing Services focuses on combining strategy, content, social media management, advertising, audience understanding, and performance optimization to create social media activity aligned with business objectives.'],
             ],
         ];
     }

@@ -7,7 +7,7 @@ use Illuminate\Database\Seeder;
 
 class BlogSeeder extends Seeder
 {
-    private const AUTHOR = 'Clickvora Editorial Team';
+    private const AUTHOR = 'Affordable Digital Marketing Services Editorial Team';
 
     public function run(): void
     {

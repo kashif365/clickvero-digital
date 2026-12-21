@@ -1,4 +1,4 @@
-# Clickvora Digital
+# Affordable Digital Marketing Services
 
 Digital marketing agency website: a React single-page frontend served by a Laravel 13 backend.
 

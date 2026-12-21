@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Admin Login | Clickvora Digital</title>
+    <title>Admin Login | Affordable Digital Marketing Services</title>
     @include('partials.favicons')
     <link rel="stylesheet" href="{{ asset('assets/css/bootstrap.min.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/css/font-awesome-pro.css') }}">
@@ -51,7 +51,7 @@
 
 <body class="admin-login-body">
     <div class="admin-login-card">
-        <span style="font-size:20px; font-weight:700; color:var(--admin-heading); display:block; text-align:center; margin-bottom:18px; letter-spacing:-.02em;">Clickvora <span style="color:#b88a00; font-weight:500;">Digital</span></span>
+        <span style="font-size:20px; font-weight:700; color:var(--admin-heading); display:block; text-align:center; margin-bottom:18px; letter-spacing:-.02em;">Affordable <span style="color:#b88a00; font-weight:500;">Digital Marketing Services</span></span>
         <h1>Admin Sign In</h1>
 
         @if ($errors->any())

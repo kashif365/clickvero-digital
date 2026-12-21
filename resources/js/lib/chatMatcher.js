@@ -126,7 +126,7 @@ const BYE = /^\s*(bye|goodbye|see you|that'?s all|no thanks?)\b/i;
 
 // Common questions that are too vague for keywords, mapped straight to an answer.
 const INTENTS = [
-    { pattern: /\bwhat (do|does) (you|your (company|agency|team)|clickvora\w*) (do|offer)\b|\bwhat (can|could) you (do|help)|\bwho are you\b|\bwhat is this (company|agency|site)\b/i, id: 'services' },
+    { pattern: /\bwhat (do|does) (you|your (company|agency|team)|clickvora\w*|affordable digital\w*) (do|offer)\b|\bwhat (can|could) you (do|help)|\bwho are you\b|\bwhat is this (company|agency|site)\b/i, id: 'services' },
     { pattern: /\bwhere\b.*\b(you|located|based|office|from)\b|\b(are you|located) in the (us|usa)\b/i, id: 'location' },
     { pattern: /\b(talk|speak|chat) (to|with) (a |an )?(human|person|someone|agent|team|representative|sales)\b|\b(call|contact) me\b/i, id: 'get-started' },
 ];

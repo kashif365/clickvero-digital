@@ -52,13 +52,13 @@ class FrontendApiTest extends TestCase
 
     public function test_site_endpoint_returns_branding_and_active_services_only(): void
     {
-        SiteSetting::current()->update(['site_name' => 'Clickvora Digital', 'contact_email' => 'hello@example.com']);
+        SiteSetting::current()->update(['site_name' => 'Affordable Digital Marketing Services', 'contact_email' => 'hello@example.com']);
         $this->makeService();
         $this->makeService(['name' => 'Hidden', 'slug' => 'hidden', 'status' => false]);
 
         $this->getJson('/api/v1/site')
             ->assertOk()
-            ->assertJsonPath('data.name', 'Clickvora Digital')
+            ->assertJsonPath('data.name', 'Affordable Digital Marketing Services')
             ->assertJsonPath('data.email', 'hello@example.com')
             ->assertJsonCount(1, 'data.services')
             ->assertJsonPath('data.services.0.slug', 'seo-services');

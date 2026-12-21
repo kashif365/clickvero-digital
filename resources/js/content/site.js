@@ -6,7 +6,7 @@
 
 const img = (path) => `/assets/img/${path}`;
 
-const BRAND = 'Clickvora Digital';
+const BRAND = 'Affordable Digital Marketing Services';
 
 export const images = {
     hero: img('hero/hero-agency-team-analytics.webp'),

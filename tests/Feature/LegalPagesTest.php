@@ -17,9 +17,9 @@ class LegalPagesTest extends TestCase
         $this->seed(AboutLegalPagesSeeder::class);
 
         $pages = [
-            '/privacy-policy' => 'Privacy Policy | Clickvora Digital',
-            '/terms-and-conditions' => 'Terms &amp; Conditions | Clickvora Digital',
-            '/refund-policy' => 'Refund &amp; Return Policy | Clickvora Digital',
+            '/privacy-policy' => 'Privacy Policy | Affordable Digital Marketing Services',
+            '/terms-and-conditions' => 'Terms &amp; Conditions | Affordable Digital Marketing Services',
+            '/refund-policy' => 'Refund &amp; Return Policy | Affordable Digital Marketing Services',
             '/about' => 'About Us: Your Vision, Our Digital Strategy',
         ];
 

@@ -408,7 +408,7 @@ class MarketingContentSeeder extends ServicePageContentSeeder
             'keywords' => 'ecommerce marketing services, ecommerce marketing agency, ecommerce SEO, ecommerce PPC, social media marketing for ecommerce, ecommerce content marketing, conversion rate optimization, email marketing and retention',
             'description' => <<<'HTML'
                 <h2>Grow Your Online Store With Marketing Built to Sell</h2>
-                <p>Your ecommerce store needs more than traffic that never converts. At Clickvora Digital, we help online businesses reach high-intent customers, nurture product interest into purchases, and build a solid base for lasting success. Our <strong>ecommerce marketing services</strong> combine search engine optimization, pay-per-click advertising, social media marketing, content, and conversion optimization to bring the right visitors to your store at the right time.</p>
+                <p>Your ecommerce store needs more than traffic that never converts. At Affordable Digital Marketing Services, we help online businesses reach high-intent customers, nurture product interest into purchases, and build a solid base for lasting success. Our <strong>ecommerce marketing services</strong> combine search engine optimization, pay-per-click advertising, social media marketing, content, and conversion optimization to bring the right visitors to your store at the right time.</p>
                 <p>Whether you're launching a new online store or growing an established ecommerce brand, we build campaigns around your products, customers, and business objectives — each one designed to increase visibility, strengthen purchase intent, and make buying easier.</p>
                 <p><a href="/contact">Get Your Ecommerce Growth Strategy →</a></p>
 
@@ -445,7 +445,7 @@ class MarketingContentSeeder extends ServicePageContentSeeder
                 <p>Timely, relevant messages show customers products they'll find useful, introduce new offers, and remind them when it's time to buy again.</p>
                 <blockquote><p><strong>The goal:</strong> Strengthen customer relationships and create more opportunities for repeat business.</p></blockquote>
 
-                <h2>Why Choose Clickvora Digital</h2>
+                <h2>Why Choose Affordable Digital Marketing Services</h2>
                 <p>The right ecommerce marketing agency understands both customer behavior and commercial performance. Our approach starts with your business goals: before suggesting a strategy, we look at your products, target audience, competitive environment, current marketing effectiveness, and growth options.</p>
                 <ul>
                     <li><strong>Strategies tailored to your store:</strong> Your store is unique, and so is your marketing plan. We set channel and campaign priorities based on your products, budget, market, and stage of growth.</li>
@@ -478,7 +478,7 @@ class MarketingContentSeeder extends ServicePageContentSeeder
                 ['question' => 'Can ecommerce marketing help reduce abandoned carts?', 'answer' => 'Yes. Marketing and website improvements can address common reasons for abandonment, such as unexpected costs, unclear delivery information, complicated checkout steps, or a lack of trust. Cart reminder emails and retargeting may also help, subject to applicable consent and privacy requirements.'],
                 ['question' => 'How do you measure ecommerce marketing performance?', 'answer' => 'Performance can be measured using relevant metrics such as qualified traffic, conversion rate, average order value, customer acquisition cost, repeat purchase rate, revenue, and return on ad spend. The most useful KPIs depend on your objectives, tracking setup, and business model.'],
                 ['question' => 'Do you work with small ecommerce businesses?', 'answer' => 'Ecommerce marketing strategies can be adapted to different business sizes. The best starting point depends on your budget, available resources, product-market fit, and immediate priorities. A focused plan can help smaller stores invest in the activities most relevant to their goals.'],
-                ['question' => 'How can I get started with Clickvora Digital?', 'answer' => 'Start by contacting Clickvora Digital and sharing your website, products, target audience, and marketing goals. This information helps establish your priorities and identify which ecommerce marketing services may best support your next stage of growth.'],
+                ['question' => 'How can I get started with Affordable Digital Marketing Services?', 'answer' => 'Start by contacting Affordable Digital Marketing Services and sharing your website, products, target audience, and marketing goals. This information helps establish your priorities and identify which ecommerce marketing services may best support your next stage of growth.'],
             ],
         ];
     }
@@ -494,7 +494,7 @@ class MarketingContentSeeder extends ServicePageContentSeeder
             'seo_description' => 'Boost rankings and attract buyers with expert Shopify SEO Services. Get more organic traffic, improve product visibility and turn clicks into sales.',
             'keywords' => 'Shopify SEO services, Shopify SEO agency, Shopify product page SEO, Shopify technical SEO, Shopify collection page optimization, Shopify GEO, ecommerce SEO, Shopify SEO audit',
             'description' => <<<'HTML'
-                <p>Attractive product pages are just the beginning for your Shopify store. It deserves to be found by the right customers, trusted, and to generate measurable business growth from organic search. At Clickvora Digital, our Shopify <a href="/services/seo-services">SEO services</a> boost ecommerce brands' presence in search engines, attract high-intent shoppers, and smooth the path to purchase. Through technical SEO, product page optimization, keyword research, content strategy, and conversion optimization, we help make your store one of the most competitive in your market.</p>
+                <p>Attractive product pages are just the beginning for your Shopify store. It deserves to be found by the right customers, trusted, and to generate measurable business growth from organic search. At Affordable Digital Marketing Services, our Shopify <a href="/services/seo-services">SEO services</a> boost ecommerce brands' presence in search engines, attract high-intent shoppers, and smooth the path to purchase. Through technical SEO, product page optimization, keyword research, content strategy, and conversion optimization, we help make your store one of the most competitive in your market.</p>
                 <p>Whether you've just launched a Shopify store or you're growing an established brand, our services focus on real organic growth — not vanity numbers.</p>
                 <p><a href="/contact">Get Your Shopify SEO Strategy →</a></p>
 
@@ -588,8 +588,8 @@ class MarketingContentSeeder extends ServicePageContentSeeder
                     <li><strong>Measure and refine</strong> — We track performance with the available data, identify new opportunities, and adjust priorities as search behavior and business needs change.</li>
                 </ol>
 
-                <h2>Why Choose Clickvora Digital</h2>
-                <p>Choosing an SEO partner shapes how your brand grows organically over the long term. At Clickvora Digital, we connect search strategy directly to ecommerce outcomes. We don't treat every Shopify store the same — we take a holistic view of your store's technical needs, product positioning, customer intent, and conversion journey.</p>
+                <h2>Why Choose Affordable Digital Marketing Services</h2>
+                <p>Choosing an SEO partner shapes how your brand grows organically over the long term. At Affordable Digital Marketing Services, we connect search strategy directly to ecommerce outcomes. We don't treat every Shopify store the same — we take a holistic view of your store's technical needs, product positioning, customer intent, and conversion journey.</p>
                 <ul>
                     <li><strong>Business-focused strategy:</strong> Recommendations are aligned with your products, audience, and commercial priorities.</li>
                     <li><strong>Ecommerce-specific optimization:</strong> Product pages, collection structures, and shopping journeys receive attention alongside traditional SEO fundamentals.</li>
@@ -600,7 +600,7 @@ class MarketingContentSeeder extends ServicePageContentSeeder
                 <p>Effective Shopify SEO combines technical accuracy, useful content, and a clear understanding of how people shop online.</p>
 
                 <h2>Ready to Grow Your Shopify Store Organically?</h2>
-                <p>Many of your customers are searching for products you sell, even when you're not actively marketing. The challenge is making your store easier to find and giving shoppers good reasons to choose your brand. Clickvora Digital builds an integrated Shopify SEO strategy that brings together technical improvements, search-intent content, product optimization, and evolving AI search factors.</p>
+                <p>Many of your customers are searching for products you sell, even when you're not actively marketing. The challenge is making your store easier to find and giving shoppers good reasons to choose your brand. Affordable Digital Marketing Services builds an integrated Shopify SEO strategy that brings together technical improvements, search-intent content, product optimization, and evolving AI search factors.</p>
                 <p>Let's uncover what's holding your store back from organic growth and create a realistic plan for sustainable results.</p>
                 <p><a href="/contact">Request Your Shopify SEO Audit →</a></p>
                 HTML,
@@ -614,7 +614,7 @@ class MarketingContentSeeder extends ServicePageContentSeeder
                 ['question' => 'Do Shopify stores need technical SEO?', 'answer' => 'Yes. Technical SEO helps search engines discover and interpret important pages. Issues involving indexing, duplicate URLs, canonical tags, redirects, mobile performance, or site architecture can limit visibility if they are not addressed appropriately.'],
                 ['question' => 'Can Shopify SEO increase sales?', 'answer' => 'Shopify SEO can help attract relevant shoppers and improve product discovery, which may contribute to more sales. Actual results depend on factors such as search demand, pricing, product quality, competition, website usability, and checkout experience.'],
                 ['question' => 'Do you guarantee first-page Google rankings?', 'answer' => "No responsible SEO strategy can guarantee specific Google rankings. Search results depend on multiple factors outside an agency's control. Our focus is on sound optimization, measurable progress, and improvements aligned with your business objectives."],
-                ['question' => 'How do I get started with Clickvora Digital?', 'answer' => 'Start by sharing your Shopify store URL, target audience, main products, and growth objectives. Clickvora Digital can use this information to identify potential SEO opportunities and discuss a suitable strategy for your store.'],
+                ['question' => 'How do I get started with Affordable Digital Marketing Services?', 'answer' => 'Start by sharing your Shopify store URL, target audience, main products, and growth objectives. Affordable Digital Marketing Services can use this information to identify potential SEO opportunities and discuss a suitable strategy for your store.'],
             ],
         ];
     }
@@ -630,13 +630,13 @@ class MarketingContentSeeder extends ServicePageContentSeeder
             'seo_description' => 'Data-driven growth marketing services that connect SEO, paid ads, CRO, content, and analytics to attract the right customers and grow revenue sustainably.',
             'keywords' => 'growth marketing services, growth marketing agency, customer acquisition, conversion rate optimization, performance marketing, GEO optimization, marketing analytics, growth strategy',
             'description' => <<<'HTML'
-                <p>Your business doesn't need more random marketing activity. It needs a growth plan that reaches the right customers with the right message at the right time — and turns their attention into action that drives real business outcomes. Clickvora Digital is a growth marketing agency that helps companies attract targeted prospects, increase conversion rates, build a loyal customer base, and grow revenue through data-driven marketing.</p>
+                <p>Your business doesn't need more random marketing activity. It needs a growth plan that reaches the right customers with the right message at the right time — and turns their attention into action that drives real business outcomes. Affordable Digital Marketing Services is a growth marketing agency that helps companies attract targeted prospects, increase conversion rates, build a loyal customer base, and grow revenue through data-driven marketing.</p>
                 <p>Whether you're exploring new opportunities, facing tougher competition, or trying to get more from your marketing budget, we help you find growth opportunities and turn them into actionable <a href="/service">marketing campaigns</a>.</p>
                 <p><a href="/contact">Get Your Growth Strategy →</a></p>
 
                 <h2>What Are Growth Marketing Services?</h2>
                 <p>Growth marketing services blend customer acquisition, conversion optimization, customer retention, analytics, and constant experimentation to drive sustainable growth. Unlike traditional marketing, which often focuses on awareness or short-term campaigns, growth marketing looks at the whole customer journey — from first interaction to purchase, repeat sales, and long-term loyalty.</p>
-                <p>At Clickvora Digital, we tie SEO, paid advertising, content marketing, landing page optimization, and performance analytics together into one cohesive growth system. Every activity has a purpose, every experiment produces insight, and every optimization aims to improve business performance. It's not just about traffic — it's about the right traffic, the right customers, and measurable, sustainable growth.</p>
+                <p>At Affordable Digital Marketing Services, we tie SEO, paid advertising, content marketing, landing page optimization, and performance analytics together into one cohesive growth system. Every activity has a purpose, every experiment produces insight, and every optimization aims to improve business performance. It's not just about traffic — it's about the right traffic, the right customers, and measurable, sustainable growth.</p>
 
                 <h2>Our Growth Marketing Services</h2>
 
@@ -713,7 +713,7 @@ class MarketingContentSeeder extends ServicePageContentSeeder
                 </ul>
                 <blockquote><p><strong>The growth advantage:</strong> Gain clearer visibility into marketing performance and prioritize activities that align with your business goals.</p></blockquote>
 
-                <h2>Why Choose Clickvora Digital for Growth Marketing</h2>
+                <h2>Why Choose Affordable Digital Marketing Services for Growth Marketing</h2>
                 <p>A growth marketing partner should do more than manage campaigns. You need a team that understands your vision and how every marketing activity connects to your business goals. Our approach is built on strategy, audience understanding, measurable goals, and continuous improvement.</p>
                 <ul>
                     <li><strong>A strategy built around your business:</strong> Your growth plan should reflect your industry, target audience, resources, and commercial priorities — not a generic marketing template.</li>
@@ -745,22 +745,22 @@ class MarketingContentSeeder extends ServicePageContentSeeder
                 <p>Your ideal strategy depends on your market, resources, sales process, and growth objectives. We focus on finding the approaches that best fit your situation.</p>
 
                 <h2>Turn Your Marketing Into a Growth Opportunity</h2>
-                <p>Your next stage of growth starts with knowing where your greatest potential lies. Whether that's stronger organic visibility, more effective paid campaigns, better landing page conversions, or a more unified marketing approach, Clickvora Digital can help you weigh your options and decide your next steps.</p>
+                <p>Your next stage of growth starts with knowing where your greatest potential lies. Whether that's stronger organic visibility, more effective paid campaigns, better landing page conversions, or a more unified marketing approach, Affordable Digital Marketing Services can help you weigh your options and decide your next steps.</p>
                 <p>You don't have to invest in every channel at once. You need to know what to do, what to focus on, and how to learn what works.</p>
-                <blockquote><p><strong>Let's identify your next growth opportunity.</strong> Share your objectives, challenges, and the growth opportunities you're exploring, and get a consultation from Clickvora Digital.</p></blockquote>
+                <blockquote><p><strong>Let's identify your next growth opportunity.</strong> Share your objectives, challenges, and the growth opportunities you're exploring, and get a consultation from Affordable Digital Marketing Services.</p></blockquote>
                 <p><a href="/contact">Discuss Your Growth Goals →</a></p>
                 HTML,
             'faqs' => [
                 ['question' => 'What are growth marketing services?', 'answer' => 'Growth marketing services use data, experimentation, and coordinated marketing channels to improve customer acquisition, conversion, retention, and revenue. They focus on optimizing the customer journey rather than treating each marketing campaign as an isolated activity.'],
                 ['question' => 'How can growth marketing help my business grow?', 'answer' => 'Growth marketing can help your business identify better acquisition opportunities, improve website conversions, optimize advertising performance, and strengthen customer retention. Results depend on your strategy, market conditions, budget, implementation, and offer.'],
                 ['question' => 'What is the difference between growth marketing and digital marketing?', 'answer' => 'Digital marketing is the broader practice of promoting a business through online channels. Growth marketing uses many of those same channels but emphasizes measurable business outcomes, experimentation, customer journey optimization, and continuous improvement.'],
-                ['question' => 'Which growth marketing services does Clickvora Digital offer?', 'answer' => 'Clickvora Digital offers growth-focused solutions covering SEO, paid advertising, conversion rate optimization, content marketing, GEO optimization, social media marketing, and marketing analytics. The appropriate combination depends on your business goals and audience.'],
+                ['question' => 'Which growth marketing services does Affordable Digital Marketing Services offer?', 'answer' => 'Affordable Digital Marketing Services offers growth-focused solutions covering SEO, paid advertising, conversion rate optimization, content marketing, GEO optimization, social media marketing, and marketing analytics. The appropriate combination depends on your business goals and audience.'],
                 ['question' => 'How long does growth marketing take to show results?', 'answer' => 'Timelines vary by channel and business circumstances. Paid campaigns can generate early data relatively quickly, while SEO and organic content generally require sustained effort. Reliable conclusions often require sufficient conversion data and ongoing testing.'],
                 ['question' => 'Is growth marketing suitable for small businesses?', 'answer' => 'Yes. Small businesses can use growth marketing to prioritize their most promising channels, understand customer behavior, and allocate limited resources more effectively. A focused strategy can be more practical than trying to manage every channel simultaneously.'],
                 ['question' => 'What is GEO in growth marketing?', 'answer' => 'Generative Engine Optimization (GEO) focuses on making content clear, useful, credible, and easier for AI-powered search and answer systems to interpret and potentially reference. It can complement traditional SEO, but visibility or citations in AI-generated answers cannot be guaranteed.'],
                 ['question' => 'How do you measure growth marketing success?', 'answer' => 'Common metrics include qualified leads, conversion rate, customer acquisition cost (CAC), return on ad spend (ROAS), customer lifetime value (CLV), organic traffic, and revenue. The right metrics depend on your business model and growth objectives.'],
                 ['question' => 'How much do growth marketing services cost?', 'answer' => 'Pricing depends on the scope of work, number of channels, campaign complexity, competition, and level of ongoing support. A tailored proposal should reflect your objectives, available budget, and required deliverables.'],
-                ['question' => 'How can I get started with Clickvora Digital?', 'answer' => 'Start by sharing your business goals, target audience, existing marketing activities, and main growth challenges. Clickvora Digital can use this information to discuss suitable services and potential next steps.'],
+                ['question' => 'How can I get started with Affordable Digital Marketing Services?', 'answer' => 'Start by sharing your business goals, target audience, existing marketing activities, and main growth challenges. Affordable Digital Marketing Services can use this information to discuss suitable services and potential next steps.'],
             ],
         ];
     }

@@ -19,7 +19,7 @@
                 <div class="col-md-6">
                     <div class="admin-form-group">
                         <label for="title_suffix">Title Suffix</label>
-                        <input type="text" id="title_suffix" name="title_suffix" class="admin-form-control" value="{{ old('title_suffix', $settings->title_suffix) }}" placeholder="e.g. | Clickvora Digital">
+                        <input type="text" id="title_suffix" name="title_suffix" class="admin-form-control" value="{{ old('title_suffix', $settings->title_suffix) }}" placeholder="e.g. | Affordable Digital Marketing Services">
                     </div>
                 </div>
             </div>

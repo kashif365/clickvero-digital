@@ -12,7 +12,7 @@ import {
     Sparkles,
 } from 'lucide-react';
 
-const fallbackSite = { name: 'Clickvora Digital', email: null, phone: null, address: null, social_links: [], services: [] };
+const fallbackSite = { name: 'Affordable Digital Marketing Services', email: null, phone: '(737) 307-6005', address: '5900 Balcones Drive, Ste 18203, Austin, TX', social_links: [], services: [] };
 
 // Embedded by Laravel in the SPA shell (resources/views/spa.blade.php).
 const SiteContext = createContext(window.__APP__?.site ?? fallbackSite);

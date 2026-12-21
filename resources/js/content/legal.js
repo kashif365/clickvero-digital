@@ -5,7 +5,7 @@
  | the page itself so it always shows the current site email from settings.
  */
 
-const BRAND = 'Clickvora Digital';
+const BRAND = 'Affordable Digital Marketing Services';
 
 export const legalPages = {
     privacy: {
