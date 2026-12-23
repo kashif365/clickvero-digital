@@ -13,6 +13,7 @@ import Button from '../components/ui/Button';
 import Reveal from '../components/ui/Reveal';
 import { aboutValues, faqs, images } from '../content/site';
 import { serviceIcon, useSite } from '../lib/site';
+import { BrandText } from '../lib/brandLink';
 
 /** "Our Services" list; each item links to its service page when that page is published. */
 const SERVICES = [
@@ -57,7 +58,7 @@ export default function About() {
                             Every business deserves the chance to <span className="text-brand">grow online</span>
                         </h2>
                         <p className="mt-5 leading-relaxed text-muted-foreground">
-                            At {site.name}, we believe every business should have the chance to expand in the digital world. Our team
+                            At <BrandText>{site.name}</BrandText>, we believe every business should have the chance to expand in the digital world. Our team
                             specializes in innovative, measurable, and budget-friendly digital marketing solutions that meet your business
                             needs. From startups and small businesses to established brands, we help you get noticed in the fast-paced
                             online world.

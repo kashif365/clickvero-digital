@@ -17,6 +17,7 @@ import { prepareContent, useActiveSection } from '../lib/article';
 import { useAsync } from '../lib/hooks';
 import { serviceIcon, useSite } from '../lib/site';
 import NotFound from './NotFound';
+import { BrandText, RichHtml } from '../lib/brandLink';
 
 const PROMISES = ['Free, no-obligation quote', 'Reply within one business day', 'No commitment'];
 
@@ -111,9 +112,9 @@ export default function ServiceDetail() {
                             </div>
                         ) : service.description ? (
                             // Sanitized server-side (HTMLPurifier) before it is stored.
-                            <div className="rich-content service-content" dangerouslySetInnerHTML={{ __html: content.html }} />
+                            <RichHtml className="rich-content service-content" html={content.html} />
                         ) : (
-                            <p className="leading-relaxed text-muted-foreground">{service.short_description}</p>
+                            <p className="leading-relaxed text-muted-foreground"><BrandText>{service.short_description}</BrandText></p>
                         )}
                     </div>
 

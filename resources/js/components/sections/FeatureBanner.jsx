@@ -1,5 +1,6 @@
 import Button from '../ui/Button';
 import Reveal from '../ui/Reveal';
+import { BrandText } from '../../lib/brandLink';
 
 /** Large rounded banner: copy and a call-to-action on the left, a framed image on the right. `text` is a string or an array of paragraphs. */
 export default function FeatureBanner({ heading, title, accent, text, image, imageAlt, cta }) {
@@ -17,7 +18,7 @@ export default function FeatureBanner({ heading, title, accent, text, image, ima
                         <div className="mb-8 max-w-2xl space-y-4">
                             {[text].flat().map((paragraph, index) => (
                                 <p key={paragraph} className={`leading-relaxed ${index === 0 ? 'text-white' : 'text-white/75'}`}>
-                                    {paragraph}
+                                    <BrandText>{paragraph}</BrandText>
                                 </p>
                             ))}
                         </div>

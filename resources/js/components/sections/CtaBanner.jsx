@@ -1,5 +1,6 @@
 import Button from '../ui/Button';
 import Reveal from '../ui/Reveal';
+import { BrandText } from '../../lib/brandLink';
 
 /** Closing call-to-action: a centered, glowing panel with supporting copy and one button. */
 export default function CtaBanner({ eyebrow, title, accent, paragraphs, cta }) {
@@ -17,7 +18,7 @@ export default function CtaBanner({ eyebrow, title, accent, paragraphs, cta }) {
                         <div className="mt-6 space-y-4 text-left sm:text-center">
                             {paragraphs.map((paragraph) => (
                                 <p key={paragraph} className="leading-relaxed text-white/80">
-                                    {paragraph}
+                                    <BrandText>{paragraph}</BrandText>
                                 </p>
                             ))}
                         </div>

@@ -5,6 +5,7 @@ import Reveal from '../components/ui/Reveal';
 import { legalLinks, legalPages } from '../content/legal';
 import { images } from '../content/site';
 import { useSite } from '../lib/site';
+import { BrandText } from '../lib/brandLink';
 
 const anchor = (heading) => heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 
@@ -71,7 +72,7 @@ export default function Legal({ policy }) {
                     <div className="min-w-0 space-y-6">
                         {page.intro.map((paragraph) => (
                             <p key={paragraph} className="text-lg leading-relaxed text-foreground/90">
-                                {paragraph}
+                                <BrandText>{paragraph}</BrandText>
                             </p>
                         ))}
 
@@ -88,7 +89,7 @@ export default function Legal({ policy }) {
 
                                 {section.contact ? (
                                     <>
-                                        <p className="leading-relaxed text-foreground/85">{page.contact}</p>
+                                        <p className="leading-relaxed text-foreground/85"><BrandText>{page.contact}</BrandText></p>
                                         <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center">
                                             {site.email && (
                                                 <a
@@ -114,7 +115,7 @@ export default function Legal({ policy }) {
                                     <>
                                         {section.paragraphs?.map((paragraph) => (
                                             <p key={paragraph} className="mb-3 leading-relaxed text-foreground/85 last:mb-0">
-                                                {paragraph}
+                                                <BrandText>{paragraph}</BrandText>
                                             </p>
                                         ))}
                                         {section.items && (
@@ -144,7 +145,7 @@ export default function Legal({ policy }) {
 
                         {page.closing.map((paragraph) => (
                             <p key={paragraph} className="leading-relaxed text-muted-foreground">
-                                {paragraph}
+                                <BrandText>{paragraph}</BrandText>
                             </p>
                         ))}
                     </div>

@@ -1,6 +1,7 @@
 import { ChevronRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { ArrowLink } from '../ui/Button';
+import { BrandText } from '../../lib/brandLink';
 
 /**
  * Full-bleed hero with a darkened background image. The home page passes a
@@ -46,7 +47,7 @@ export default function PageHero({ eyebrow, title, accent, text, image, cta, bre
                         <h1 className="text-3xl font-bold leading-tight text-white md:text-4xl 2xl:text-5xl">
                             {title} {accent && <span className="text-brand">{accent}</span>}
                         </h1>
-                        {text && <p className="max-w-2xl leading-relaxed text-white">{text}</p>}
+                        {text && <p className="max-w-2xl leading-relaxed text-white"><BrandText>{text}</BrandText></p>}
                         {cta && <ArrowLink to={cta.to}>{cta.label}</ArrowLink>}
                     </div>
                     {children}

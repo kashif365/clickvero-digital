@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { home, processSteps } from '../../content/site';
 import Accordion from '../ui/Accordion';
 import SectionHeading from '../ui/SectionHeading';
+import { BrandText } from '../../lib/brandLink';
 
 /**
  * Horizontal expanding panels: collapsed panels show a number and a vertical
@@ -41,7 +42,7 @@ export default function ProcessPanels() {
                                     <span className="relative z-10 flex h-full animate-fade-up flex-col justify-center gap-4 p-8 lg:p-12">
                                         <span className="text-sm font-semibold uppercase tracking-widest text-white/70">Step {String(index + 1).padStart(2, '0')}</span>
                                         <span className="text-2xl font-bold text-brand lg:text-4xl">{step.title}</span>
-                                        <span className="max-w-lg leading-relaxed text-white">{step.text}</span>
+                                        <span className="max-w-lg leading-relaxed text-white"><BrandText>{step.text}</BrandText></span>
                                     </span>
                                 ) : (
                                     <span className="relative z-10 flex h-full items-center justify-center px-4 pb-6 pt-20">

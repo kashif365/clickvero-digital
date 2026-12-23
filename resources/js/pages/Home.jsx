@@ -17,6 +17,7 @@ import WorkGallery from '../components/sections/WorkGallery';
 import SectionHeading from '../components/ui/SectionHeading';
 import { home, homeFaqs, images } from '../content/site';
 import { useSite } from '../lib/site';
+import { BrandText, NoBrandLinks } from '../lib/brandLink';
 
 const PANEL = 'rounded-[30px] border border-white/10 bg-[#111111] p-6 md:p-8';
 
@@ -27,21 +28,23 @@ export default function Home() {
 
     return (
         <>
-            <PageHero
-                tall
-                image={images.hero}
-                eyebrow={hero.eyebrow}
-                title={hero.title}
-                accent={hero.accent}
-                text={hero.text}
-                cta={{ to: '/contact', label: hero.cta }}
-            >
-                <div className="animate-fade-up rounded-2xl border border-white/15 bg-black/55 p-6 backdrop-blur-md md:p-8">
-                    <h2 className="text-2xl font-bold text-white">{hero.formTitle}</h2>
-                    <p className="mb-6 mt-2 text-white/80">{hero.formText}</p>
-                    <ContactForm submitLabel={hero.formSubmit} />
-                </div>
-            </PageHero>
+            <NoBrandLinks>
+                <PageHero
+                    tall
+                    image={images.hero}
+                    eyebrow={hero.eyebrow}
+                    title={hero.title}
+                    accent={hero.accent}
+                    text={hero.text}
+                    cta={{ to: '/contact', label: hero.cta }}
+                >
+                    <div className="animate-fade-up rounded-2xl border border-white/15 bg-black/55 p-6 backdrop-blur-md md:p-8">
+                        <h2 className="text-2xl font-bold text-white">{hero.formTitle}</h2>
+                        <p className="mb-6 mt-2 text-white/80">{hero.formText}</p>
+                        <ContactForm submitLabel={hero.formSubmit} />
+                    </div>
+                </PageHero>
+            </NoBrandLinks>
 
             <ServiceMarquee />
 
@@ -62,7 +65,7 @@ export default function Home() {
             <ProseSplit title={goals.title} accent={goals.accent} paragraphs={goals.paragraphs}>
                 <div className={PANEL}>
                     <h3 className="text-xl font-bold md:text-2xl">{audience.title}</h3>
-                    <p className="mt-3 leading-relaxed text-white/75">{audience.text}</p>
+                    <p className="mt-3 leading-relaxed text-white/75"><BrandText>{audience.text}</BrandText></p>
                     <ul className="mt-6 grid gap-x-6 gap-y-3 sm:grid-cols-2">
                         {audience.items.map((item) => (
                             <li key={item} className="flex items-start gap-3">
@@ -73,7 +76,7 @@ export default function Home() {
                             </li>
                         ))}
                     </ul>
-                    <p className="mt-7 border-t border-white/10 pt-6 leading-relaxed text-white/75">{audience.note}</p>
+                    <p className="mt-7 border-t border-white/10 pt-6 leading-relaxed text-white/75"><BrandText>{audience.note}</BrandText></p>
                 </div>
             </ProseSplit>
 

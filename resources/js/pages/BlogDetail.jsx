@@ -11,6 +11,7 @@ import { prepareContent, useActiveSection } from '../lib/article';
 import { useAsync } from '../lib/hooks';
 import { formatDate, useSite } from '../lib/site';
 import NotFound from './NotFound';
+import { BrandText, RichHtml } from '../lib/brandLink';
 
 const PROMISES = ['Free, no-obligation quote', 'Reply within one business day'];
 
@@ -146,7 +147,7 @@ function AuthorBox({ name, siteName }) {
                 <p className="text-sm text-muted-foreground">Written by</p>
                 <p className="text-lg font-bold">{name}</p>
                 <p className="mt-2 leading-relaxed text-foreground/80">
-                    Practical guides from the {siteName} team on SEO, paid ads, social media, content and websites, written to help businesses grow online.
+                    Practical guides from the <BrandText>{siteName}</BrandText> team on SEO, paid ads, social media, content and websites, written to help businesses grow online.
                 </p>
             </div>
         </div>
@@ -269,12 +270,12 @@ export default function BlogDetail() {
                                             </time>
                                         </div>
 
-                                        {blog.excerpt && <p className="text-lg font-semibold leading-relaxed text-white">{blog.excerpt}</p>}
+                                        {blog.excerpt && <p className="text-lg font-semibold leading-relaxed text-white"><BrandText>{blog.excerpt}</BrandText></p>}
 
                                         {content.toc.length > 1 && <TableOfContents toc={content.toc} active={activeSection} />}
 
                                         {/* Sanitized server-side (HTMLPurifier) before it is stored. */}
-                                        <div className="rich-content service-content" dangerouslySetInnerHTML={{ __html: content.html }} />
+                                        <RichHtml className="rich-content service-content" html={content.html} />
 
                                         <div className="border-y border-white/10 py-6">
                                             <ShareLinks title={blog.title} />

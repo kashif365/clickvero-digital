@@ -4,6 +4,7 @@ import ContactSection from '../components/sections/ContactSection';
 import PageHero from '../components/sections/PageHero';
 import ProjectsGrid from '../components/sections/ProjectsGrid';
 import { projects } from '../content/site';
+import { BrandText } from '../lib/brandLink';
 
 function List({ title, items }) {
     return (
@@ -43,7 +44,7 @@ export default function ProjectDetail() {
                         <h2 className="text-2xl font-bold leading-tight md:text-3xl">
                             The <span className="text-brand">situation</span>
                         </h2>
-                        <p className="mt-4 text-lg leading-relaxed text-foreground/85">{project.situation}</p>
+                        <p className="mt-4 text-lg leading-relaxed text-foreground/85"><BrandText>{project.situation}</BrandText></p>
 
                         <h2 className="mt-12 text-2xl font-bold leading-tight md:text-3xl">
                             Our <span className="text-brand">approach</span>
@@ -54,7 +55,7 @@ export default function ProjectDetail() {
                                     <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-brand/40 bg-brand/10 font-bold text-brand">
                                         {index + 1}
                                     </span>
-                                    <span className="pt-1.5 leading-relaxed">{step}</span>
+                                    <span className="pt-1.5 leading-relaxed"><BrandText>{step}</BrandText></span>
                                 </li>
                             ))}
                         </ol>

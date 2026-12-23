@@ -7,6 +7,7 @@ import Button from '../components/ui/Button';
 import Reveal from '../components/ui/Reveal';
 import SectionHeading from '../components/ui/SectionHeading';
 import { images, pricing, pricingFaqs } from '../content/site';
+import { BrandText } from '../lib/brandLink';
 
 export default function Pricing() {
     const [period, setPeriod] = useState(pricing.periods[0].key);
@@ -82,7 +83,7 @@ export default function Pricing() {
 
                     <ul className="mx-auto mt-10 max-w-3xl space-y-2 text-center text-sm leading-relaxed text-muted-foreground">
                         {pricing.notes.map((note) => (
-                            <li key={note}>{note}</li>
+                            <li key={note}><BrandText>{note}</BrandText></li>
                         ))}
                     </ul>
                 </div>

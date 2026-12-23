@@ -2,6 +2,7 @@ import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { projects } from '../../content/site';
 import Reveal from '../ui/Reveal';
+import { BrandText } from '../../lib/brandLink';
 
 export function ProjectCard({ project }) {
     return (
@@ -17,7 +18,7 @@ export function ProjectCard({ project }) {
                 </div>
                 <p className="mb-2 text-sm font-medium text-brand">{project.category}</p>
                 <h3 className="mb-3 text-xl font-bold md:text-2xl">{project.title}</h3>
-                <p className="flex-1 leading-relaxed text-foreground/85">{project.text}</p>
+                <p className="flex-1 leading-relaxed text-foreground/85"><BrandText>{project.text}</BrandText></p>
                 <span className="mt-5 inline-flex items-center gap-2 font-semibold text-brand">
                     See the playbook
                     <ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true" />

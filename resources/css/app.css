@@ -426,3 +426,20 @@
     background: #0a0a0a;
     color: #fff;
 }
+
+/* Internal link on brand-name mentions in body copy (see lib/brandLink.jsx). */
+.brand-link,
+.rich-content a.brand-link {
+    color: inherit;
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: var(--color-brand);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    transition: color 0.2s;
+}
+
+.brand-link:hover,
+.rich-content a.brand-link:hover {
+    color: var(--color-brand);
+}

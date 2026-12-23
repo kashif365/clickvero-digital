@@ -1,5 +1,6 @@
 import { ChevronDown } from 'lucide-react';
 import { useId, useState } from 'react';
+import { BrandText } from '../../lib/brandLink';
 
 /** Single-open accordion; the open item inverts to a black panel. */
 export default function Accordion({ items, defaultOpen = 0 }) {
@@ -38,7 +39,7 @@ export default function Accordion({ items, defaultOpen = 0 }) {
                             className={`grid transition-[grid-template-rows] duration-300 ${isOpen ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}`}
                         >
                             <div className="overflow-hidden">
-                                <p className="pb-6 pt-1 leading-relaxed text-foreground/85">{item.answer}</p>
+                                <p className="pb-6 pt-1 leading-relaxed text-foreground/85"><BrandText>{item.answer}</BrandText></p>
                             </div>
                         </div>
                     </div>

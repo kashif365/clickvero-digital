@@ -8,6 +8,7 @@ import { Skeleton } from '../components/ui/States';
 import { aboutValues, disciplines, images } from '../content/site';
 import { api } from '../lib/api';
 import { useAsync } from '../lib/hooks';
+import { BrandText } from '../lib/brandLink';
 
 function initials(name) {
     return name
@@ -94,7 +95,7 @@ export default function Team() {
                                     <Icon name={discipline.icon} className="size-5" />
                                 </span>
                                 <h3 className="text-lg font-bold">{discipline.title}</h3>
-                                <p className="mt-2 leading-relaxed text-muted-foreground">{discipline.text}</p>
+                                <p className="mt-2 leading-relaxed text-muted-foreground"><BrandText>{discipline.text}</BrandText></p>
                             </Reveal>
                         ))}
                     </div>

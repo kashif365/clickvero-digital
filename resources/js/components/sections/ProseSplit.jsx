@@ -1,4 +1,5 @@
 import Reveal from '../ui/Reveal';
+import { BrandText } from '../../lib/brandLink';
 
 /**
  * Two-column editorial section: a heading and paragraphs on one side, and a
@@ -16,7 +17,7 @@ export default function ProseSplit({ title, accent, paragraphs, reverse = false,
                     <div className="mt-6 space-y-4">
                         {paragraphs.map((paragraph) => (
                             <p key={paragraph} className="leading-relaxed text-muted-foreground">
-                                {paragraph}
+                                <BrandText>{paragraph}</BrandText>
                             </p>
                         ))}
                     </div>

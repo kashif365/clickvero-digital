@@ -2,6 +2,7 @@ import { Clock, Globe2, Layers, Route } from 'lucide-react';
 import { stats } from '../../content/site';
 import { useSite } from '../../lib/site';
 import Reveal from '../ui/Reveal';
+import { BrandText } from '../../lib/brandLink';
 
 const ICONS = [Layers, Route, Clock, Globe2];
 
@@ -28,7 +29,7 @@ export default function Stats() {
                                 </div>
                                 <div className="mb-2 text-3xl font-bold lg:text-4xl">{stat.value}</div>
                                 <p className="font-medium md:text-lg">{stat.label}</p>
-                                <p className="mt-2 leading-relaxed text-muted-foreground">{stat.text}</p>
+                                <p className="mt-2 leading-relaxed text-muted-foreground"><BrandText>{stat.text}</BrandText></p>
                             </Reveal>
                         );
                     })}

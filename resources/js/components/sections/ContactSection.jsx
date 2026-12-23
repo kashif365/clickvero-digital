@@ -3,6 +3,7 @@ import { contactReasons } from '../../content/site';
 import { useSite } from '../../lib/site';
 import Icon from '../ui/Icon';
 import ContactForm from './ContactForm';
+import { BrandText } from '../../lib/brandLink';
 
 /** Lead form with the "Why us?" side cards; closes most pages. */
 export default function ContactSection({ defaultSubject, as: Heading = 'h2' }) {
@@ -37,7 +38,7 @@ export default function ContactSection({ defaultSubject, as: Heading = 'h2' }) {
                                     </span>
                                     <div>
                                         <h4 className="mb-1 font-semibold">{reason.title}</h4>
-                                        <p className="leading-relaxed text-muted-foreground">{reason.text}</p>
+                                        <p className="leading-relaxed text-muted-foreground"><BrandText>{reason.text}</BrandText></p>
                                     </div>
                                 </div>
                             ))}
