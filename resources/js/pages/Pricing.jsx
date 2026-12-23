@@ -7,9 +7,11 @@ import Button from '../components/ui/Button';
 import Reveal from '../components/ui/Reveal';
 import SectionHeading from '../components/ui/SectionHeading';
 import { images, pricing, pricingFaqs } from '../content/site';
-import { BrandText } from '../lib/brandLink';
+import { useSite } from '../lib/site';
+import { BrandText, firstBrandMention } from '../lib/brandLink';
 
 export default function Pricing() {
+    const site = useSite();
     const [period, setPeriod] = useState(pricing.periods[0].key);
     const activePeriod = pricing.periods.find((option) => option.key === period);
 
@@ -82,8 +84,10 @@ export default function Pricing() {
                     </div>
 
                     <ul className="mx-auto mt-10 max-w-3xl space-y-2 text-center text-sm leading-relaxed text-muted-foreground">
-                        {pricing.notes.map((note) => (
-                            <li key={note}><BrandText>{note}</BrandText></li>
+                        {pricing.notes.map((note, i, notes) => (
+                            <li key={note}>
+                                <BrandText link={i === firstBrandMention(notes, site.name)}>{note}</BrandText>
+                            </li>
                         ))}
                     </ul>
                 </div>

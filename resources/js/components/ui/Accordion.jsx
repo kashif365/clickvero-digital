@@ -1,9 +1,20 @@
 import { ChevronDown } from 'lucide-react';
 import { useId, useState } from 'react';
-import { BrandText } from '../../lib/brandLink';
+import { BrandText, firstBrandMention } from '../../lib/brandLink';
+import { useSite } from '../../lib/site';
 
-/** Single-open accordion; the open item inverts to a black panel. */
-export default function Accordion({ items, defaultOpen = 0 }) {
+/**
+ * Single-open accordion; the open item inverts to a black panel. With
+ * `linkBrand`, the first answer that names the brand links it to the home page.
+ */
+export default function Accordion({ items, defaultOpen = 0, linkBrand = false }) {
+    const { name } = useSite();
+    const linkedIndex = linkBrand
+        ? firstBrandMention(
+              items.map((item) => item.answer),
+              name,
+          )
+        : -1;
     const [open, setOpen] = useState(defaultOpen);
     const baseId = useId();
 
@@ -39,7 +50,9 @@ export default function Accordion({ items, defaultOpen = 0 }) {
                             className={`grid transition-[grid-template-rows] duration-300 ${isOpen ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}`}
                         >
                             <div className="overflow-hidden">
-                                <p className="pb-6 pt-1 leading-relaxed text-foreground/85"><BrandText>{item.answer}</BrandText></p>
+                                <p className="pb-6 pt-1 leading-relaxed text-foreground/85">
+                                    <BrandText link={index === linkedIndex}>{item.answer}</BrandText>
+                                </p>
                             </div>
                         </div>
                     </div>

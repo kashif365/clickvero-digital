@@ -33,6 +33,7 @@
                 <li><a href="{{ route('admin.redirects.index') }}" class="{{ request()->routeIs('admin.redirects.*') ? 'active' : '' }}"><i class="fa-solid fa-arrows-turn-right"></i> URL Redirects</a></li>
                 <li><a href="{{ route('admin.page-metas.index') }}" class="{{ request()->routeIs('admin.page-metas.*') ? 'active' : '' }}"><i class="fa-solid fa-tags"></i> Page SEO</a></li>
                 <li><a href="{{ route('admin.page-schemas.index') }}" class="{{ request()->routeIs('admin.page-schemas.*') ? 'active' : '' }}"><i class="fa-solid fa-diagram-project"></i> Page Schemas</a></li>
+                <li><a href="{{ route('admin.country-access.edit') }}" class="{{ request()->routeIs('admin.country-access.*') ? 'active' : '' }}"><i class="fa-solid fa-earth-americas"></i> Country Access</a></li>
                 <li><a href="{{ route('admin.seo-settings.edit') }}" class="{{ request()->routeIs('admin.seo-settings.*') ? 'active' : '' }}"><i class="fa-solid fa-sliders"></i> SEO Settings</a></li>
                 <li><a href="{{ route('admin.robots.index') }}" class="{{ request()->routeIs('admin.robots.*') ? 'active' : '' }}"><i class="fa-solid fa-robot"></i> Robots.txt</a></li>
                 <li><a href="{{ route('admin.sitemap.index') }}" class="{{ request()->routeIs('admin.sitemap.*') ? 'active' : '' }}"><i class="fa-solid fa-map"></i> Sitemap</a></li>

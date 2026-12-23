@@ -11,7 +11,7 @@ import { prepareContent, useActiveSection } from '../lib/article';
 import { useAsync } from '../lib/hooks';
 import { formatDate, useSite } from '../lib/site';
 import NotFound from './NotFound';
-import { BrandText, RichHtml } from '../lib/brandLink';
+import { BrandText, mentionsBrand, RichHtml, useBrandHtml } from '../lib/brandLink';
 
 const PROMISES = ['Free, no-obligation quote', 'Reply within one business day'];
 
@@ -52,7 +52,9 @@ function ArticleHero({ blog, loading }) {
                         <Skeleton className="mx-auto h-10 w-2/3" />
                     </div>
                 ) : (
-                    <h1 className="animate-fade-up mx-auto mt-6 max-w-4xl text-3xl font-bold leading-tight text-white md:text-4xl lg:text-5xl">{blog?.title}</h1>
+                    <h1 className="animate-fade-up mx-auto mt-6 max-w-4xl text-3xl font-bold leading-tight text-white md:text-4xl lg:text-5xl">
+                        {blog?.title}
+                    </h1>
                 )}
 
                 {blog?.category && (
@@ -73,7 +75,12 @@ function TableOfContents({ toc, active }) {
 
     return (
         <nav aria-label="On this page" className="rounded-2xl border bg-card p-5 md:p-6">
-            <button type="button" onClick={() => setOpen((value) => !value)} aria-expanded={open} className="flex w-full items-center justify-between gap-4 text-left">
+            <button
+                type="button"
+                onClick={() => setOpen((value) => !value)}
+                aria-expanded={open}
+                className="flex w-full items-center justify-between gap-4 text-left"
+            >
                 <span className="text-sm font-semibold uppercase tracking-widest text-brand">On this page</span>
                 <ChevronDown className={`size-5 text-white/60 transition-transform ${open ? 'rotate-180' : ''}`} aria-hidden="true" />
             </button>
@@ -117,7 +124,8 @@ function ShareLinks({ title }) {
         }
     };
 
-    const button = 'flex size-10 items-center justify-center rounded-full border border-white/15 text-white/80 transition-colors hover:border-brand hover:text-brand';
+    const button =
+        'flex size-10 items-center justify-center rounded-full border border-white/15 text-white/80 transition-colors hover:border-brand hover:text-brand';
 
     return (
         <div className="flex flex-wrap items-center gap-3">
@@ -137,7 +145,7 @@ function ShareLinks({ title }) {
     );
 }
 
-function AuthorBox({ name, siteName }) {
+function AuthorBox({ name, siteName, linkBrand }) {
     return (
         <div className="flex flex-col gap-5 rounded-2xl border bg-card p-6 sm:flex-row sm:items-center md:p-8">
             <span className="flex size-16 shrink-0 items-center justify-center rounded-full border-2 border-brand bg-brand/15 text-xl font-bold text-brand">
@@ -147,7 +155,8 @@ function AuthorBox({ name, siteName }) {
                 <p className="text-sm text-muted-foreground">Written by</p>
                 <p className="text-lg font-bold">{name}</p>
                 <p className="mt-2 leading-relaxed text-foreground/80">
-                    Practical guides from the <BrandText>{siteName}</BrandText> team on SEO, paid ads, social media, content and websites, written to help businesses grow online.
+                    Practical guides from the <BrandText link={linkBrand}>{siteName}</BrandText> team on SEO, paid ads, social media, content and websites,
+                    written to help businesses grow online.
                 </p>
             </div>
         </div>
@@ -189,7 +198,9 @@ function RecentCard({ blog }) {
     return (
         <article className="group flex h-full flex-col overflow-hidden rounded-2xl border bg-card transition-colors hover:border-brand/60">
             <Link to={`/blog-details/${blog.slug}`} className="block aspect-[16/9] overflow-hidden bg-gray-800" tabIndex={-1} aria-hidden="true">
-                {blog.image && <img src={blog.image} alt="" loading="lazy" className="size-full object-cover transition-transform duration-500 group-hover:scale-105" />}
+                {blog.image && (
+                    <img src={blog.image} alt="" loading="lazy" className="size-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                )}
             </Link>
             <div className="flex flex-1 flex-col p-6">
                 <h3 className="line-clamp-2 text-lg font-semibold leading-snug">
@@ -220,6 +231,8 @@ export default function BlogDetail() {
     const blog = data?.data;
     const related = data?.related ?? [];
     const content = useMemo(() => prepareContent(blog?.content), [blog?.content]);
+    const body = useBrandHtml(content.html);
+    const linkExcerpt = !body.linked && mentionsBrand(blog?.excerpt, site.name);
     const tocIds = useMemo(() => content.toc.map((item) => item.id), [content.toc]);
     const activeSection = useActiveSection(tocIds);
 
@@ -270,18 +283,22 @@ export default function BlogDetail() {
                                             </time>
                                         </div>
 
-                                        {blog.excerpt && <p className="text-lg font-semibold leading-relaxed text-white"><BrandText>{blog.excerpt}</BrandText></p>}
+                                        {blog.excerpt && (
+                                            <p className="text-lg font-semibold leading-relaxed text-white">
+                                                <BrandText link={linkExcerpt}>{blog.excerpt}</BrandText>
+                                            </p>
+                                        )}
 
                                         {content.toc.length > 1 && <TableOfContents toc={content.toc} active={activeSection} />}
 
                                         {/* Sanitized server-side (HTMLPurifier) before it is stored. */}
-                                        <RichHtml className="rich-content service-content" html={content.html} />
+                                        <RichHtml className="rich-content service-content" html={body.html} />
 
                                         <div className="border-y border-white/10 py-6">
                                             <ShareLinks title={blog.title} />
                                         </div>
 
-                                        <AuthorBox name={author} siteName={site.name} />
+                                        <AuthorBox name={author} siteName={site.name} linkBrand={!body.linked && !linkExcerpt} />
                                     </>
                                 )}
                             </article>
@@ -322,7 +339,9 @@ export default function BlogDetail() {
                     <div className="flex flex-col items-center justify-between gap-6 rounded-2xl border border-brand/30 bg-linear-to-r from-brand/15 to-transparent p-8 text-center md:flex-row md:p-10 md:text-left">
                         <div>
                             <h2 className="text-2xl font-bold md:text-3xl">Need a free marketing quote?</h2>
-                            <p className="mt-2 text-foreground/80">Get a free, no-obligation plan for your business — our team replies within one business day.</p>
+                            <p className="mt-2 text-foreground/80">
+                                Get a free, no-obligation plan for your business — our team replies within one business day.
+                            </p>
                         </div>
                         <div className="flex shrink-0 flex-col items-center gap-3 sm:flex-row">
                             {site.phone && (

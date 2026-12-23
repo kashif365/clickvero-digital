@@ -3,29 +3,28 @@
     "file": "assets/Button-CslZpNay.js",
     "name": "Button"
   },
-  "_ContactForm-DVYFD-5c.js": {
-    "file": "assets/ContactForm-DVYFD-5c.js",
+  "_ContactForm-Bip2z_3f.js": {
+    "file": "assets/ContactForm-Bip2z_3f.js",
     "name": "ContactForm",
     "imports": [
       "_Button-CslZpNay.js",
-      "_site-DszIGYef.js"
+      "_site-COIYpyTI.js"
     ]
   },
-  "_ProjectsGrid-C_b-NAlm.js": {
-    "file": "assets/ProjectsGrid-C_b-NAlm.js",
+  "_ProjectsGrid-CBDBPdYc.js": {
+    "file": "assets/ProjectsGrid-CBDBPdYc.js",
     "name": "ProjectsGrid",
     "imports": [
       "_Button-CslZpNay.js",
-      "_site-DszIGYef.js",
+      "_site-COIYpyTI.js",
       "_Reveal-BULG-GLW.js"
     ]
   },
-  "_Reasons-BKE2607V.js": {
-    "file": "assets/Reasons-BKE2607V.js",
+  "_Reasons-Bry4-Ut_.js": {
+    "file": "assets/Reasons-Bry4-Ut_.js",
     "name": "Reasons",
     "imports": [
       "_Button-CslZpNay.js",
-      "_site-DszIGYef.js",
       "_Reveal-BULG-GLW.js",
       "resources/js/main.jsx"
     ]
@@ -44,8 +43,16 @@
       "_Button-CslZpNay.js"
     ]
   },
-  "_site-DszIGYef.js": {
-    "file": "assets/site-DszIGYef.js",
+  "_brandLink-DP5yE9vJ.js": {
+    "file": "assets/brandLink-DP5yE9vJ.js",
+    "name": "brandLink",
+    "imports": [
+      "_Button-CslZpNay.js",
+      "_site-COIYpyTI.js"
+    ]
+  },
+  "_site-COIYpyTI.js": {
+    "file": "assets/site-COIYpyTI.js",
     "name": "site",
     "imports": [
       "_Button-CslZpNay.js"
@@ -61,15 +68,16 @@
     "isEntry": true
   },
   "resources/js/main.jsx": {
-    "file": "assets/main-DqvbQNod.js",
+    "file": "assets/main-BnK4aiKn.js",
     "name": "main",
     "src": "resources/js/main.jsx",
     "isEntry": true,
     "imports": [
       "_Button-CslZpNay.js",
-      "_ContactForm-DVYFD-5c.js",
-      "_site-DszIGYef.js",
-      "_Reveal-BULG-GLW.js"
+      "_ContactForm-Bip2z_3f.js",
+      "_site-COIYpyTI.js",
+      "_Reveal-BULG-GLW.js",
+      "_brandLink-DP5yE9vJ.js"
     ],
     "dynamicImports": [
       "resources/js/pages/About.jsx",
@@ -88,76 +96,80 @@
     ]
   },
   "resources/js/pages/About.jsx": {
-    "file": "assets/About-CcYnMKwG.js",
+    "file": "assets/About-BkAwt-4n.js",
     "name": "About",
     "src": "resources/js/pages/About.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_Button-CslZpNay.js",
-      "_site-DszIGYef.js",
+      "_site-COIYpyTI.js",
       "_Reveal-BULG-GLW.js",
+      "_brandLink-DP5yE9vJ.js",
       "resources/js/main.jsx",
-      "_Reasons-BKE2607V.js"
+      "_Reasons-Bry4-Ut_.js"
     ]
   },
   "resources/js/pages/Blog.jsx": {
-    "file": "assets/Blog-DFAXWswf.js",
+    "file": "assets/Blog-BvrpJaE0.js",
     "name": "Blog",
     "src": "resources/js/pages/Blog.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_Button-CslZpNay.js",
-      "_ContactForm-DVYFD-5c.js",
-      "_site-DszIGYef.js",
+      "_ContactForm-Bip2z_3f.js",
+      "_site-COIYpyTI.js",
       "resources/js/main.jsx"
     ]
   },
   "resources/js/pages/BlogDetail.jsx": {
-    "file": "assets/BlogDetail-gGwVIunc.js",
+    "file": "assets/BlogDetail-dPqNVV4Z.js",
     "name": "BlogDetail",
     "src": "resources/js/pages/BlogDetail.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_Button-CslZpNay.js",
-      "_ContactForm-DVYFD-5c.js",
-      "_site-DszIGYef.js",
+      "_ContactForm-Bip2z_3f.js",
+      "_site-COIYpyTI.js",
+      "_brandLink-DP5yE9vJ.js",
       "resources/js/main.jsx",
       "_article-CDO-_F1x.js",
       "resources/js/pages/NotFound.jsx"
     ]
   },
   "resources/js/pages/Contact.jsx": {
-    "file": "assets/Contact-BjgKJuN0.js",
+    "file": "assets/Contact-D9LOJHHB.js",
     "name": "Contact",
     "src": "resources/js/pages/Contact.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_Button-CslZpNay.js",
-      "_site-DszIGYef.js",
+      "_site-COIYpyTI.js",
       "resources/js/main.jsx"
     ]
   },
   "resources/js/pages/Faq.jsx": {
-    "file": "assets/Faq-DaLjEMeK.js",
+    "file": "assets/Faq-JY7Z-qgb.js",
     "name": "Faq",
     "src": "resources/js/pages/Faq.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_Button-CslZpNay.js",
-      "_site-DszIGYef.js",
+      "_site-COIYpyTI.js",
       "_Reveal-BULG-GLW.js",
+      "_brandLink-DP5yE9vJ.js",
       "resources/js/main.jsx"
     ]
   },
   "resources/js/pages/Legal.jsx": {
-    "file": "assets/Legal-if7GVt8E.js",
+    "file": "assets/Legal-DH8XaLvI.js",
     "name": "Legal",
     "src": "resources/js/pages/Legal.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_Button-CslZpNay.js",
-      "_site-DszIGYef.js",
+      "_site-COIYpyTI.js",
       "_Reveal-BULG-GLW.js",
+      "_brandLink-DP5yE9vJ.js",
       "resources/js/main.jsx"
     ]
   },
@@ -171,79 +183,83 @@
     ]
   },
   "resources/js/pages/Portfolio.jsx": {
-    "file": "assets/Portfolio-rorgJ7l9.js",
+    "file": "assets/Portfolio-CikI9wrM.js",
     "name": "Portfolio",
     "src": "resources/js/pages/Portfolio.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_Button-CslZpNay.js",
-      "_site-DszIGYef.js",
+      "_site-COIYpyTI.js",
       "resources/js/main.jsx",
-      "_ProjectsGrid-C_b-NAlm.js"
+      "_ProjectsGrid-CBDBPdYc.js"
     ]
   },
   "resources/js/pages/Pricing.jsx": {
-    "file": "assets/Pricing-B8BDBF1u.js",
+    "file": "assets/Pricing-DpmRHAOc.js",
     "name": "Pricing",
     "src": "resources/js/pages/Pricing.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_Button-CslZpNay.js",
-      "_site-DszIGYef.js",
+      "_site-COIYpyTI.js",
       "_Reveal-BULG-GLW.js",
+      "_brandLink-DP5yE9vJ.js",
       "resources/js/main.jsx"
     ]
   },
   "resources/js/pages/ProjectDetail.jsx": {
-    "file": "assets/ProjectDetail-DmXXikHT.js",
+    "file": "assets/ProjectDetail-C1uOPVKI.js",
     "name": "ProjectDetail",
     "src": "resources/js/pages/ProjectDetail.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_Button-CslZpNay.js",
-      "_site-DszIGYef.js",
+      "_site-COIYpyTI.js",
+      "_brandLink-DP5yE9vJ.js",
       "resources/js/main.jsx",
-      "_ProjectsGrid-C_b-NAlm.js"
+      "_ProjectsGrid-CBDBPdYc.js"
     ]
   },
   "resources/js/pages/ServiceDetail.jsx": {
-    "file": "assets/ServiceDetail-BlxiaIgw.js",
+    "file": "assets/ServiceDetail-o4CRDVfU.js",
     "name": "ServiceDetail",
     "src": "resources/js/pages/ServiceDetail.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_Button-CslZpNay.js",
-      "_ContactForm-DVYFD-5c.js",
-      "_site-DszIGYef.js",
+      "_ContactForm-Bip2z_3f.js",
+      "_site-COIYpyTI.js",
+      "_brandLink-DP5yE9vJ.js",
       "resources/js/main.jsx",
       "_article-CDO-_F1x.js",
       "resources/js/pages/NotFound.jsx"
     ]
   },
   "resources/js/pages/Services.jsx": {
-    "file": "assets/Services-CnYt9v7A.js",
+    "file": "assets/Services-Bxwj9QVb.js",
     "name": "Services",
     "src": "resources/js/pages/Services.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_Button-CslZpNay.js",
-      "_ContactForm-DVYFD-5c.js",
-      "_site-DszIGYef.js",
+      "_ContactForm-Bip2z_3f.js",
+      "_site-COIYpyTI.js",
       "resources/js/main.jsx"
     ]
   },
   "resources/js/pages/Team.jsx": {
-    "file": "assets/Team-DsW9BM5M.js",
+    "file": "assets/Team-jlNcfYkp.js",
     "name": "Team",
     "src": "resources/js/pages/Team.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_Button-CslZpNay.js",
-      "_ContactForm-DVYFD-5c.js",
-      "_site-DszIGYef.js",
+      "_ContactForm-Bip2z_3f.js",
+      "_site-COIYpyTI.js",
       "_Reveal-BULG-GLW.js",
+      "_brandLink-DP5yE9vJ.js",
       "resources/js/main.jsx",
-      "_Reasons-BKE2607V.js"
+      "_Reasons-Bry4-Ut_.js"
     ]
   }
 }

@@ -4,7 +4,6 @@ import { useSite } from '../../lib/site';
 import Icon from '../ui/Icon';
 import Reveal from '../ui/Reveal';
 import SectionHeading from '../ui/SectionHeading';
-import { BrandText } from '../../lib/brandLink';
 
 /** Five reason cards plus a highlighted "what makes us different" checklist, laid out as a six-cell grid. */
 export default function WhyChoose() {
@@ -28,7 +27,7 @@ export default function WhyChoose() {
                                 <Icon name={reason.icon} className="size-6" />
                             </div>
                             <h3 className="relative mt-6 text-xl font-bold text-white">{reason.title}</h3>
-                            <p className="relative mt-3 leading-relaxed text-white/75"><BrandText>{reason.text}</BrandText></p>
+                            <p className="relative mt-3 leading-relaxed text-white/75">{reason.text}</p>
                         </Reveal>
                     ))}
 

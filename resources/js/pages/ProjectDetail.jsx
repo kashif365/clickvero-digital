@@ -4,7 +4,8 @@ import ContactSection from '../components/sections/ContactSection';
 import PageHero from '../components/sections/PageHero';
 import ProjectsGrid from '../components/sections/ProjectsGrid';
 import { projects } from '../content/site';
-import { BrandText } from '../lib/brandLink';
+import { useSite } from '../lib/site';
+import { BrandText, firstBrandMention, mentionsBrand } from '../lib/brandLink';
 
 function List({ title, items }) {
     return (
@@ -24,6 +25,7 @@ function List({ title, items }) {
 
 /** Playbook detail, selected with ?case=<slug>; falls back to the first playbook. */
 export default function ProjectDetail() {
+    const site = useSite();
     const [params] = useSearchParams();
     const project = projects.find((item) => item.slug === params.get('case')) ?? projects[0];
     const others = projects.filter((item) => item.slug !== project.slug).slice(0, 3);
@@ -44,7 +46,9 @@ export default function ProjectDetail() {
                         <h2 className="text-2xl font-bold leading-tight md:text-3xl">
                             The <span className="text-brand">situation</span>
                         </h2>
-                        <p className="mt-4 text-lg leading-relaxed text-foreground/85"><BrandText>{project.situation}</BrandText></p>
+                        <p className="mt-4 text-lg leading-relaxed text-foreground/85">
+                            <BrandText link>{project.situation}</BrandText>
+                        </p>
 
                         <h2 className="mt-12 text-2xl font-bold leading-tight md:text-3xl">
                             Our <span className="text-brand">approach</span>
@@ -55,7 +59,13 @@ export default function ProjectDetail() {
                                     <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-brand/40 bg-brand/10 font-bold text-brand">
                                         {index + 1}
                                     </span>
-                                    <span className="pt-1.5 leading-relaxed"><BrandText>{step}</BrandText></span>
+                                    <span className="pt-1.5 leading-relaxed">
+                                        <BrandText
+                                            link={!mentionsBrand(project.situation, site.name) && index === firstBrandMention(project.approach, site.name)}
+                                        >
+                                            {step}
+                                        </BrandText>
+                                    </span>
                                 </li>
                             ))}
                         </ol>

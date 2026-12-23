@@ -4,7 +4,6 @@ import { legalLinks } from '../../content/legal';
 import { useSite } from '../../lib/site';
 import Logo from '../ui/Logo';
 import SocialIcon, { socialEntries } from '../ui/SocialIcon';
-import { BrandText } from '../../lib/brandLink';
 
 const USEFUL_LINKS = [
     { to: '/', label: 'Home' },
@@ -67,7 +66,7 @@ export default function Footer() {
                 <div>
                     <Logo />
                     <p className="mt-5 max-w-sm leading-relaxed text-white/70">
-                        <BrandText>{site.name}</BrandText> is a creative digital marketing agency helping startups, small businesses, and brands grow online with
+                        {site.name} is a creative digital marketing agency helping startups, small businesses, and brands grow online with
                         SEO, PPC, social media, content, design, and web development.
                     </p>
                     <ul className="mt-6 space-y-3 text-[15px]">

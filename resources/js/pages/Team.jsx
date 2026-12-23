@@ -8,7 +8,8 @@ import { Skeleton } from '../components/ui/States';
 import { aboutValues, disciplines, images } from '../content/site';
 import { api } from '../lib/api';
 import { useAsync } from '../lib/hooks';
-import { BrandText } from '../lib/brandLink';
+import { useSite } from '../lib/site';
+import { BrandText, firstBrandMention } from '../lib/brandLink';
 
 function initials(name) {
     return name
@@ -70,6 +71,11 @@ function Members() {
 }
 
 export default function Team() {
+    const site = useSite();
+    const linkedDiscipline = firstBrandMention(
+        disciplines.map((item) => item.text),
+        site.name,
+    );
     return (
         <>
             <PageHero
@@ -90,12 +96,18 @@ export default function Team() {
                     />
                     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
                         {disciplines.map((discipline, index) => (
-                            <Reveal key={discipline.title} delay={index * 80} className="rounded-2xl border bg-card p-6 transition-colors hover:border-brand/60">
+                            <Reveal
+                                key={discipline.title}
+                                delay={index * 80}
+                                className="rounded-2xl border bg-card p-6 transition-colors hover:border-brand/60"
+                            >
                                 <span className="mb-5 flex size-12 items-center justify-center rounded-xl border border-brand/30 bg-brand/10 text-brand">
                                     <Icon name={discipline.icon} className="size-5" />
                                 </span>
                                 <h3 className="text-lg font-bold">{discipline.title}</h3>
-                                <p className="mt-2 leading-relaxed text-muted-foreground"><BrandText>{discipline.text}</BrandText></p>
+                                <p className="mt-2 leading-relaxed text-muted-foreground">
+                                    <BrandText link={index === linkedDiscipline}>{discipline.text}</BrandText>
+                                </p>
                             </Reveal>
                         ))}
                     </div>

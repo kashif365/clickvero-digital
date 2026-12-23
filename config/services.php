@@ -34,6 +34,15 @@ return [
         'region' => env('AWS_DEFAULT_REGION', 'us-east-1'),
     ],
 
+    // IP-to-country lookups for Admin → Country Access. The free DB-IP
+    // "IP to Country Lite" database (CC BY 4.0) refreshes from Admin → Country Access.
+    'geoip' => [
+        'database' => env('GEOIP_DATABASE', database_path('geoip/dbip-country-lite.mmdb')),
+        // Only enable when every request really comes through Cloudflare; the
+        // CF-IPCountry header can be forged by anyone otherwise.
+        'trust_cloudflare' => (bool) env('GEOIP_TRUST_CLOUDFLARE', false),
+    ],
+
     'slack' => [
         'notifications' => [
             'bot_user_oauth_token' => env('SLACK_BOT_USER_OAUTH_TOKEN'),

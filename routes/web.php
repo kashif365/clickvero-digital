@@ -9,6 +9,7 @@ use App\Http\Controllers\Admin\PageSchemaController;
 use App\Http\Controllers\Admin\QuoteController as AdminQuoteController;
 use App\Http\Controllers\Admin\RedirectController;
 use App\Http\Controllers\Admin\RobotRuleController;
+use App\Http\Controllers\Admin\CountryAccessController;
 use App\Http\Controllers\Admin\SeoSettingController;
 use App\Http\Controllers\Admin\ServiceController as AdminServiceController;
 use App\Http\Controllers\Admin\SitemapController;
@@ -100,6 +101,10 @@ Route::prefix('admin')->name('admin.')->group(function () {
         Route::resource('page-schemas', PageSchemaController::class)->except('show');
         Route::patch('page-schemas/{page_schema}/toggle', [PageSchemaController::class, 'toggle'])->name('page-schemas.toggle');
         Route::post('page-schemas/{page_schema}/duplicate', [PageSchemaController::class, 'duplicate'])->name('page-schemas.duplicate');
+
+        Route::get('country-access', [CountryAccessController::class, 'edit'])->name('country-access.edit');
+        Route::put('country-access', [CountryAccessController::class, 'update'])->name('country-access.update');
+        Route::post('country-access/database', [CountryAccessController::class, 'updateDatabase'])->name('country-access.database');
 
         Route::get('seo-settings', [SeoSettingController::class, 'edit'])->name('seo-settings.edit');
         Route::put('seo-settings', [SeoSettingController::class, 'update'])->name('seo-settings.update');

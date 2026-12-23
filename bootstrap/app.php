@@ -17,6 +17,8 @@ return Application::configure(basePath: dirname(__DIR__))
             'admin.auth' => \App\Http\Middleware\AdminAuthenticate::class,
         ]);
 
+        // Country blocking runs first, so blocked visitors don't get redirects either.
+        $middleware->append(\App\Http\Middleware\BlockCountries::class);
         $middleware->append(\App\Http\Middleware\HandleRedirects::class);
     })
     ->withExceptions(function (Exceptions $exceptions): void {

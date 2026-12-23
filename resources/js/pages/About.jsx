@@ -58,10 +58,9 @@ export default function About() {
                             Every business deserves the chance to <span className="text-brand">grow online</span>
                         </h2>
                         <p className="mt-5 leading-relaxed text-muted-foreground">
-                            At <BrandText>{site.name}</BrandText>, we believe every business should have the chance to expand in the digital world. Our team
-                            specializes in innovative, measurable, and budget-friendly digital marketing solutions that meet your business
-                            needs. From startups and small businesses to established brands, we help you get noticed in the fast-paced
-                            online world.
+                            At <BrandText link>{site.name}</BrandText>, we believe every business should have the chance to expand in the digital world. Our
+                            team specializes in innovative, measurable, and budget-friendly digital marketing solutions that meet your business needs. From
+                            startups and small businesses to established brands, we help you get noticed in the fast-paced online world.
                         </p>
 
                         <h3 className="mt-8 text-lg font-semibold">Our Services</h3>
@@ -115,8 +114,8 @@ export default function About() {
                             Our <span className="text-brand">Mission</span>
                         </h2>
                         <p className="mt-4 leading-relaxed text-foreground/85">
-                            Our aim is to equip companies with the right digital marketing strategies to build brand awareness, attract
-                            potential customers, generate quality leads, and drive sustainable growth.
+                            Our aim is to equip companies with the right digital marketing strategies to build brand awareness, attract potential customers,
+                            generate quality leads, and drive sustainable growth.
                         </p>
                     </Reveal>
                     <Reveal delay={80} className="rounded-[30px] border bg-card p-8 md:p-10">
@@ -127,8 +126,8 @@ export default function About() {
                             Why <span className="text-brand">Choose Us</span>
                         </h2>
                         <p className="mt-4 leading-relaxed text-foreground/85">
-                            We prioritize creativity, transparency, customer satisfaction, and measurable results. Every business is
-                            different, so we provide a tailored marketing approach that aligns with your objectives and budget.
+                            We prioritize creativity, transparency, customer satisfaction, and measurable results. Every business is different, so we provide a
+                            tailored marketing approach that aligns with your objectives and budget.
                         </p>
                     </Reveal>
                 </div>
@@ -142,9 +141,7 @@ export default function About() {
                 eyebrow={`${site.name} — Your Vision, Our Digital Strategy!`}
                 title="Let's Grow"
                 accent="Together!"
-                paragraphs={[
-                    `We're here to help you succeed. Turn your digital presence into a business opportunity with ${site.name}.`,
-                ]}
+                paragraphs={[`We're here to help you succeed. Turn your digital presence into a business opportunity with ${site.name}.`]}
                 cta={{ to: '/contact', label: 'Start Your Project' }}
             />
 

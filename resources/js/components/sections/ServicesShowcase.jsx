@@ -5,7 +5,6 @@ import { home, serviceCatalog } from '../../content/site';
 import { useSite } from '../../lib/site';
 import Icon from '../ui/Icon';
 import SectionHeading from '../ui/SectionHeading';
-import { BrandText } from '../../lib/brandLink';
 
 /** Copy, checklist, and link for one service; shared by the desktop panel and the mobile accordion. */
 function ServiceBody({ service, to }) {
@@ -14,7 +13,7 @@ function ServiceBody({ service, to }) {
             <div className="space-y-4">
                 {service.paragraphs.map((paragraph) => (
                     <p key={paragraph} className="leading-relaxed text-white/85">
-                        <BrandText>{paragraph}</BrandText>
+                        {paragraph}
                     </p>
                 ))}
             </div>

@@ -1,61 +1,61 @@
-import { createContext, Fragment, useContext, useMemo } from 'react';
+import { useMemo } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useSite } from './site';
 
 /*
- | Internal linking: every mention of the brand name in body copy links to the
- | home page. Headings, buttons, existing links and the home page hero are
- | left as plain text.
+ | Internal linking: each page (except the home page) links ONE mention of the
+ | brand name in its body content to the home page. Nothing is linked unless a
+ | page opts in with `link`, so heroes, headers, footers and shared sections
+ | stay plain text. Headings, buttons and existing links are never linked.
  */
-
-const BrandLinkContext = createContext(true);
-
-/** Turns brand links off for everything inside (e.g. the home page hero). */
-export function NoBrandLinks({ children }) {
-    return <BrandLinkContext.Provider value={false}>{children}</BrandLinkContext.Provider>;
-}
 
 const escapeRegExp = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
-function useBrandPattern() {
+/** True when a plain string mentions the brand name. */
+export const mentionsBrand = (text, name) => Boolean(name && typeof text === 'string' && text.includes(name));
+
+/** Index of the first string in `texts` that mentions the brand, or -1. */
+export const firstBrandMention = (texts, name) => texts.findIndex((text) => mentionsBrand(text, name));
+
+/** Plain text; with `link`, the first brand mention becomes a link to "/". */
+export function BrandText({ children, link = false }) {
     const { name } = useSite();
-    return useMemo(() => (name ? { name, split: new RegExp(`(${escapeRegExp(name)})`) } : null), [name]);
-}
 
-/** Plain text with each brand mention rendered as a link to "/". Non-string children pass through. */
-export function BrandText({ children }) {
-    const enabled = useContext(BrandLinkContext);
-    const pattern = useBrandPattern();
-
-    if (!enabled || !pattern || typeof children !== 'string' || !children.includes(pattern.name)) {
+    if (!link || !mentionsBrand(children, name)) {
         return children ?? null;
     }
 
-    return children.split(pattern.split).map((part, index) =>
-        index % 2 === 1 ? (
-            <Link key={index} to="/" className="brand-link">
-                {part}
+    const [before, ...rest] = children.split(new RegExp(escapeRegExp(name)));
+
+    return (
+        <>
+            {before}
+            <Link to="/" className="brand-link">
+                {name}
             </Link>
-        ) : (
-            <Fragment key={index}>{part}</Fragment>
-        ),
+            {rest.join(name)}
+        </>
     );
 }
 
 const SKIP_TAGS = new Set(['A', 'BUTTON', 'H1', 'H2', 'H3', 'H4', 'H5', 'H6', 'SCRIPT', 'STYLE', 'CODE', 'PRE']);
 
-/** Adds brand links to an HTML string, skipping text inside links, headings and buttons. */
+/**
+ * Links the first brand mention in an HTML string that sits outside links,
+ * headings and buttons. Returns the new HTML and whether a link was added.
+ */
 export function linkBrandInHtml(html, name) {
     if (!html || !name || !html.includes(name) || typeof DOMParser === 'undefined') {
-        return html;
+        return { html, linked: false };
     }
 
     const doc = new DOMParser().parseFromString(`<body>${html}</body>`, 'text/html');
     const walker = doc.createTreeWalker(doc.body, NodeFilter.SHOW_TEXT);
-    const targets = [];
 
     for (let node = walker.nextNode(); node; node = walker.nextNode()) {
-        if (!node.nodeValue.includes(name)) continue;
+        const at = node.nodeValue.indexOf(name);
+        if (at === -1) continue;
+
         let skip = false;
         for (let parent = node.parentElement; parent && parent !== doc.body; parent = parent.parentElement) {
             if (SKIP_TAGS.has(parent.tagName)) {
@@ -63,36 +63,39 @@ export function linkBrandInHtml(html, name) {
                 break;
             }
         }
-        if (!skip) targets.push(node);
-    }
+        if (skip) continue;
 
-    for (const node of targets) {
+        const link = doc.createElement('a');
+        link.href = '/';
+        link.className = 'brand-link';
+        link.textContent = name;
+
         const fragment = doc.createDocumentFragment();
-        node.nodeValue.split(name).forEach((part, index) => {
-            if (index > 0) {
-                const link = doc.createElement('a');
-                link.href = '/';
-                link.className = 'brand-link';
-                link.textContent = name;
-                fragment.appendChild(link);
-            }
-            if (part) fragment.appendChild(doc.createTextNode(part));
-        });
+        if (at > 0) fragment.appendChild(doc.createTextNode(node.nodeValue.slice(0, at)));
+        fragment.appendChild(link);
+        const after = node.nodeValue.slice(at + name.length);
+        if (after) fragment.appendChild(doc.createTextNode(after));
         node.replaceWith(fragment);
+
+        return { html: doc.body.innerHTML, linked: true };
     }
 
-    return doc.body.innerHTML;
+    return { html, linked: false };
+}
+
+/** Memoised `linkBrandInHtml` for the current site name. */
+export function useBrandHtml(html, link = true) {
+    const { name } = useSite();
+    return useMemo(() => (link ? linkBrandInHtml(html, name) : { html, linked: false }), [html, name, link]);
 }
 
 /**
- * Renders sanitized HTML with brand links added; clicking one navigates
- * inside the single-page app instead of reloading the page.
+ * Renders sanitized HTML. Pass the result of `useBrandHtml` as `html` to
+ * include its brand link; clicking it navigates inside the app instead of
+ * reloading the page.
  */
 export function RichHtml({ html, className = 'rich-content' }) {
-    const { name } = useSite();
-    const enabled = useContext(BrandLinkContext);
     const navigate = useNavigate();
-    const output = useMemo(() => (enabled ? linkBrandInHtml(html, name) : html), [html, name, enabled]);
 
     const onClick = (event) => {
         const anchor = event.target.closest?.('a.brand-link');
@@ -102,5 +105,5 @@ export function RichHtml({ html, className = 'rich-content' }) {
     };
 
     // eslint-disable-next-line jsx-a11y/click-events-have-key-events, jsx-a11y/no-static-element-interactions
-    return <div className={className} onClick={onClick} dangerouslySetInnerHTML={{ __html: output }} />;
+    return <div className={className} onClick={onClick} dangerouslySetInnerHTML={{ __html: html }} />;
 }

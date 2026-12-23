@@ -17,7 +17,7 @@ import { prepareContent, useActiveSection } from '../lib/article';
 import { useAsync } from '../lib/hooks';
 import { serviceIcon, useSite } from '../lib/site';
 import NotFound from './NotFound';
-import { BrandText, RichHtml } from '../lib/brandLink';
+import { BrandText, RichHtml, useBrandHtml } from '../lib/brandLink';
 
 const PROMISES = ['Free, no-obligation quote', 'Reply within one business day', 'No commitment'];
 
@@ -62,6 +62,7 @@ export default function ServiceDetail() {
     const { data, error, loading } = useAsync((signal) => api.service(slug, signal), [slug, attempt]);
     const service = data?.data;
     const content = useMemo(() => prepareContent(service?.description), [service?.description]);
+    const body = useBrandHtml(content.html);
     const tocIds = useMemo(() => content.toc.map((item) => item.id), [content.toc]);
     const activeSection = useActiveSection(tocIds);
 
@@ -112,9 +113,11 @@ export default function ServiceDetail() {
                             </div>
                         ) : service.description ? (
                             // Sanitized server-side (HTMLPurifier) before it is stored.
-                            <RichHtml className="rich-content service-content" html={content.html} />
+                            <RichHtml className="rich-content service-content" html={body.html} />
                         ) : (
-                            <p className="leading-relaxed text-muted-foreground"><BrandText>{service.short_description}</BrandText></p>
+                            <p className="leading-relaxed text-muted-foreground">
+                                <BrandText link>{service.short_description}</BrandText>
+                            </p>
                         )}
                     </div>
 

@@ -13,7 +13,7 @@ class SiteSetting extends Model
         'site_name', 'title_suffix', 'default_title', 'default_description', 'default_keywords',
         'default_og_image', 'canonical_base_url', 'default_robots_index', 'default_robots_follow',
         'organization_name', 'organization_logo', 'contact_email', 'contact_phone',
-        'contact_address', 'social_links',
+        'contact_address', 'social_links', 'blocked_countries',
     ];
 
     protected $casts = [
@@ -21,6 +21,7 @@ class SiteSetting extends Model
         'default_robots_index' => 'boolean',
         'default_robots_follow' => 'boolean',
         'social_links' => 'array',
+        'blocked_countries' => 'array',
     ];
 
     protected static function booted(): void

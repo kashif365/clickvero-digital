@@ -5,15 +5,33 @@ import Reveal from '../components/ui/Reveal';
 import { legalLinks, legalPages } from '../content/legal';
 import { images } from '../content/site';
 import { useSite } from '../lib/site';
-import { BrandText } from '../lib/brandLink';
+import { BrandText, firstBrandMention } from '../lib/brandLink';
 
-const anchor = (heading) => heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+const anchor = (heading) =>
+    heading
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/(^-|-$)/g, '');
 
 /** Privacy Policy, Terms & Conditions, and Refund Policy; `policy` is a key of legalPages. */
 export default function Legal({ policy }) {
     const site = useSite();
     const page = legalPages[policy];
     const sections = [...page.sections, { heading: 'Contact Us', contact: true }];
+    // One internal link per page: the first body paragraph that names the brand.
+    const paragraphs = [
+        ...page.intro.map((text, i) => [`intro-${i}`, text]),
+        ...page.sections.flatMap((section, s) => (section.paragraphs ?? []).map((text, i) => [`section-${s}-${i}`, text])),
+        ['contact', page.contact],
+        ...page.closing.map((text, i) => [`closing-${i}`, text]),
+    ];
+    const linkedKey =
+        paragraphs[
+            firstBrandMention(
+                paragraphs.map(([, text]) => text),
+                site.name,
+            )
+        ]?.[0];
 
     return (
         <>
@@ -70,18 +88,14 @@ export default function Legal({ policy }) {
                     </aside>
 
                     <div className="min-w-0 space-y-6">
-                        {page.intro.map((paragraph) => (
+                        {page.intro.map((paragraph, i) => (
                             <p key={paragraph} className="text-lg leading-relaxed text-foreground/90">
-                                <BrandText>{paragraph}</BrandText>
+                                <BrandText link={linkedKey === `intro-${i}`}>{paragraph}</BrandText>
                             </p>
                         ))}
 
                         {sections.map((section, index) => (
-                            <Reveal
-                                key={section.heading}
-                                id={anchor(section.heading)}
-                                className="scroll-mt-28 rounded-2xl border bg-card/50 p-6 md:p-8"
-                            >
+                            <Reveal key={section.heading} id={anchor(section.heading)} className="scroll-mt-28 rounded-2xl border bg-card/50 p-6 md:p-8">
                                 <h2 className="mb-4 flex items-baseline gap-3 text-xl font-bold md:text-2xl">
                                     <span className="text-base font-bold text-brand">{String(index + 1).padStart(2, '0')}</span>
                                     {section.heading}
@@ -89,7 +103,9 @@ export default function Legal({ policy }) {
 
                                 {section.contact ? (
                                     <>
-                                        <p className="leading-relaxed text-foreground/85"><BrandText>{page.contact}</BrandText></p>
+                                        <p className="leading-relaxed text-foreground/85">
+                                            <BrandText link={linkedKey === 'contact'}>{page.contact}</BrandText>
+                                        </p>
                                         <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center">
                                             {site.email && (
                                                 <a
@@ -113,9 +129,9 @@ export default function Legal({ policy }) {
                                     </>
                                 ) : (
                                     <>
-                                        {section.paragraphs?.map((paragraph) => (
+                                        {section.paragraphs?.map((paragraph, i) => (
                                             <p key={paragraph} className="mb-3 leading-relaxed text-foreground/85 last:mb-0">
-                                                <BrandText>{paragraph}</BrandText>
+                                                <BrandText link={linkedKey === `section-${index}-${i}`}>{paragraph}</BrandText>
                                             </p>
                                         ))}
                                         {section.items && (
@@ -143,9 +159,9 @@ export default function Legal({ policy }) {
                             </Reveal>
                         ))}
 
-                        {page.closing.map((paragraph) => (
+                        {page.closing.map((paragraph, i) => (
                             <p key={paragraph} className="leading-relaxed text-muted-foreground">
-                                <BrandText>{paragraph}</BrandText>
+                                <BrandText link={linkedKey === `closing-${i}`}>{paragraph}</BrandText>
                             </p>
                         ))}
                     </div>

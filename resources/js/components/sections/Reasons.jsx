@@ -1,7 +1,6 @@
 import Icon from '../ui/Icon';
 import Reveal from '../ui/Reveal';
 import SectionHeading from '../ui/SectionHeading';
-import { BrandText } from '../../lib/brandLink';
 
 /** Four tall feature cards. `items` come from content/site.js. */
 export default function Reasons({ title, accent, text, items }) {
@@ -22,7 +21,7 @@ export default function Reasons({ title, accent, text, items }) {
                                 <Icon name={item.icon} className="size-6" />
                             </div>
                             <h3 className="mt-6 text-xl font-bold text-white">{item.title}</h3>
-                            <p className="mt-3 leading-relaxed text-white/75"><BrandText>{item.text}</BrandText></p>
+                            <p className="mt-3 leading-relaxed text-white/75">{item.text}</p>
                         </Reveal>
                     ))}
                 </div>

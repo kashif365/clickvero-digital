@@ -2,6 +2,7 @@
 
 namespace App\Providers;
 
+use App\Services\GeoIp;
 use App\Services\SeoResolver;
 use App\Services\SitePayload;
 use Illuminate\Support\ServiceProvider;
@@ -14,7 +15,8 @@ class AppServiceProvider extends ServiceProvider
      */
     public function register(): void
     {
-        //
+        // One open GeoIP database per process.
+        $this->app->singleton(GeoIp::class);
     }
 
     /**

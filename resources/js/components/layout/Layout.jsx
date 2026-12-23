@@ -6,7 +6,6 @@ import { useAsync, useScrolled } from '../../lib/hooks';
 import ChatWidget from './ChatWidget';
 import Footer from './Footer';
 import Header from './Header';
-import { RichHtml } from '../../lib/brandLink';
 
 function setMeta(selector, attribute, value) {
     const element = document.head.querySelector(selector);
@@ -46,7 +45,7 @@ function AdditionalContent({ block }) {
                 {block.title && <h2 className="mb-8 text-center text-2xl font-bold md:text-3xl lg:text-4xl">{block.title}</h2>}
                 <div className="max-h-[640px] overflow-y-auto rounded-2xl border bg-card/50 p-6 md:p-10">
                     {/* Sanitized server-side (HTMLPurifier) before it is stored. */}
-                    <RichHtml html={block.content} />
+                    <div className="rich-content" dangerouslySetInnerHTML={{ __html: block.content }} />
                 </div>
             </div>
         </section>
