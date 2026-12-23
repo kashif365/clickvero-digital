@@ -81,6 +81,7 @@
 
     <script>
         const sidebar = document.getElementById('adminSidebar');
+        sidebar.querySelector('.admin-nav a.active')?.scrollIntoView({ block: 'nearest' });
         const overlay = document.getElementById('adminOverlay');
         const toggle = document.getElementById('adminSidebarToggle');
 
