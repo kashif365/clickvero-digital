@@ -43,8 +43,10 @@
         .ca-table .ca-sub { display: none; color: #64748b; font-size: 12.5px; }
         .ca-table tr.is-changed td:first-child { box-shadow: inset 3px 0 0 var(--admin-accent); }
         .ca-you { display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 999px; background: #e0e7ff; color: #3730a3; font-size: 11.5px; font-weight: 700; }
-        .ca-switch { display: inline-flex; align-items: center; gap: 10px; cursor: pointer; user-select: none; margin: 0; }
-        .ca-switch input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+        /* position: relative keeps the hidden checkbox inside the scrolling table; without it the
+           250 checkboxes escape the box and stretch the page far below the content. */
+        .ca-switch { position: relative; display: inline-flex; align-items: center; gap: 10px; cursor: pointer; user-select: none; margin: 0; }
+        .ca-switch input { position: absolute; top: 0; left: 0; opacity: 0; width: 1px; height: 1px; margin: 0; }
         .ca-track { position: relative; width: 36px; height: 20px; border-radius: 999px; background: #dc2626; transition: background .15s; flex-shrink: 0; }
         .ca-track::after { content: ""; position: absolute; top: 3px; left: 3px; width: 14px; height: 14px; border-radius: 50%; background: #fff; transition: transform .15s; }
         .ca-switch input:checked + .ca-track { background: #16a34a; }
