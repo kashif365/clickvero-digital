@@ -11,8 +11,8 @@
       "_site-COIYpyTI.js"
     ]
   },
-  "_Reasons-DwrLAauQ.js": {
-    "file": "assets/Reasons-DwrLAauQ.js",
+  "_Reasons-CqpV898H.js": {
+    "file": "assets/Reasons-CqpV898H.js",
     "name": "Reasons",
     "imports": [
       "_Button-CslZpNay.js",
@@ -59,7 +59,7 @@
     "isEntry": true
   },
   "resources/js/main.jsx": {
-    "file": "assets/main-Bo_xBHiD.js",
+    "file": "assets/main-C2gA7-rg.js",
     "name": "main",
     "src": "resources/js/main.jsx",
     "isEntry": true,
@@ -87,7 +87,7 @@
     ]
   },
   "resources/js/pages/About.jsx": {
-    "file": "assets/About-CG_wyNXv.js",
+    "file": "assets/About-CkDZEzDG.js",
     "name": "About",
     "src": "resources/js/pages/About.jsx",
     "isDynamicEntry": true,
@@ -97,11 +97,11 @@
       "_Reveal-BULG-GLW.js",
       "_brandLink-DP5yE9vJ.js",
       "resources/js/main.jsx",
-      "_Reasons-DwrLAauQ.js"
+      "_Reasons-CqpV898H.js"
     ]
   },
   "resources/js/pages/Blog.jsx": {
-    "file": "assets/Blog-Bmpkc0na.js",
+    "file": "assets/Blog-B6j5w8qE.js",
     "name": "Blog",
     "src": "resources/js/pages/Blog.jsx",
     "isDynamicEntry": true,
@@ -113,7 +113,7 @@
     ]
   },
   "resources/js/pages/BlogDetail.jsx": {
-    "file": "assets/BlogDetail-CFcdayqZ.js",
+    "file": "assets/BlogDetail-CPg3ew9U.js",
     "name": "BlogDetail",
     "src": "resources/js/pages/BlogDetail.jsx",
     "isDynamicEntry": true,
@@ -128,7 +128,7 @@
     ]
   },
   "resources/js/pages/Contact.jsx": {
-    "file": "assets/Contact-CAIXsZnO.js",
+    "file": "assets/Contact-CPeFY7v5.js",
     "name": "Contact",
     "src": "resources/js/pages/Contact.jsx",
     "isDynamicEntry": true,
@@ -139,7 +139,7 @@
     ]
   },
   "resources/js/pages/Faq.jsx": {
-    "file": "assets/Faq-DiE-gHuY.js",
+    "file": "assets/Faq-Bh563Uc_.js",
     "name": "Faq",
     "src": "resources/js/pages/Faq.jsx",
     "isDynamicEntry": true,
@@ -152,7 +152,7 @@
     ]
   },
   "resources/js/pages/Legal.jsx": {
-    "file": "assets/Legal-D7wdxgUr.js",
+    "file": "assets/Legal-DhWhVYnQ.js",
     "name": "Legal",
     "src": "resources/js/pages/Legal.jsx",
     "isDynamicEntry": true,
@@ -174,7 +174,7 @@
     ]
   },
   "resources/js/pages/Portfolio.jsx": {
-    "file": "assets/Portfolio-D5XU5eU2.js",
+    "file": "assets/Portfolio-j2QYTt22.js",
     "name": "Portfolio",
     "src": "resources/js/pages/Portfolio.jsx",
     "isDynamicEntry": true,
@@ -185,7 +185,7 @@
     ]
   },
   "resources/js/pages/Pricing.jsx": {
-    "file": "assets/Pricing-C8Sa4F2R.js",
+    "file": "assets/Pricing-SUbdQgpJ.js",
     "name": "Pricing",
     "src": "resources/js/pages/Pricing.jsx",
     "isDynamicEntry": true,
@@ -198,20 +198,19 @@
     ]
   },
   "resources/js/pages/ProjectDetail.jsx": {
-    "file": "assets/ProjectDetail-Bhymb0xR.js",
+    "file": "assets/ProjectDetail-C4WsDdy6.js",
     "name": "ProjectDetail",
     "src": "resources/js/pages/ProjectDetail.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_Button-CslZpNay.js",
       "_site-COIYpyTI.js",
-      "_Reveal-BULG-GLW.js",
       "_brandLink-DP5yE9vJ.js",
       "resources/js/main.jsx"
     ]
   },
   "resources/js/pages/ServiceDetail.jsx": {
-    "file": "assets/ServiceDetail-CcHsn1gV.js",
+    "file": "assets/ServiceDetail-N2kIWaaF.js",
     "name": "ServiceDetail",
     "src": "resources/js/pages/ServiceDetail.jsx",
     "isDynamicEntry": true,
@@ -226,7 +225,7 @@
     ]
   },
   "resources/js/pages/Services.jsx": {
-    "file": "assets/Services-B_YrhUDV.js",
+    "file": "assets/Services-Dfqzcr_f.js",
     "name": "Services",
     "src": "resources/js/pages/Services.jsx",
     "isDynamicEntry": true,
@@ -238,7 +237,7 @@
     ]
   },
   "resources/js/pages/Team.jsx": {
-    "file": "assets/Team-BskU0_zI.js",
+    "file": "assets/Team-C-O_SW8z.js",
     "name": "Team",
     "src": "resources/js/pages/Team.jsx",
     "isDynamicEntry": true,
@@ -249,7 +248,7 @@
       "_Reveal-BULG-GLW.js",
       "_brandLink-DP5yE9vJ.js",
       "resources/js/main.jsx",
-      "_Reasons-DwrLAauQ.js"
+      "_Reasons-CqpV898H.js"
     ]
   }
 }

@@ -2,7 +2,7 @@ import { Check } from 'lucide-react';
 import { useSearchParams } from 'react-router-dom';
 import ContactSection from '../components/sections/ContactSection';
 import PageHero from '../components/sections/PageHero';
-import ProjectsGrid from '../components/sections/ProjectsGrid';
+// import ProjectsGrid from '../components/sections/ProjectsGrid';
 import { projects } from '../content/site';
 import { useSite } from '../lib/site';
 import { BrandText, firstBrandMention, mentionsBrand } from '../lib/brandLink';
@@ -78,14 +78,14 @@ export default function ProjectDetail() {
                 </div>
             </section>
 
-            <section className="py-12 md:py-16">
+            {/* <section className="py-12 md:py-16">
                 <div className="container-site">
                     <h2 className="mb-8 text-2xl font-bold md:text-3xl">
                         More <span className="text-brand">playbooks</span>
                     </h2>
                     <ProjectsGrid key={project.slug} items={others} columns="md:grid-cols-3" />
                 </div>
-            </section>
+            </section> */}
 
             <ContactSection />
         </>
