@@ -1,6 +1,6 @@
 import ContactSection from '../components/sections/ContactSection';
 import PageHero from '../components/sections/PageHero';
-import ProjectsGrid from '../components/sections/ProjectsGrid';
+// import ProjectsGrid from '../components/sections/ProjectsGrid';
 import ServiceMarquee from '../components/sections/ServiceMarquee';
 import Testimonials from '../components/sections/Testimonials';
 import WorkGallery from '../components/sections/WorkGallery';
@@ -33,7 +33,7 @@ export default function Portfolio() {
                 </div>
             </section>
 
-            <section className="py-12 md:py-20">
+            {/* <section className="py-12 md:py-20">
                 <div className="container-site">
                     <SectionHeading
                         title="Growth"
@@ -42,7 +42,7 @@ export default function Portfolio() {
                     />
                     <ProjectsGrid items={projects} columns="md:grid-cols-2 lg:grid-cols-3" />
                 </div>
-            </section>
+            </section> */}
 
             <Testimonials />
             <ContactSection />
