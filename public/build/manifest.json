@@ -11,17 +11,8 @@
       "_site-COIYpyTI.js"
     ]
   },
-  "_ProjectsGrid-CBDBPdYc.js": {
-    "file": "assets/ProjectsGrid-CBDBPdYc.js",
-    "name": "ProjectsGrid",
-    "imports": [
-      "_Button-CslZpNay.js",
-      "_site-COIYpyTI.js",
-      "_Reveal-BULG-GLW.js"
-    ]
-  },
-  "_Reasons-Bry4-Ut_.js": {
-    "file": "assets/Reasons-Bry4-Ut_.js",
+  "_Reasons-DwrLAauQ.js": {
+    "file": "assets/Reasons-DwrLAauQ.js",
     "name": "Reasons",
     "imports": [
       "_Button-CslZpNay.js",
@@ -59,7 +50,7 @@
     ]
   },
   "resources/css/app.css": {
-    "file": "assets/app-BkU8Tm3X.css",
+    "file": "assets/app-D4IbHtxj.css",
     "name": "app",
     "names": [
       "app.css"
@@ -68,7 +59,7 @@
     "isEntry": true
   },
   "resources/js/main.jsx": {
-    "file": "assets/main-BnK4aiKn.js",
+    "file": "assets/main-Bo_xBHiD.js",
     "name": "main",
     "src": "resources/js/main.jsx",
     "isEntry": true,
@@ -96,7 +87,7 @@
     ]
   },
   "resources/js/pages/About.jsx": {
-    "file": "assets/About-BkAwt-4n.js",
+    "file": "assets/About-CG_wyNXv.js",
     "name": "About",
     "src": "resources/js/pages/About.jsx",
     "isDynamicEntry": true,
@@ -106,11 +97,11 @@
       "_Reveal-BULG-GLW.js",
       "_brandLink-DP5yE9vJ.js",
       "resources/js/main.jsx",
-      "_Reasons-Bry4-Ut_.js"
+      "_Reasons-DwrLAauQ.js"
     ]
   },
   "resources/js/pages/Blog.jsx": {
-    "file": "assets/Blog-BvrpJaE0.js",
+    "file": "assets/Blog-Bmpkc0na.js",
     "name": "Blog",
     "src": "resources/js/pages/Blog.jsx",
     "isDynamicEntry": true,
@@ -122,7 +113,7 @@
     ]
   },
   "resources/js/pages/BlogDetail.jsx": {
-    "file": "assets/BlogDetail-dPqNVV4Z.js",
+    "file": "assets/BlogDetail-CFcdayqZ.js",
     "name": "BlogDetail",
     "src": "resources/js/pages/BlogDetail.jsx",
     "isDynamicEntry": true,
@@ -137,7 +128,7 @@
     ]
   },
   "resources/js/pages/Contact.jsx": {
-    "file": "assets/Contact-D9LOJHHB.js",
+    "file": "assets/Contact-CAIXsZnO.js",
     "name": "Contact",
     "src": "resources/js/pages/Contact.jsx",
     "isDynamicEntry": true,
@@ -148,7 +139,7 @@
     ]
   },
   "resources/js/pages/Faq.jsx": {
-    "file": "assets/Faq-JY7Z-qgb.js",
+    "file": "assets/Faq-DiE-gHuY.js",
     "name": "Faq",
     "src": "resources/js/pages/Faq.jsx",
     "isDynamicEntry": true,
@@ -161,7 +152,7 @@
     ]
   },
   "resources/js/pages/Legal.jsx": {
-    "file": "assets/Legal-DH8XaLvI.js",
+    "file": "assets/Legal-D7wdxgUr.js",
     "name": "Legal",
     "src": "resources/js/pages/Legal.jsx",
     "isDynamicEntry": true,
@@ -183,19 +174,18 @@
     ]
   },
   "resources/js/pages/Portfolio.jsx": {
-    "file": "assets/Portfolio-CikI9wrM.js",
+    "file": "assets/Portfolio-D5XU5eU2.js",
     "name": "Portfolio",
     "src": "resources/js/pages/Portfolio.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_Button-CslZpNay.js",
       "_site-COIYpyTI.js",
-      "resources/js/main.jsx",
-      "_ProjectsGrid-CBDBPdYc.js"
+      "resources/js/main.jsx"
     ]
   },
   "resources/js/pages/Pricing.jsx": {
-    "file": "assets/Pricing-DpmRHAOc.js",
+    "file": "assets/Pricing-C8Sa4F2R.js",
     "name": "Pricing",
     "src": "resources/js/pages/Pricing.jsx",
     "isDynamicEntry": true,
@@ -208,20 +198,20 @@
     ]
   },
   "resources/js/pages/ProjectDetail.jsx": {
-    "file": "assets/ProjectDetail-C1uOPVKI.js",
+    "file": "assets/ProjectDetail-Bhymb0xR.js",
     "name": "ProjectDetail",
     "src": "resources/js/pages/ProjectDetail.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_Button-CslZpNay.js",
       "_site-COIYpyTI.js",
+      "_Reveal-BULG-GLW.js",
       "_brandLink-DP5yE9vJ.js",
-      "resources/js/main.jsx",
-      "_ProjectsGrid-CBDBPdYc.js"
+      "resources/js/main.jsx"
     ]
   },
   "resources/js/pages/ServiceDetail.jsx": {
-    "file": "assets/ServiceDetail-o4CRDVfU.js",
+    "file": "assets/ServiceDetail-CcHsn1gV.js",
     "name": "ServiceDetail",
     "src": "resources/js/pages/ServiceDetail.jsx",
     "isDynamicEntry": true,
@@ -236,7 +226,7 @@
     ]
   },
   "resources/js/pages/Services.jsx": {
-    "file": "assets/Services-Bxwj9QVb.js",
+    "file": "assets/Services-B_YrhUDV.js",
     "name": "Services",
     "src": "resources/js/pages/Services.jsx",
     "isDynamicEntry": true,
@@ -248,7 +238,7 @@
     ]
   },
   "resources/js/pages/Team.jsx": {
-    "file": "assets/Team-jlNcfYkp.js",
+    "file": "assets/Team-BskU0_zI.js",
     "name": "Team",
     "src": "resources/js/pages/Team.jsx",
     "isDynamicEntry": true,
@@ -259,7 +249,7 @@
       "_Reveal-BULG-GLW.js",
       "_brandLink-DP5yE9vJ.js",
       "resources/js/main.jsx",
-      "_Reasons-Bry4-Ut_.js"
+      "_Reasons-DwrLAauQ.js"
     ]
   }
 }
